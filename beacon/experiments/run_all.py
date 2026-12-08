@@ -81,11 +81,15 @@ if not no_atheris:
     step_s2("s2_run.py")
     step_s2("s2_analyze.py")
     step("make_round2_supplement_rows.py")
+# E4 (RQ6): deterministic re-evaluation of the stored Gemini responses (no API key needed).
+# New responses can be requested with experiments/llm_rules/run_llm_rules.py (needs GEMINI_API_KEY).
+step("llm_rules/evaluate_llm_rules.py")
 
 manifest = {}
 S2 = C.BEACON_DIR / "experiments" / "subject2"
 for root in (C.REV_DIR, C.INPUTS_DIR, C.FIG_DIR, C.BEACON_DIR / "results" / "subject2",
-             C.BEACON_DIR / "datasets" / "test_inputs_subject2", S2 / "candidates"):
+             C.BEACON_DIR / "datasets" / "test_inputs_subject2", S2 / "candidates",
+             C.BEACON_DIR / "results" / "llm_rules", C.BEACON_DIR / "experiments" / "llm_rules" / "raw"):
     if not root.exists():
         continue
     for p in sorted(root.rglob("*")):

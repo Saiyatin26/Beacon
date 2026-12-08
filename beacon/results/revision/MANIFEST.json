@@ -1554,5 +1554,18 @@
  "experiments/subject2/candidates/REF_07.py": "306de3509ab736624522c92075f5e67f63896c207af3448f22eca61f6349857a",
  "experiments/subject2/candidates/REF_08.py": "b1e347bbcbb2ae893f7507c1d907cae44a562a2dcc71486e70521661b43fe112",
  "experiments/subject2/candidates/REF_09.py": "751a4275a9571a616197be5e9eb234c8b4b8b3d51d948a505d0f6ea33726246a",
+ "results/llm_rules/rules_evaluated.json": "0ba084ce8f09b58a83306a7c4a0932c76b6506ef66f4c4facfd0724a46368fc6",
+ "results/llm_rules/summary.json": "1f9d29029a720e063b2383c320a6023e796bb953068646a4273c62b41e107285",
+ "experiments/llm_rules/raw/errors.log": "270f5f105daff1864a575f96851ccec0ba946944d54ffab88de00e77b807d4ca",
+ "experiments/llm_rules/raw/gemini-3.5-flash-lite_run1.json": "dc78e55982817fe90af8b4449d82fbee30fe0ff2a40a489948eea521da7a5a68",
+ "experiments/llm_rules/raw/gemini-3.5-flash-lite_run2.json": "fa03bf9dfff6a7b86e61946581fc865a6132dbacc38190d034228c81cc0811cf",
+ "experiments/llm_rules/raw/gemini-3.5-flash-lite_run3.json": "da2eb99dd4e54cf1270dd24b5455d9835deb697adf9bb10a21785992bee87099",
+ "experiments/llm_rules/raw/gemini-3.5-flash-lite_run4.json": "8aa77382077982d427b45b32c97761579bcd71792ecb7bb7c0610c962c2e0398",
+ "experiments/llm_rules/raw/gemini-3.5-flash-lite_run5.json": "faf3091400d1d83b731ea7b91f13d302c8adb0597e28a98bfb69357cde084d29",
+ "experiments/llm_rules/raw/gemini-3.5-flash_run1.json": "0fed9a7dc5dd18fa92cfce93f867815981df7a43e95629c4f8664cb2c99cd901",
+ "experiments/llm_rules/raw/gemini-3.5-flash_run2.json": "089680660457817fc6039146f5f3b5c2de896f24d976672bea36f7a58470ec2c",
+ "experiments/llm_rules/raw/gemini-3.5-flash_run3.json": "8bd2240f90f59732ef1c08086e27aa1c7088ae432841f2318e13c41f2579639b",
+ "experiments/llm_rules/raw/gemini-3.5-flash_run4.json": "5b3d6a53d6402afb16aad389600ade5db34d092ac683df80a902331d8eae1d38",
+ "experiments/llm_rules/raw/gemini-3.5-flash_run5.json": "74a5c762f3867eab83574af04db6d27e26602e6ce4d32688a61f3a3d20d813d3",
  "experiments/subject2/ground_truth.json": "8345a7609d26e9cbc3e0cd25194d34fb3b3a81f924e27fe08bf94dd08f73cf55"
 }

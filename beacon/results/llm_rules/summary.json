@@ -1,0 +1,360 @@
+{
+ "validation_inputs": 1000,
+ "truth_pool": 83262,
+ "models": {
+  "gemini-3.5-flash": {
+   "runs": [
+    {
+     "run": 1,
+     "parse_error": null,
+     "proposed": 8,
+     "v1_rejected": 0,
+     "accepted": 2,
+     "true": 1,
+     "false": 7,
+     "untested": 0,
+     "malformed": 0,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 6,
+     "false_wrong": 2,
+     "false_reference_gap": 5,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 2,
+     "parse_error": null,
+     "proposed": 10,
+     "v1_rejected": 6,
+     "accepted": 2,
+     "true": 2,
+     "false": 2,
+     "untested": 0,
+     "malformed": 6,
+     "true_accepted": 2,
+     "false_accepted": 0,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 2,
+     "false_wrong": 2,
+     "false_reference_gap": 0,
+     "false_wrong_accepted": 0,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN",
+      "RULE_08_COMMIT_ON_PF5"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN",
+      "RULE_08_COMMIT_ON_PF5"
+     ]
+    },
+    {
+     "run": 3,
+     "parse_error": null,
+     "proposed": 10,
+     "v1_rejected": 0,
+     "accepted": 2,
+     "true": 1,
+     "false": 9,
+     "untested": 0,
+     "malformed": 0,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 8,
+     "false_wrong": 4,
+     "false_reference_gap": 5,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 4,
+     "parse_error": null,
+     "proposed": 10,
+     "v1_rejected": 0,
+     "accepted": 2,
+     "true": 1,
+     "false": 9,
+     "untested": 0,
+     "malformed": 0,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 8,
+     "false_wrong": 5,
+     "false_reference_gap": 4,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 5,
+     "parse_error": null,
+     "proposed": 10,
+     "v1_rejected": 3,
+     "accepted": 2,
+     "true": 1,
+     "false": 6,
+     "untested": 0,
+     "malformed": 3,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 5,
+     "false_wrong": 4,
+     "false_reference_gap": 2,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    }
+   ],
+   "model_versions": [
+    "gemini-3.6-flash"
+   ],
+   "totals": {
+    "proposed": 48,
+    "v1_rejected": 9,
+    "accepted": 10,
+    "true": 6,
+    "false": 33,
+    "untested": 0,
+    "malformed": 9,
+    "true_accepted": 6,
+    "false_accepted": 4,
+    "untested_accepted": 0,
+    "true_rejected": 0,
+    "false_rejected": 29,
+    "false_wrong": 17,
+    "false_reference_gap": 16,
+    "false_wrong_accepted": 4
+   },
+   "distinct_reference_messages": 13,
+   "v1_reasons": {
+    "condition list missing or size outside 1-3": 9
+   },
+   "spec_recovered_per_run": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "spec_recovered_union": [
+    "RULE_02_PF3_MENU_RETURN",
+    "RULE_08_COMMIT_ON_PF5"
+   ],
+   "spec_never_recovered": [
+    "RULE_01_FIRST_ENTRY_SIGNON",
+    "RULE_03_ACCOUNT_ID_VALIDATION",
+    "RULE_04_ACCOUNT_LOOKUP_FOUND",
+    "RULE_05_STATUS_VALIDATION",
+    "RULE_06_CREDIT_LIMIT_DECIMAL",
+    "RULE_07_PREVIEW_CONFIRMATION"
+   ],
+   "mean_pairwise_jaccard": 0.8
+  },
+  "gemini-3.5-flash-lite": {
+   "runs": [
+    {
+     "run": 1,
+     "parse_error": null,
+     "proposed": 12,
+     "v1_rejected": 1,
+     "accepted": 1,
+     "true": 1,
+     "false": 10,
+     "untested": 0,
+     "malformed": 1,
+     "true_accepted": 1,
+     "false_accepted": 0,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 10,
+     "false_wrong": 4,
+     "false_reference_gap": 6,
+     "false_wrong_accepted": 0,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 2,
+     "parse_error": null,
+     "proposed": 12,
+     "v1_rejected": 0,
+     "accepted": 3,
+     "true": 2,
+     "false": 10,
+     "untested": 0,
+     "malformed": 0,
+     "true_accepted": 2,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 9,
+     "false_wrong": 7,
+     "false_reference_gap": 3,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_01_FIRST_ENTRY_SIGNON",
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_01_FIRST_ENTRY_SIGNON",
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 3,
+     "parse_error": null,
+     "proposed": 12,
+     "v1_rejected": 1,
+     "accepted": 2,
+     "true": 2,
+     "false": 10,
+     "untested": 0,
+     "malformed": 0,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 1,
+     "false_rejected": 9,
+     "false_wrong": 6,
+     "false_reference_gap": 4,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_01_FIRST_ENTRY_SIGNON",
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 4,
+     "parse_error": null,
+     "proposed": 10,
+     "v1_rejected": 1,
+     "accepted": 2,
+     "true": 1,
+     "false": 8,
+     "untested": 0,
+     "malformed": 1,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 7,
+     "false_wrong": 6,
+     "false_reference_gap": 2,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    },
+    {
+     "run": 5,
+     "parse_error": null,
+     "proposed": 12,
+     "v1_rejected": 2,
+     "accepted": 2,
+     "true": 1,
+     "false": 9,
+     "untested": 0,
+     "malformed": 2,
+     "true_accepted": 1,
+     "false_accepted": 1,
+     "untested_accepted": 0,
+     "true_rejected": 0,
+     "false_rejected": 8,
+     "false_wrong": 5,
+     "false_reference_gap": 4,
+     "false_wrong_accepted": 1,
+     "spec_recovered_accepted": [
+      "RULE_02_PF3_MENU_RETURN"
+     ],
+     "spec_recovered_any_true": [
+      "RULE_02_PF3_MENU_RETURN"
+     ]
+    }
+   ],
+   "model_versions": [
+    "gemini-3.5-flash-lite"
+   ],
+   "totals": {
+    "proposed": 58,
+    "v1_rejected": 5,
+    "accepted": 10,
+    "true": 7,
+    "false": 47,
+    "untested": 0,
+    "malformed": 4,
+    "true_accepted": 6,
+    "false_accepted": 4,
+    "untested_accepted": 0,
+    "true_rejected": 1,
+    "false_rejected": 43,
+    "false_wrong": 28,
+    "false_reference_gap": 19,
+    "false_wrong_accepted": 4
+   },
+   "distinct_reference_messages": 13,
+   "v1_reasons": {
+    "consequence list missing or size outside 1-3": 2,
+    "effect anchor does not match source": 1,
+    "condition field outside contract": 1,
+    "condition value has wrong shape": 1
+   },
+   "spec_recovered_per_run": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "spec_recovered_union": [
+    "RULE_01_FIRST_ENTRY_SIGNON",
+    "RULE_02_PF3_MENU_RETURN"
+   ],
+   "spec_never_recovered": [
+    "RULE_03_ACCOUNT_ID_VALIDATION",
+    "RULE_04_ACCOUNT_LOOKUP_FOUND",
+    "RULE_05_STATUS_VALIDATION",
+    "RULE_06_CREDIT_LIMIT_DECIMAL",
+    "RULE_07_PREVIEW_CONFIRMATION",
+    "RULE_08_COMMIT_ON_PF5"
+   ],
+   "mean_pairwise_jaccard": 0.8
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "run": 4,
+ "temperature": 1.0,
+ "prompt_sha256": "894561743c22ab0d4bb5581d329502d8841802bfe6a17ff2a07aa31ddddc7801",
+ "requested_utc": "2026-12-08T19:32:08.764119+00:00",
+ "latency_seconds": 20.39,
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\"rules\": [\n  {\n    \"rule_id\": \"R1\",\n    \"description\": \"User presses PF3 to exit back to previous program\",\n    \"conditions\": [\n      {\"field\": \"EIBAID\", \"operator\": \"==\", \"value\": \"PF3\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"RETURN_TO_PREV\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"XCTL_PROGRAM\", \"operator\": \"!=\", \"value\": \"\"}\n    ],\n    \"condition_source_line\": 927,\n    \"condition_source_excerpt\": \"               WHEN CCARD-AID-PFK03\",\n    \"effect_source_line\": 956,\n    \"effect_source_excerpt\": \"                    EXEC CICS XCTL\"\n  },\n  {\n    \"rule_id\": \"R2\",\n    \"description\": \"First entry or entry from menu program initializes fresh session\",\n    \"conditions\": [\n      {\"field\": \"EIBCALEN\", \"operator\": \"==\", \"value\": 0},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Enter or update id of account to update\"},\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"N\"}\n    ],\n    \"condition_source_line\": 880,\n    \"condition_source_excerpt\": \"            IF EIBCALEN IS EQUAL TO 0\",\n    \"effect_source_line\": 469,\n    \"effect_source_excerpt\": \"                'Enter or update id of account to update'.\"\n  },\n  {\n    \"rule_id\": \"R3\",\n    \"description\": \"Blank account number input raises error prompt\",\n    \"conditions\": [\n      {\"field\": \"ACCT_ID\", \"operator\": \"is_blank\", \"value\": null},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Account number not provided\"}\n    ],\n    \"condition_source_line\": 1787,\n    \"condition_source_excerpt\": \"            IF CC-ACCT-ID   EQUAL LOW-VALUES\",\n    \"effect_source_line\": 484,\n    \"effect_source_excerpt\": \"                'Account number not provided'.\"\n  },\n  {\n    \"rule_id\": \"R4\",\n    \"description\": \"Non-numeric account number input raises error\",\n    \"conditions\": [\n      {\"field\": \"ACCT_ID\", \"operator\": \"not_numeric\", \"value\": null},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Account number must be a non zero 11 digit number\"}\n    ],\n    \"condition_source_line\": 1802,\n    \"condition_source_excerpt\": \"            IF CC-ACCT-ID   IS NOT NUMERIC\",\n    \"effect_source_line\": 494,\n    \"effect_source_excerpt\": \"                'Account number must be a non zero 11 digit number'.\"\n  },\n  {\n    \"rule_id\": \"R5\",\n    \"description\": \"Pressing PF12 cancels changes and re-reads account\",\n    \"conditions\": [\n      {\"field\": \"EIBAID\", \"operator\": \"==\", \"value\": \"PF12\"},\n      {\"field\": \"ACTION\", \"operator\": \"!=\", \"value\": \"\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Update account details presented above.\"}\n    ],\n    \"condition_source_line\": 2572,\n    \"condition_source_excerpt\": \"               WHEN CCARD-AID-PFK12\",\n    \"effect_source_line\": 471,\n    \"effect_source_excerpt\": \"                'Update account details presented above.'.\"\n  },\n  {\n    \"rule_id\": \"R6\",\n    \"description\": \"Successful update confirmation and commit on PF5\",\n    \"conditions\": [\n      {\"field\": \"EIBAID\", \"operator\": \"==\", \"value\": \"PF5\"},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"N\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"SUCCESS\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Changes committed to database\"}\n    ],\n    \"condition_source_line\": 2603,\n    \"condition_source_excerpt\": \"                AND CCARD-AID-PFK05\",\n    \"effect_source_line\": 475,\n    \"effect_source_excerpt\": \"                'Changes committed to database'.\"\n  },\n  {\n    \"rule_id\": \"R7\",\n    \"description\": \"Invalid account status value raises error\",\n    \"conditions\": [\n      {\"field\": \"ACTIVE_STATUS\", \"operator\": \"not_in\", \"value\": [\"Y\", \"N\", \"y\", \"n\"]},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"S\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Account Active Status must be Y or N\"}\n    ],\n    \"condition_source_line\": 193,\n    \"condition_source_excerpt\": \"                88  FLG-ACCT-STATUS-ISVALID         VALUES 'Y', 'N'.\",\n    \"effect_source_line\": 504,\n    \"effect_source_excerpt\": \"                'Account Active Status must be Y or N'.\"\n  },\n  {\n    \"rule_id\": \"R8\",\n    \"description\": \"Blank credit limit raises error\",\n    \"conditions\": [\n      {\"field\": \"CREDIT_LIMIT\", \"operator\": \"is_blank\", \"value\": null},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"S\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"Y\"},\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Credit Limit must be supplied\"}\n    ],\n    \"condition_source_line\": 2184,\n    \"condition_source_excerpt\": \"            IF WS-EDIT-SIGNED-NUMBER-9V2-X  EQUAL LOW-VALUES\",\n    \"effect_source_line\": 506,\n    \"effect_source_excerpt\": \"                'Credit Limit must be supplied'.\"\n  },\n  {\n    \"rule_id\": \"R9\",\n    \"description\": \"Invalid FICO score format or range raises error\",\n    \"conditions\": [\n      {\"field\": \"FICO_SCORE\", \"operator\": \"not_numeric\", \"value\": null},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"S\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"Y\"}\n    ],\n    \"condition_source_line\": 2137,\n    \"condition_source_excerpt\": \"            IF WS-EDIT-ALPHANUM-ONLY(1:WS-EDIT-ALPHANUM-LENGTH)\",\n    \"effect_source_line\": 2141,\n    \"effect_source_excerpt\": \"               SET INPUT-ERROR           TO TRUE\"\n  },\n  {\n    \"rule_id\": \"R10\",\n    \"description\": \"Valid inputs loaded and no errors transition to confirmation state\",\n    \"conditions\": [\n      {\"field\": \"ERROR\", \"operator\": \"==\", \"value\": \"N\"},\n      {\"field\": \"ACTION\", \"operator\": \"==\", \"value\": \"S\"}\n    ],\n    \"consequences\": [\n      {\"field\": \"MESSAGE\", \"operator\": \"contains\", \"value\": \"Changes validated.Press F5 to save\"}\n    ],\n    \"condition_source_line\": 1671,\n    \"condition_source_excerpt\": \"            IF INPUT-ERROR\",\n    \"effect_source_line\": 473,\n    \"effect_source_excerpt\": \"                'Changes validated.Press F5 to save'.\"\n  }\n]}",
+       "thoughtSignature": "EqQBCqEBAVjVB3uMo4gv8gEgxjNHXblKiQX8UMCOKUHxd1m3U92NMYqcbY880aJLk/TpV8xDcRVAME/bHumRNWnuJu0xwxGLnFUt+wxJwg3belcMJUSe4ba/XAb12dN4rh9POC/X79dWHEjxIIxsGcW/AUX5+BDaAQ2VHeBOPlbp5sJ9RX7pOoFCxOD/O7kDApqfNXQK2sFiWic8NUuqcQfSq0RZimI="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 77852,
+   "candidatesTokenCount": 2039,
+   "totalTokenCount": 79891,
+   "cachedContentTokenCount": 75679,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 77852
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 75679
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "JVsYa5HdG5nv694P38znqAc"
+ }
+}

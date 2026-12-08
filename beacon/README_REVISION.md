@@ -108,6 +108,7 @@ Individual steps, in order:
 | Second subject CBTRN02C (mutants, controls, labels, comparison) | `experiments/subject2/s2_*.py` (see below) | `results/subject2/`, `datasets/test_inputs_subject2/` |
 | Statistics and tables | `experiments/analyze_revision.py` | `results/revision/summary/` |
 | Figures | `experiments/make_revision_figures.py` | `figures/revision/` |
+| E4 (RQ6): LLM rule extraction validated by BEACON (re-evaluates stored responses; no key needed) | `experiments/llm_rules/evaluate_llm_rules.py` | `results/llm_rules/summary.json`, `rules_evaluated.json` |
 
 Each suite file records its SHA-256 digest. The evaluators refuse a trace whose digest
 does not match the suite. `results/revision/MANIFEST.json` lists SHA-256 hashes for
@@ -120,15 +121,16 @@ every generated file.
 | Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
 | Table 9: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
 | Table 10: output-only vs BEACON on identical suites (with McNemar) | `results/revision/summary/table11_rows.tex` |
-| Table 11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
+| Supplementary Table I.11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
 | Supplementary Table G.1: per-seed results | `results/revision/summary/tableS_per_seed_rows.tex` |
 | BEACON insufficient-coverage reasons (all G5 on Atheris suites) | `revision_summary.json` → `beacon_insufficient_coverage_reasons` |
 | All numbers quoted in the text | `results/revision/summary/revision_summary.json` |
-| Figures 3 and 4 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
-| Table 12: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
-| Table 13: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
+| Figure 3 and Supplementary Figure I.2 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
+| Table 11: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
+| Table 12: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
 | Supplementary Table I.7: setup of the two subjects | `experiments/subject2/candidates/manifest.json`, `candidates/controls_manifest.json`, `experiments/subject2/ground_truth.json` |
-| Table 14: CBTRN02C results | `results/subject2/summary/subject2_summary.json` |
+| Table 13: CBTRN02C results | `results/subject2/summary/subject2_summary.json` |
+| Table 14 and Supplementary Table H.3: LLM rule extraction (RQ6) | `results/llm_rules/summary.json` (per rule: `rules_evaluated.json`) |
 | Supplementary Tables H.1 and H.2: per-seed B3-T and CBTRN02C | `results/revision/summary/tableS_tuned_rows.tex`, `results/subject2/summary/tableS_subject2_rows.tex` |
 
 The file names `table10_rows.tex` and `table11_rows.tex` follow the numbering in the
@@ -221,6 +223,31 @@ The certification decisions (certified or not) of the two evaluators are identic
 which output-only testing reports as NOT_CERTIFIED. The Hypothesis and Atheris timings were
 measured while the B3-T run shared the machine, so they are not comparable with the B3
 timings.
+
+## LLM rule extraction (RQ6, `experiments/llm_rules/`)
+
+Two free-tier Gemini models (gemini-3.5-flash, served as gemini-3.6-flash, and
+gemini-3.5-flash-lite; temperature 1.0; five runs each; December 2026) extracted rules from
+the full COACTUPC COBOL source (`sources/COACTUPC.cbl`, CardDemo commit 59cc6c2). BEACON then
+validated every rule deterministically: V1 checks well-formedness and the COBOL line anchors,
+and V2 executes the rule on the reference over the seed-12345 random and Hypothesis suites and
+applies the graduation rule of Equation 1, using the implementation's own weights, diversity
+measure and threshold. Correctness is judged on a separate pool of 83,262 distinct inputs.
+
+* `PROTOCOL.md`: frozen before the first call, with every deviation listed (Gemini 2.5 and Pro
+  models were unavailable on the free tier; one post-hoc analysis is marked as such).
+* `prompt.py`: the fixed prompt. `run_llm_rules.py`: calls the API; the key is read from
+  `GEMINI_API_KEY` and never stored. `raw/`: unmodified responses and the failed requests
+  (`errors.log`).
+* `evaluate_llm_rules.py`: reproduces every reported number from `raw/` without an API key.
+  New calls will return different rules.
+
+Result: 106 rules proposed, 13 malformed, 13 TRUE, 80 FALSE (45 wrong, 35 quoting COBOL
+messages the reference does not implement). BEACON accepted 20 (12 TRUE, 8 FALSE) and rejected
+72 of the 80 FALSE rules. The 8 accepted FALSE rules are one rule ("PF5 with ACTION = N
+commits") without the first-entry guard; its counterexamples (0.8% of its inputs) were not in
+the validation suite. CBTRN02C was not used, because its nested batch inputs cannot be
+expressed in the flat rule contract.
 
 ## Reproducibility of the Hypothesis suites
 

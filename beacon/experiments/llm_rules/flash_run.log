@@ -1,0 +1,8 @@
+gemini-2.5-flash run1 attempt1: HTTP 404; waiting 60s; {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu
+gemini-2.5-flash run1 attempt2: HTTP 404; waiting 120s; {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest featu

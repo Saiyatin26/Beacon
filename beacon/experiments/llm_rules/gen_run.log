@@ -1,0 +1,34 @@
+gemini-3.5-flash run1 attempt1: HTTP 503; waiting 60s; {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.5-flash run1: ok 53.2s tokens=82675 modelVersion=gemini-3.6-flash
+gemini-3.5-flash run2 attempt1: HTTP 503; waiting 60s; {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.5-flash run2: ok 49.72s tokens=83945 modelVersion=gemini-3.6-flash
+gemini-3.5-flash run3: ok 53.71s tokens=83948 modelVersion=gemini-3.6-flash
+gemini-3.5-flash run4: ok 51.24s tokens=83097 modelVersion=gemini-3.6-flash
+gemini-3.5-flash run5: ok 111.83s tokens=83327 modelVersion=gemini-3.6-flash
+gemini-3.5-flash-lite run1: ok 13.88s tokens=80589 modelVersion=gemini-3.5-flash-lite
+gemini-3.5-flash-lite run2: ok 11.76s tokens=80407 modelVersion=gemini-3.5-flash-lite
+gemini-3.5-flash-lite run3: ok 17.26s tokens=80323 modelVersion=gemini-3.5-flash-lite
+gemini-3.5-flash-lite run4: ok 20.39s tokens=79891 modelVersion=gemini-3.5-flash-lite
+gemini-3.5-flash-lite run5 attempt1: HTTP 503; waiting 60s; {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.5-flash-lite run5: ok 17.06s tokens=80795 modelVersion=gemini-3.5-flash-lite
