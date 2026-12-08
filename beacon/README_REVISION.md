@@ -1,0 +1,263 @@
+# BEACON revision experiment: independent differential-testing baselines
+
+This package reproduces the revision experiment, which compares BEACON with three
+independent input generators on the COACTUPC benchmark:
+
+* **B1** random generation
+* **B2** property-based testing (Hypothesis)
+* **B3** coverage-guided fuzzing (Atheris/libFuzzer)
+
+It also includes:
+
+* coverage and cost measurements
+* Hypothesis counterexample shrinking
+* an observation-contract diagnostic that attributes each originally false-certified defect
+
+> **Provenance.** This package was assembled for the revised manuscript. It was **not**
+> available when the earlier version of the paper was submitted. Earlier results
+> (results/01_* … 05_*) are produced by `run_all.sh`. The revision experiment lives
+> entirely under the paths listed below.
+
+## Design
+
+**Benchmark**
+
+* 76 COACTUPC candidates: 60 seeded defects and 16 equivalent controls.
+* Python reference: `data/staged_sources/modern/coactupc.py`, SHA-256 recorded in `results/revision/environment.json`.
+* Seeds: 12345–12349.
+* Each suite holds 500 valid inputs. B1 and B2 do not depend on the candidate, so all
+  76 candidates share one suite per seed; B1 and B2 keep repeated inputs as drawn (mean
+  288 and 443 distinct inputs). B3 runs one campaign per candidate and seed and selects
+  500 distinct inputs.
+
+**Valid input.** An input is valid when it satisfies the shared 14-field input contract
+(`src/baselines/input_contract.py`) and the reference executes it without raising.
+
+**Paired evaluators.** For each suite, the candidate and the reference are executed once
+on identical inputs (`run_paired_execution.py`). The same trace is then judged by:
+
+* **Output-only differential testing**: NOT_CERTIFIED on any divergence in the
+  12-field observation contract, otherwise CERTIFIED.
+* **Full BEACON** (`evaluate_m4_full_beacon`, unchanged).
+  * Policy: θ = 0.90, minimum coverage 0.80, minimum reliability 0.90.
+  * Verdicts: CERTIFIED, NOT_CERTIFIED or INSUFFICIENT_COVERAGE.
+
+Any difference between the two evaluators is therefore due to the evaluator, not the inputs.
+
+**Generators**
+
+| Strategy | Module | How valid inputs are obtained |
+|---|---|---|
+| B1 random | `src/baselines/random_strategy.py` | Unchanged original generator; suites are byte-identical to the original study |
+| B2 Hypothesis | `src/baselines/hypothesis_strategy.py` | Typed composite strategy (`Phase.generate`, no example database), `@seed(s)` |
+| B3 Atheris | `src/baselines/atheris_fuzz.py` | Fixed campaign of 100,000 raw libFuzzer executions with coverage feedback over the reference, the candidate and the data module; invalid raw inputs are counted and discarded; the suite is the valid coverage corpus, then a seeded sample of the other distinct valid inputs, up to 500 |
+
+**Unit of analysis.**
+
+* Per-seed results are reported separately. Seeds are never pooled.
+* Candidate-level results use a majority verdict over the five seeds.
+* Intervals are Wilson 95% intervals.
+* Paired comparisons (evaluator vs evaluator on the same suite, and generator vs
+  generator) use exact McNemar tests.
+
+Ground-truth labels are never passed to an evaluator. They are used only by `analyze_revision.py`.
+
+## Environment
+
+* Linux or WSL2 (required for Atheris), Python 3.12.3.
+* The frozen run used Ubuntu on WSL2. The exact environment is in `results/revision/environment.json`.
+
+```bash
+python3 -m venv venv && . venv/bin/activate
+pip install -r requirements-experiments.txt
+```
+
+B1, B2 and all analysis also run on Windows and macOS:
+
+```bash
+python experiments/run_all.py --no-atheris
+```
+
+That command omits the B3 rows.
+
+## Reproduce everything
+
+```bash
+cd beacon
+python experiments/run_all.py                      # serial: Atheris alone takes about 70 min
+ATHERIS_WORKERS=11 python experiments/run_all.py   # setting of the frozen run: about 18 min in total
+```
+
+Individual steps, in order:
+
+| Step | Script | Output |
+|---|---|---|
+| Generate B1 suites | `experiments/run_random.py` | `datasets/test_inputs/random/<case>/seed_<s>.json` |
+| Generate B2 suites | `experiments/run_hypothesis.py` | `datasets/test_inputs/hypothesis/...` |
+| Generate B3 suites | `experiments/run_atheris.py --force` | `datasets/test_inputs/atheris/...` (with campaign statistics) |
+| Paired execution | `experiments/run_paired_execution.py` | `results/revision/raw/traces/<strategy>/seed_<s>.json` |
+| Output-only verdicts | `experiments/run_output_only.py` | `results/revision/raw/evaluations/output_only.json` |
+| BEACON verdicts and certificates | `experiments/run_beacon.py` | `results/revision/raw/evaluations/beacon.json`, `raw/certificates/` |
+| Coverage | `experiments/run_coverage.py` | `results/revision/raw/coverage.json` |
+| Shrinking | `experiments/run_hypothesis.py --shrink` | `results/revision/raw/hypothesis_shrinking.json` |
+| Freeze extended-input Hypothesis suites (I2) and the 20,000-input label pool | `experiments/generate_extended_suites.py` | `datasets/test_inputs/hypothesis_extended/` |
+| Observation and label diagnostic | `experiments/run_observation_diagnostic.py` | `results/revision/raw/observation_diagnostic.json` |
+| E1: both evaluators under the extended observation contract | `experiments/run_extended_observation.py` | `results/revision/raw/extended_observation/` |
+| E3: tuned Atheris (B3-T) | `experiments/run_atheris_tuned.py` | `datasets/test_inputs/atheris_tuned/`, `results/revision/raw/atheris_tuned/` |
+| Round-2 statistics | `experiments/analyze_round2.py` | `results/revision/summary/round2_summary.json` |
+| Second subject CBTRN02C (mutants, controls, labels, comparison) | `experiments/subject2/s2_*.py` (see below) | `results/subject2/`, `datasets/test_inputs_subject2/` |
+| Statistics and tables | `experiments/analyze_revision.py` | `results/revision/summary/` |
+| Figures | `experiments/make_revision_figures.py` | `figures/revision/` |
+
+Each suite file records its SHA-256 digest. The evaluators refuse a trace whose digest
+does not match the suite. `results/revision/MANIFEST.json` lists SHA-256 hashes for
+every generated file.
+
+## Manuscript map
+
+| Manuscript item | File |
+|---|---|
+| Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
+| Table 9: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
+| Table 10: output-only vs BEACON on identical suites (with McNemar) | `results/revision/summary/table11_rows.tex` |
+| Table 11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
+| Supplementary Table G.1: per-seed results | `results/revision/summary/tableS_per_seed_rows.tex` |
+| BEACON insufficient-coverage reasons (all G5 on Atheris suites) | `revision_summary.json` → `beacon_insufficient_coverage_reasons` |
+| All numbers quoted in the text | `results/revision/summary/revision_summary.json` |
+| Figures 3 and 4 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
+| Table 12: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
+| Table 13: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
+| Supplementary Table I.7: setup of the two subjects | `experiments/subject2/candidates/manifest.json`, `candidates/controls_manifest.json`, `experiments/subject2/ground_truth.json` |
+| Table 14: CBTRN02C results | `results/subject2/summary/subject2_summary.json` |
+| Supplementary Tables H.1 and H.2: per-seed B3-T and CBTRN02C | `results/revision/summary/tableS_tuned_rows.tex`, `results/subject2/summary/tableS_subject2_rows.tex` |
+
+The file names `table10_rows.tex` and `table11_rows.tex` follow the numbering in the
+revision plan. In the compiled manuscript these tables are Tables 9 and 10.
+
+## Main results (candidate-level majority over five seeds)
+
+| Generator | Output-only: detected / FC / controls | BEACON: detected / FC / controls / IC |
+|---|---|---|
+| B1 random | 45 / 15 / 16 | 45 / 15 / 16 / 0 |
+| B2 Hypothesis | 45 / 15 / 16 | 45 / 15 / 16 / 0 |
+| B3 Atheris | 29 / 31 / 16 | 27 / 24 / 15 / 2 |
+
+Under BEACON on B3 suites, 8 defects have no majority outcome (their seeds split between
+TP, FC and IC). The two IC candidates are one defect and one control.
+
+* BEACON never detected a defect that output-only testing missed. On B3 suites, gate G5
+  (rule coverage below 0.80) fired in 67 of 380 candidate–seed evaluations, 47 of them
+  in seed 12347.
+* Observation diagnostic: with the extended observation contract, detection rises from
+  45 to 55 (random), 55 (Hypothesis) and 59 (extended Hypothesis) of 60. The only
+  defect never detected is DEF_TX_09, the suspected equivalent mutant.
+* Label check: 16 controls plus DEF_TX_09, each on 30,000 inputs, gave zero divergences
+  and zero errors.
+
+## Second-round experiments
+
+| Experiment | Result (candidate-level majority) |
+|---|---|
+| E1: both evaluators under the extended observation contract | OO detected: random 55, Hypothesis 55, Atheris 39, extended-input Hypothesis 59 of 60. BEACON is identical except on Atheris suites (36 detected, 15 FC, 2 IC). |
+| E3: tuned Atheris B3-T (400,000 raw executions, printable decoder, `experiments/atheris_coactupc.dict`) | OO 46/60 [64.6, 85.6], 14 FC, 16/16 controls, branch coverage 82.7%, 0% invalid raw inputs. BEACON gives the same majority verdicts. G5 abstained in 28 of 380 evaluations: 5 FC avoided, 16 TP hidden, 7 controls not accepted. |
+
+B3-T campaigns ran concurrently with the subject-2 run on the same machine, so their
+wall-clock time (mean 114 s) is not comparable with the B3 timings.
+
+## Post-run changes (frozen data unchanged)
+
+After the frozen WSL run, these files were changed. No raw trace, suite or verdict was
+regenerated.
+
+* `analyze_revision.py` gained an `I0|O1` column in the attribution rows.
+* `make_revision_figures.py` got a layout fix (titles and legend).
+* The generator label string in `src/baselines/atheris_fuzz.py` was corrected. The frozen
+  B3 suite files still carry the old label, `"libFuzzer, instrument_all,
+  reference+candidate coverage"`. Instrumentation in fact covered the reference, the
+  candidate and the shared data module, as documented above.
+
+The analysis and figures were then rerun on the frozen raw data. `revision_summary.json`
+and the Table 9, 10 and per-seed rows were byte-identical to the frozen run. The
+manifest was regenerated.
+
+## Second subject: CardDemo CBTRN02C (`experiments/subject2/`)
+
+**Benchmark**
+
+* Reference: masquerade-cobol Python reimplementation of the batch posting job
+  (`data/staged_sources/modern/cbtrn02c.py`, same commit as COACTUPC, import fallback only).
+* 102 mutants from seven operators (ROR, AOR, ASR, LCR, COI, CRP, SDL) applied to the two
+  procedure-division functions, with no sampling or selection and syntactic duplicates
+  removed (`s2_mutate.py` → `candidates/MUT_*.py`, `candidates/manifest.json`).
+* 10 controls: the unmodified reference and nine semantics-preserving refactorings
+  (`s2_controls.py`).
+
+**Ground truth**, fixed before the comparison:
+
+* A candidate is DEFECTIVE if some contract-valid input makes its full-state observation
+  differ from the reference's, or makes it raise.
+* `s2_label.py` runs every candidate on a 30,000-input label pool: 20,000 rule-boundary
+  batches and 10,000 Hypothesis batches, with a seed that no compared suite uses.
+* Survivors are argued by hand in `s2_ground_truth.py`.
+* Result: 93 DEFECTIVE and 19 EQUIVALENT (10 controls, 9 equivalent mutants).
+* `python s2_label.py --verify` re-checks every label without the pool: each defective
+  label reproduces from its recorded witness, and each equivalent label carries an argument.
+
+**Comparison** (`s2_run.py`, `s2_analyze.py`)
+
+* B1, B2 and B3 with 500 valid inputs per suite and seeds 12345–12349.
+* Atheris: 100,000 raw executions per campaign, maximum length 512.
+* Both evaluators, under contract O0 (masquerade's adapter output) and O1 (full state).
+
+| Contract | Generator | OO detected / FC | BEACON detected / FC / IC | Equivalent accepted |
+|---|---|---|---|---|
+| O0 | random, Hypothesis, Atheris | 77 / 16 (each) | 60 / 16 / 17 (each) | 19/19 |
+| O1 | random | 91 / 2 | 74 / 2 / 17 | 19/19 |
+| O1 | Hypothesis | 92 / 1 | 75 / 1 / 17 | 19/19 |
+| O1 | Atheris | 90 / 3 | 73 / 3 / 17 | 19/19 |
+
+The certification decisions (certified or not) of the two evaluators are identical in all
+3,360 candidate–seed evaluations. Every IC is gate G2 on a defect that raises exceptions,
+which output-only testing reports as NOT_CERTIFIED. The Hypothesis and Atheris timings were
+measured while the B3-T run shared the machine, so they are not comparable with the B3
+timings.
+
+## Reproducibility of the Hypothesis suites
+
+Hypothesis output for a fixed `@seed` is stable only within an identical process
+history. Generating several suites in one process, or after other Hypothesis runs, can
+change the examples drawn. In the first version of the diagnostic, the extended-input
+suites (I2) were regenerated in-process and were therefore not byte-reproducible.
+
+They are now generated once, one fresh interpreter per seed
+(`generate_extended_suites.py`), and frozen to
+`datasets/test_inputs/hypothesis_extended/seed_<s>.json` with their digests. Two
+independent generations gave identical digests. The 20,000-input label pool (seed
+424242) is frozen the same way. `run_observation_diagnostic.py` and
+`run_extended_observation.py` load the frozen files and never regenerate them. Both
+were rerun on the frozen suites, and the manuscript reports the rerun values.
+
+The B2 suites (`run_hypothesis.py`) were always generated once and frozen to disk, so
+the primary results were not affected.
+
+## Notes on labels
+
+* **Observation diagnostic.** `run_observation_diagnostic.py` crosses input generators
+  (random, Hypothesis, Hypothesis over an extended input contract) with observation
+  contracts (the 12 reported fields vs an extended contract with result records,
+  persisted repository state and the commarea). It separates defects that are
+  missed because of inputs from those missed because their effect is unobserved.
+* **Equivalent controls.** All 16 controls showed no divergence under any generator
+  or contract, including a label check on 30,000 additional inputs.
+* **DEF_TX_09 is a suspected equivalent mutant.** Its edit
+  (`result.commarea = None`) is overwritten on every path, and no generator or
+  contract found a difference. It keeps its original label in all tables. Its effect
+  on the rates is discussed in the manuscript.
+* **Second benchmark.** CBTRN02C is evaluated with a new mutant benchmark (next
+  section). An earlier exploratory pilot with 30 separately written candidates remains
+  excluded. See `archive/masquerade_cbtrn02c_pilot_unreported/README.md`.
+
+## Licence
+
+* Apache-2.0 (`LICENSE`).
+* Third-party material and the MIT notice of masquerade-cobol are listed in `NOTICE` and `third_party_licenses/`.

@@ -1,0 +1,1335 @@
+{
+ "E1_extended_observation": {
+  "random": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     55,
+     55
+    ],
+    "majority": {
+     "TP": 55,
+     "FC": 5,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8193,
+      0.9639
+     ],
+     "fcr_ci": [
+      0.0361,
+      0.1807
+     ],
+     "TP_any_seed": 55,
+     "TP_all_seeds": 55
+    },
+    "never_detected": [
+     "DEF_BOUND_12",
+     "DEF_RULE_06",
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     55,
+     55
+    ],
+    "majority": {
+     "TP": 55,
+     "FC": 5,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8193,
+      0.9639
+     ],
+     "fcr_ci": [
+      0.0361,
+      0.1807
+     ],
+     "TP_any_seed": 55,
+     "TP_all_seeds": 55
+    },
+    "never_detected": [
+     "DEF_BOUND_12",
+     "DEF_RULE_06",
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {}
+  },
+  "hypothesis": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 51,
+      "FC": 9,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 54,
+      "FC": 6,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 50,
+      "FC": 10,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     50,
+     56
+    ],
+    "majority": {
+     "TP": 55,
+     "FC": 5,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8193,
+      0.9639
+     ],
+     "fcr_ci": [
+      0.0361,
+      0.1807
+     ],
+     "TP_any_seed": 57,
+     "TP_all_seeds": 48
+    },
+    "never_detected": [
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 51,
+      "FC": 9,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 54,
+      "FC": 6,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 50,
+      "FC": 10,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     50,
+     56
+    ],
+    "majority": {
+     "TP": 55,
+     "FC": 5,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8193,
+      0.9639
+     ],
+     "fcr_ci": [
+      0.0361,
+      0.1807
+     ],
+     "TP_any_seed": 57,
+     "TP_all_seeds": 48
+    },
+    "never_detected": [
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {}
+  },
+  "atheris": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 35,
+      "FC": 25,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 48,
+      "FC": 12,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 30,
+      "FC": 30,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 40,
+      "FC": 20,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 36,
+      "FC": 24,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     30,
+     48
+    ],
+    "majority": {
+     "TP": 39,
+     "FC": 21,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.5236,
+      0.7583
+     ],
+     "fcr_ci": [
+      0.2417,
+      0.4764
+     ],
+     "TP_any_seed": 54,
+     "TP_all_seeds": 22
+    },
+    "never_detected": [
+     "DEF_BOUND_07",
+     "DEF_RULE_03",
+     "DEF_TX_04",
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 30,
+      "FC": 24,
+      "TN": 16,
+      "IC": 6
+     },
+     "12346": {
+      "TP": 46,
+      "FC": 9,
+      "TN": 14,
+      "IC": 7
+     },
+     "12347": {
+      "TP": 19,
+      "FC": 5,
+      "TN": 5,
+      "IC": 47
+     },
+     "12348": {
+      "TP": 38,
+      "FC": 19,
+      "TN": 13,
+      "IC": 6
+     },
+     "12349": {
+      "TP": 36,
+      "FC": 24,
+      "TN": 15,
+      "IC": 1
+     }
+    },
+    "per_seed_TP_range": [
+     19,
+     46
+    ],
+    "majority": {
+     "TP": 36,
+     "FC": 15,
+     "TN": 15,
+     "IC": 2,
+     "recall_ci": [
+      0.4737,
+      0.7143
+     ],
+     "fcr_ci": [
+      0.1578,
+      0.3723
+     ],
+     "TP_any_seed": 54,
+     "TP_all_seeds": 10
+    },
+    "never_detected": [
+     "DEF_BOUND_07",
+     "DEF_RULE_03",
+     "DEF_TX_04",
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 5,
+      "p": 0.0625
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 3,
+      "p": 0.25
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 11,
+      "p": 0.000977
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 25,
+      "p": 0.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 11,
+      "p": 0.000977
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 3,
+      "p": 0.25
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {
+    "G5 Gate Failure": 67
+   }
+  },
+  "hypothesis_extended": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 58,
+      "FC": 2,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 58,
+      "FC": 2,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 59,
+      "FC": 1,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 54,
+      "FC": 6,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 59,
+      "FC": 1,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     54,
+     59
+    ],
+    "majority": {
+     "TP": 59,
+     "FC": 1,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.9114,
+      0.9971
+     ],
+     "fcr_ci": [
+      0.0029,
+      0.0886
+     ],
+     "TP_any_seed": 59,
+     "TP_all_seeds": 53
+    },
+    "never_detected": [
+     "DEF_TX_09"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 58,
+      "FC": 2,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 58,
+      "FC": 2,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 59,
+      "FC": 1,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 54,
+      "FC": 6,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 59,
+      "FC": 1,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     54,
+     59
+    ],
+    "majority": {
+     "TP": 59,
+     "FC": 1,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.9114,
+      0.9971
+     ],
+     "fcr_ci": [
+      0.0029,
+      0.0886
+     ],
+     "TP_any_seed": 59,
+     "TP_all_seeds": 53
+    },
+    "never_detected": [
+     "DEF_TX_09"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {}
+  }
+ },
+ "E1_primary_vs_extended_output_only": {
+  "random": {
+   "extended_only": 10,
+   "primary_only": 0,
+   "p": 0.001953
+  },
+  "hypothesis": {
+   "extended_only": 10,
+   "primary_only": 0,
+   "p": 0.001953
+  },
+  "atheris": {
+   "extended_only": 10,
+   "primary_only": 0,
+   "p": 0.001953
+  }
+ },
+ "E3_atheris_tuned": {
+  "primary": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 45,
+      "FC": 15,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     45,
+     46
+    ],
+    "majority": {
+     "TP": 46,
+     "FC": 14,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.6456,
+      0.8556
+     ],
+     "fcr_ci": [
+      0.1444,
+      0.3544
+     ],
+     "TP_any_seed": 46,
+     "TP_all_seeds": 45
+    },
+    "never_detected": [
+     "DEF_BOUND_06",
+     "DEF_BOUND_07",
+     "DEF_BOUND_09",
+     "DEF_BOUND_12",
+     "DEF_CALC_06",
+     "DEF_CALC_10",
+     "DEF_TX_09",
+     "DEF_UPDATE_05",
+     "DEF_UPDATE_06",
+     "DEF_UPDATE_07",
+     "DEF_UPDATE_09",
+     "DEF_UPDATE_10",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 15,
+      "IC": 1
+     },
+     "12346": {
+      "TP": 38,
+      "FC": 12,
+      "TN": 15,
+      "IC": 11
+     },
+     "12347": {
+      "TP": 37,
+      "FC": 13,
+      "TN": 12,
+      "IC": 14
+     },
+     "12348": {
+      "TP": 46,
+      "FC": 14,
+      "TN": 15,
+      "IC": 1
+     },
+     "12349": {
+      "TP": 46,
+      "FC": 13,
+      "TN": 16,
+      "IC": 1
+     }
+    },
+    "per_seed_TP_range": [
+     37,
+     46
+    ],
+    "majority": {
+     "TP": 46,
+     "FC": 14,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.6456,
+      0.8556
+     ],
+     "fcr_ci": [
+      0.1444,
+      0.3544
+     ],
+     "TP_any_seed": 46,
+     "TP_all_seeds": 30
+    },
+    "never_detected": [
+     "DEF_BOUND_06",
+     "DEF_BOUND_07",
+     "DEF_BOUND_09",
+     "DEF_BOUND_12",
+     "DEF_CALC_06",
+     "DEF_CALC_10",
+     "DEF_TX_09",
+     "DEF_UPDATE_05",
+     "DEF_UPDATE_06",
+     "DEF_UPDATE_07",
+     "DEF_UPDATE_09",
+     "DEF_UPDATE_10",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 8,
+      "p": 0.007812
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 8,
+      "p": 0.007812
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 4,
+      "p": 0.125
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {
+    "G5 Gate Failure": 28
+   }
+  },
+  "extended": {
+   "output_only": {
+    "per_seed": {
+     "12345": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 16,
+      "IC": 0
+     },
+     "12346": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     },
+     "12347": {
+      "TP": 54,
+      "FC": 6,
+      "TN": 16,
+      "IC": 0
+     },
+     "12348": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 16,
+      "IC": 0
+     },
+     "12349": {
+      "TP": 55,
+      "FC": 5,
+      "TN": 16,
+      "IC": 0
+     }
+    },
+    "per_seed_TP_range": [
+     54,
+     56
+    ],
+    "majority": {
+     "TP": 56,
+     "FC": 4,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8407,
+      0.9738
+     ],
+     "fcr_ci": [
+      0.0262,
+      0.1593
+     ],
+     "TP_any_seed": 57,
+     "TP_all_seeds": 52
+    },
+    "never_detected": [
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "beacon": {
+    "per_seed": {
+     "12345": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 15,
+      "IC": 1
+     },
+     "12346": {
+      "TP": 46,
+      "FC": 4,
+      "TN": 15,
+      "IC": 11
+     },
+     "12347": {
+      "TP": 46,
+      "FC": 4,
+      "TN": 12,
+      "IC": 14
+     },
+     "12348": {
+      "TP": 56,
+      "FC": 4,
+      "TN": 15,
+      "IC": 1
+     },
+     "12349": {
+      "TP": 54,
+      "FC": 5,
+      "TN": 16,
+      "IC": 1
+     }
+    },
+    "per_seed_TP_range": [
+     46,
+     56
+    ],
+    "majority": {
+     "TP": 56,
+     "FC": 4,
+     "TN": 16,
+     "IC": 0,
+     "recall_ci": [
+      0.8407,
+      0.9738
+     ],
+     "fcr_ci": [
+      0.0262,
+      0.1593
+     ],
+     "TP_any_seed": 57,
+     "TP_all_seeds": 35
+    },
+    "never_detected": [
+     "DEF_TX_09",
+     "DEF_UPDATE_11",
+     "DEF_UPDATE_12"
+    ]
+   },
+   "mcnemar_output_only_vs_beacon": {
+    "12345": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12346": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 9,
+      "p": 0.003906
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12347": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 8,
+      "p": 0.007812
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 2,
+      "p": 0.5
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 4,
+      "p": 0.125
+     }
+    },
+    "12348": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     }
+    },
+    "12349": {
+     "detection": {
+      "beacon_only": 0,
+      "output_only_only": 1,
+      "p": 1.0
+     },
+     "false_certification": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     },
+     "control_acceptance": {
+      "beacon_only": 0,
+      "output_only_only": 0,
+      "p": 1.0
+     }
+    }
+   },
+   "beacon_ic_reasons": {
+    "G5 Gate Failure": 28
+   }
+  }
+ },
+ "E3_vs_primary_generators_output_only": {
+  "tuned_vs_atheris": {
+   "atheris_tuned_only": 17,
+   "atheris_only": 0,
+   "p": 1.5e-05
+  },
+  "tuned_vs_random": {
+   "atheris_tuned_only": 1,
+   "random_only": 0,
+   "p": 1.0
+  },
+  "tuned_vs_hypothesis": {
+   "atheris_tuned_only": 1,
+   "hypothesis_only": 0,
+   "p": 1.0
+  }
+ },
+ "E3_suite_metrics": {
+  "branch_coverage_mean": 0.8271381578947369,
+  "branch_coverage_min": 0.78125,
+  "branch_coverage_max": 0.828125,
+  "statement_coverage_mean": 0.879127613554434,
+  "generation_seconds_mean": 114.23371176325263,
+  "generation_seconds_total": 43408.810470036,
+  "invalid_raw_fraction": 0.0,
+  "corpus_admitted_mean": 21.028947368421054,
+  "distinct_valid_mean": 265581.1552631579,
+  "budget_reached_all": true,
+  "campaigns": 380
+ }
+}

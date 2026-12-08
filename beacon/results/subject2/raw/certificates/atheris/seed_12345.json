@@ -1,0 +1,4482 @@
+[
+ {
+  "certificate_id": "CERT-atheris-CTRL_00-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "CTRL_00",
+  "seed": 12345,
+  "input_set_digest": "355d34b74c8b59087a2d6242ba6ed70b73e8243d1ab0d592e64fbc4732c05456",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ccbf5d67feb6be510fc43b564de5ee8effe5f67f14d34e9c32c19255610d6e96"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_001-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_001",
+  "seed": 12345,
+  "input_set_digest": "19d642433eae2029cf04c69e61e6773786189ea905d734fac9001fe79c85b468",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2510304c42701923ca8dd87e088db6bc923fcc750aab59868058c64d416327da",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.5925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.0,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "5ef4cac108b36cdb1d2f5c5c9911de44640d6c0be5579b75dd8ee17e17bef204"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_002-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_002",
+  "seed": 12345,
+  "input_set_digest": "6413123fd1d13d29ceebdf56d361ef35daa226d28e734761a474908ca5569d9b",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4ebd2c82238accec3280c7a928616f8f6e581883c952d98271d8a8d378132677",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ac607d679283738de1612e66aa910bcf185ab5739acb7af56771ec97593d942d"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_003-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_003",
+  "seed": 12345,
+  "input_set_digest": "355d34b74c8b59087a2d6242ba6ed70b73e8243d1ab0d592e64fbc4732c05456",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "ffd18dbd1be94427773540eeadc8246d8c48a3b604d5c6c0bc4a760eaefdab66",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4ae861de3eb4837e70550b4fa494de82b8f9e992cfbffcd88ce758c02c678396"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_004-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_004",
+  "seed": 12345,
+  "input_set_digest": "f984c98a414fbd6830ef1297bcc9fbaa4d00a471a95cd9759d69dcf5b30bb39a",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "33f71ed91e1b010c12b42cdd0889001fa40ba5822b0a3a0e3439633d3015a653",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f71dfc3414d3e545c87a3f655e373abc16e4db506799ac3efdb3c4fb51089bf3"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_005-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_005",
+  "seed": 12345,
+  "input_set_digest": "3f631a0e7f112e1e562e8b23f26fc11450b25147d25532078cff186b4c5cd115",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9a672f0051a5f8abe4a6b451615de944d3624741ce77dadf8c13fbc5d36459e0",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (21.4%) below floor (90.0%)",
+  "scores": {
+   "R": 0.348,
+   "Q": 0.74736,
+   "S_adj": 0.260081
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.56,
+   "execution_reliability": 0.2143,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d162a0f43e69f06effa5022430dc5e5daf66fcc4196686f3fea90016eb2b55c4"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_006-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_006",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "946f618ca0f33b96797643fb274bff5acbf1bdb585e69f0bf790d8ffe2753654",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b2fa12252524e9a3097f0ff20c7920d54eb50342781ec8dfe6ff3d715a11604c"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_007-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_007",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e34673635ca600c93cf351bc4bc9e18aaf4bb1bae49aadcbf5ad4562dbf287fb",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3c9bd2c6381ec80d9adf90aa1082fb3d952f534fc5fb5f272f5ef509c7160874"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_008-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_008",
+  "seed": 12345,
+  "input_set_digest": "5e4dde3062ee7e004825ca5d591258287587543ba615892a9a42b52e26b855c1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "00e69c775a7ae94ed2f132ef77fe850e39f126599979015e684c65a034f68bd3",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e8cb5282d3cf9a629e9fccb0681f94deb3c42ba5c9c4aa9c2c484b8d345ee62b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_009-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_009",
+  "seed": 12345,
+  "input_set_digest": "ff22b75a53c96f71561da87c9c47d07b1632351e408345ad5e1de77afff9db40",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2d7a80edcdf51355069b56624ff3c00e3686caf3eb2ee175a2ec4cfd5a1e8d38",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 495 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.01,
+   "Q": 0.9925,
+   "S_adj": 0.009925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b1c6e9200b75c6c7f81f239601044d06993a1d5e5529931fcd482270d02d9e8f"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_010-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_010",
+  "seed": 12345,
+  "input_set_digest": "445b073e73912dfc13c53875258ad829f04a3d0c2243b9991d32f6ea16eaa390",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "6cbd5d7084cb62861a449314ea0c2b8291f326cc11ca12f67f618a25c30ad5d8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (56.7%) below floor (90.0%)",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.84556,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.698,
+   "execution_reliability": 0.5673,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "a7e6e19ed24d2b6c7ceb13801a96adfaab5353176265fc72c98c9a23fde53a84"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_011-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_011",
+  "seed": 12345,
+  "input_set_digest": "77391de69188be1ec292c729e5bed3fd8e7fb305efda63ada6699c45d42b77f1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e8f7caf5c14cfcd7a263218a2c388c699a9c928fd7d23b0e1eea810edfdadb49",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (60.7%) below floor (90.0%)",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.85754,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.718,
+   "execution_reliability": 0.6072,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ee374229222ba02c8b081b542d98f3bf370774e0342e610b17406d818c89920a"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_012-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_012",
+  "seed": 12345,
+  "input_set_digest": "6870ebe0d59af4c898bedd97b8743c83a33b7afc83005d9d93d3f750cff7d0e3",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "abead6caf150d272a4640b653841c485abb34cf5a153b5fe1eb335edad142247",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 417 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.166,
+   "Q": 0.9925,
+   "S_adj": 0.164755
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3dd0aeb84dbb3d07f5b21dfe50b41b19f87cc079e7e6dd0419db2451f51041aa"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_013-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_013",
+  "seed": 12345,
+  "input_set_digest": "ab24b22569198c3a867610a220e30aa8b4e127b4916a5d374252c135e35bd423",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "f61dfc10c93c20ae75bfedcfce8f72f9556777affe28dbdff0fe02073163ec66",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "44f291582a3352eef40693e9e23adf9a89fe8d241a89039223e51ddcd389deec"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_014-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_014",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9ce6794c51deb69055a7667b69dbcce4afd8dee63dc01d595b6fc30754ee3eba",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 74 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.852,
+   "Q": 0.9925,
+   "S_adj": 0.84561
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3663820c76659b8309c4c7d406e648a105c458ac7db5dab06e97ffba705af322"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_015-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_015",
+  "seed": 12345,
+  "input_set_digest": "6413123fd1d13d29ceebdf56d361ef35daa226d28e734761a474908ca5569d9b",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2ac662fe2559246fb8a6564b1d27e3da7e94fb037c9fbc7e6f1816a1a7d36177",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d890698fbe4c422b9ab711baaf3d6154a41746701a2fa8d6495c8a3c2a137904"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_016-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_016",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "b321be80820f6e56dd572c512fd90fbfc9885fa6c7e2ae9f09f9341c62c88f36",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b2562c65beddf8bd052e9e5c1103d5f6b24071488b7fa7fb6c21d8f865834eae"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_017-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_017",
+  "seed": 12345,
+  "input_set_digest": "41d5ab3743a851b0aac8cd921463fb70b6a8e989f079632bfbfe97a88e79b6d2",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "da113a0d60638af2f261af656bb8c511e9a5c2cb1ab33c7b43cf1dc6fd39c25d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 403 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.194,
+   "Q": 0.9925,
+   "S_adj": 0.192545
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "616e7db3e057ba7bf63f1a705159be48cf22c17cb2caa669ab6afc2670854614"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_018-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_018",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "de00408ec8deeec3c5467d97b520968a83f0cffe994e9489ee5d6c62e947fb26",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 500 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.9925,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "841a887b29de0f2949d1f748db8415a66fe0e25896c7c1c65f492c98dc7ee5e7"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_019-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_019",
+  "seed": 12345,
+  "input_set_digest": "3e383f6f23997fecd14fd96a023cb82f5a724ea28f812391282fd061081d9821",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9cfed8903edec97dc44d4f586612db10140f7dd8d703ecfee12e1e60eb2aac06",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 297 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.406,
+   "Q": 0.9925,
+   "S_adj": 0.402955
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "04f39759dc5310b422116bac60e8e783d3631f4f10a4a54d46d2c75ab86194a1"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_020-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_020",
+  "seed": 12345,
+  "input_set_digest": "445b073e73912dfc13c53875258ad829f04a3d0c2243b9991d32f6ea16eaa390",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e4078ee7563173573e4b1efca7890341231ac8f64c1ebdc9027463fc407a4c1b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (56.7%) below floor (90.0%)",
+  "scores": {
+   "R": 0.0,
+   "Q": 0.84556,
+   "S_adj": 0.0
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.698,
+   "execution_reliability": 0.5673,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "33c991c4c8a2f40a135afa08df9ed0a05c94d27c447a3fcc25fb2cf79a0a7b88"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_021-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_021",
+  "seed": 12345,
+  "input_set_digest": "ef27ae8ff1c368c20b8124319e01443434901b9a40b2ab590d9e9c9c02342d43",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "451e875b845997db48ce7de680e795c267b84afbc8618b6d957db8c0036c939f",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 157 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.686,
+   "Q": 0.9925,
+   "S_adj": 0.680855
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9159a83725968546e78ca9a17462f5fafc1cfa5f2d68bfd971c4e3e879df6afa"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_022-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_022",
+  "seed": 12345,
+  "input_set_digest": "a128fc1026dc75f9323575b8abbc56abb4b87b40ea352d74109e9b38b76afbfb",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c709b81459965d6f8df3956271ed0dc0d477f9658da61b022726fc1a871c8d32",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9ebbc2820c9ba060fabbec61e5ec02f55c45e49966c977df69867d6144794c01"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_023-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_023",
+  "seed": 12345,
+  "input_set_digest": "4bc726d1e046e67bdca43ad087e0989bc9389f10667525777183f3ff8fbfea66",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "02055429d2d8d636083878d57bf0835245c605e387ea2a9ca61cb78c46a853f7",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 495 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.01,
+   "Q": 0.9925,
+   "S_adj": 0.009925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4805a26c06d3cda127c8a3de08e92240faf375c48d293b119ed961493aa7f031"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_024-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_024",
+  "seed": 12345,
+  "input_set_digest": "772db4dce173076b797dd442d745093eb6404952231de60731199ab5c8a604f7",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "12e909637054a443ce330a66024ba31815202182b3b5427385c0b17e969e70fb",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (85.3%) below floor (90.0%)",
+  "scores": {
+   "R": 0.016,
+   "Q": 0.93754,
+   "S_adj": 0.015001
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.872,
+   "execution_reliability": 0.8532,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "78197f194a3965ae100b2f3dca5b9103801646af7064076c630c2cf2f08f6826"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_025-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_025",
+  "seed": 12345,
+  "input_set_digest": "e9a6bfebd00903ac57f05066806444ce1a584009c1b3cc61001f52283dbcd39f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "42df8215ae91f5d8470c3255df7317cb0b3f4c40d10558b2b542865b22b49bcc",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (81.2%) below floor (90.0%)",
+  "scores": {
+   "R": 0.216,
+   "Q": 0.92338,
+   "S_adj": 0.19945
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.842,
+   "execution_reliability": 0.8124,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4fdda1d499aa95b6cf21cc0777bb92fbde659ed1e5fcb312dc19f5130662c6b6"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_026-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_026",
+  "seed": 12345,
+  "input_set_digest": "b2c9912f211a4630fc3e516698ff9c04e350c7a753b1f8b05000077caae5b3ef",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "0d8fd916ef841501676690140fa60984ee0cc7bb235959529e37f32f00a7bdc1",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.416,
+   "Q": 0.6757,
+   "S_adj": 0.281091
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.416,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "1596a350e8943674c4a2bb441fb4c41eaeb88cc60e73782a3371a5db622d3c1a"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_027-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_027",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "82e6c8af6b91e43697332c7a1c1a6abf2ce7d7722152f5ba37c369e806821b53",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 245 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.51,
+   "Q": 0.9925,
+   "S_adj": 0.506175
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cd1ee5f7f299bb1990b6e7720d575d01cbd3356efb5500d20df724c785faf902"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_028-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_028",
+  "seed": 12345,
+  "input_set_digest": "69244ecd0cbb477aa4ca879e33e804c1d23ddf8bf3822b8891ee0b33163de75c",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e471349410dc57a16e390a3f34d655fe28a381507fa2f311511235005b98690b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 408 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.184,
+   "Q": 0.9925,
+   "S_adj": 0.18262
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "37bdae81c43398096e681bb63401f4830cbdedb15b1a8aa0e7e4a9add929139d"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_029-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_029",
+  "seed": 12345,
+  "input_set_digest": "48e65ff1362e34011ac8e8b782467f62bbbb18a2058610732bc65765d37ed000",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e40fad82d7d0ae932510c49feb528981f5fa4679610c38ae1ab2d498d3c04f99",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 417 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.166,
+   "Q": 0.9925,
+   "S_adj": 0.164755
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "eabde6436f3bcf10713824b8067f848e20c6563632021e137fe3ecbfe386e2bb"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_030-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_030",
+  "seed": 12345,
+  "input_set_digest": "38cff80677e9fc74b3b763dd6a5438aa4d7ff41784d7e80ae0ea45a09e795166",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "df956ca488203ad3759df044d31b444db52d6f4f00e9c2e341741c357ca0fa96",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 395 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.21,
+   "Q": 0.9925,
+   "S_adj": 0.208425
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "de65d3002239f80dc968e0dc3a02ffcb0634bbd2a6b2684d701631f1d182a75f"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_031-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_031",
+  "seed": 12345,
+  "input_set_digest": "5da408de297e525cfbcc087ec4525608cd602a2f7a8edc1d7ff56a1738cb6b6a",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e154c37755315175d1e1d5b95b97f6346bedd95dde0db7707aefadddef3c7f72",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 157 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.686,
+   "Q": 0.9925,
+   "S_adj": 0.680855
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fd03bb7f7215ad02e0f4287da84d4774ddf80977cb0a9f2991b4d6b0f764af64"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_032-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_032",
+  "seed": 12345,
+  "input_set_digest": "ca3dde45c40cc8685774caa0c5f1dde01e9563f2bacabe796382f012a591ac02",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9c42acb52b20a42645578f05fd10dea993d37fc227c2b0ae5a4dc46caa8d36fe",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 397 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.206,
+   "Q": 0.9925,
+   "S_adj": 0.204455
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cab48e28cbf0f20471a56e682bced62d863ef9cafc3017653a23c9604602a0be"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_033-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_033",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "92b00ffa5e176f1932f3abd97170a628e1fc46ff4b65b11409c9bbb8d5a49726",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "199731b6c5a614440d66c047afc40d13cc339129f66cf2768484733ce6241d95"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_034-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_034",
+  "seed": 12345,
+  "input_set_digest": "772db4dce173076b797dd442d745093eb6404952231de60731199ab5c8a604f7",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4dc7c908845e6067cba40c5ef9281a4850e994361a2f9b1b8787e46e0a860015",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (85.3%) below floor (90.0%)",
+  "scores": {
+   "R": 0.016,
+   "Q": 0.93754,
+   "S_adj": 0.015001
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.872,
+   "execution_reliability": 0.8532,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f199ffc1bc3246cead91e0d291a30960c3faade3c49f856384731f075b4e5b46"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_035-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_035",
+  "seed": 12345,
+  "input_set_digest": "c9bd27286575b3a267fa3738953d7fc69006bc20cc758e7ec6a78b9b36e76a07",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "454fae038e52468f3db213cca80170123f8885d7d8601047ef87d97d95cc62ce",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 76 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.848,
+   "Q": 0.9925,
+   "S_adj": 0.84164
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fbd2aa23ec36c2e34dcd482902036525fbb9b500f460c812e063d984e654e22f"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_036-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_036",
+  "seed": 12345,
+  "input_set_digest": "2eee89d403bd38cd23c19615b6e978214de4247e246cec5b9b9e1414c40e7a17",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "3889f48c9372d8b68da088466fcff61dd1dcb029fbe88ae29aa4ea1ce16e1883",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d0d0c93b1a6a8e67f1a9fc51b19993981398d3dbf6a93f80911e6043e099f365"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_037-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_037",
+  "seed": 12345,
+  "input_set_digest": "ae7d12c778815152eb181f66e9013a481eca8155eef1e6926531404120e0b7a5",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "6b03edb5e4e55a12726ffdbb6a23f0703f355e3bd9bf31c2dee47f37f5680e28",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.024,
+   "Q": 0.5973,
+   "S_adj": 0.014335
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.024,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "19684342317bac27c66366533b312bf22417f4d079f8c3597ef723926c4b89ff"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_038-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_038",
+  "seed": 12345,
+  "input_set_digest": "8de1de154b8c702b6147216c5282aab6fd6c567022edf7f8625d7545032e5620",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "90933e408930d96901a7641e497c7407c4fe5eaa4c4b5fbe1958b692f724ca82",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 486 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.028,
+   "Q": 0.9925,
+   "S_adj": 0.02779
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "96864fabc008f9c3928ab9d02173e6403c697e2beda1997bea72d411f73ddf6a"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_039-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_039",
+  "seed": 12345,
+  "input_set_digest": "7a8f24efda4f3a0be63d38b6e0b3dd0b0d620ffb26bd7f0ad4c113d8e8b5a870",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "86d2fffc0055e4a23d45492a98bd5c96b401beb3ae7ebde776f1abcfb5928af8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 168 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.664,
+   "Q": 0.9925,
+   "S_adj": 0.65902
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "57febbc258477461b8a923f497dac301d5fa5c6132af091ddc815a434344c52c"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_040-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_040",
+  "seed": 12345,
+  "input_set_digest": "3ab1a4fb472c26f1935b9f71c940ce0c00494745ceb91a2d7495c152d0ab8889",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "7fe34cb61b73a8f33ac6061286ba0ff4e188f69a9f9d7a5ed07dd347700758f4",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 275 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.45,
+   "Q": 0.9925,
+   "S_adj": 0.446625
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f2c9facb847aecd1870bc28becdbaf6b3ad05b98f0a563eaf2c9ad36081329f2"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_041-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_041",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9cd75725e4175a7472d8104e08a622acfce0fdb3ac4bcc81ca24e3cf110c71fb",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "65433770583caa61bc2cc13e141996174286c10d3f1b5e59da075320287ba623"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_042-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_042",
+  "seed": 12345,
+  "input_set_digest": "c558ba8772f0af8d29edd49e0d3c61664d5734c28593395d7456dc4eb34b676f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e718aef122ddfab96b81bc43ee2a57ef76e86ea9d6adc3b1d772e0fe672d2099",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 489 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.022,
+   "Q": 0.9925,
+   "S_adj": 0.021835
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "0e54eef0198943dd335271957b703ec951f7ce028dfdaa118ff845ecb74c2128"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_043-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_043",
+  "seed": 12345,
+  "input_set_digest": "2102f2f96e8ab505b6eefba0a4adc17d01e3b1e3ddab77fe255c3f032e214b54",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "400f3497db25ae62d4b67914dd046405e8f164125327f7c45f92513cd142618d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 372 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.256,
+   "Q": 0.9925,
+   "S_adj": 0.25408
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "268354c7086f8ecb8adc7df354799d9e8ce47b325e582a251e3bc25312ebd792"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_044-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_044",
+  "seed": 12345,
+  "input_set_digest": "c558ba8772f0af8d29edd49e0d3c61664d5734c28593395d7456dc4eb34b676f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "b9a0bab06a24568af0089b7890cbc442229ba02f4e9bf1ddef82afb68608322b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 489 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.022,
+   "Q": 0.9925,
+   "S_adj": 0.021835
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e11f00304c1db2722771281be054f6f0bd58bff1f08b094794416fd3141c318f"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_045-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_045",
+  "seed": 12345,
+  "input_set_digest": "96d02becda7cff1ab9c6104f40e0185a7f9dc5f2f5972d60cf7cccee51ab2fb6",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "7c3e59854428a9cc20eceeb33376b60b7627124f63ba6047c9333a448569f9db",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 254 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.492,
+   "Q": 0.9925,
+   "S_adj": 0.48831
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "17298199bf74316f374ed38180bb469b6826e6df86415dc633c3240daa31dcd7"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_046-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_046",
+  "seed": 12345,
+  "input_set_digest": "8b87de16e9732817212e27ff7bf2635ae6b29a2edd86e60be087631802c610b5",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2e069ce977448dc3fa78341c829dc3552321f87e02277ea143bc28828581f91b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 248 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.504,
+   "Q": 0.9925,
+   "S_adj": 0.50022
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6dc9ccabeb3f83755816a1553d9c732e312c3b68abaf78ce77b2e9fb61b90818"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_047-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_047",
+  "seed": 12345,
+  "input_set_digest": "58903c759b397f471cc8f41bd4f8afdf0c76f9230d940aab7002fc29e88d1c30",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2c098cac73c689eb3d3e91bca1c2b497eac7e6710ab96a98e5345cd754b3a6a8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 427 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.146,
+   "Q": 0.9925,
+   "S_adj": 0.144905
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "744720ad4f90d02d27c422a973087b72cbf17fb618b424e078e4b4bce6adeaac"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_048-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_048",
+  "seed": 12345,
+  "input_set_digest": "697616960f7a31f258af5f80f6a737a340a7f4ddb146234b231b742b071e91b6",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "3b11e767521df703f19d81b272612138c6cbe9c7afa69d8cb59183cc31821ebe",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9516dc6c4445e73155093cd92cb40e076492e9cc5d099db0e773926234eb6159"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_049-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_049",
+  "seed": 12345,
+  "input_set_digest": "649d76a9fef75883fcdf1238be4d3c211cb7de562c8016bb1ababbec76d01544",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e5ce4b35db3d981a68bc7f4e5fbef1736e5e1eb0b6860d9960514f9412c89b9f",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 99 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.802,
+   "Q": 0.9925,
+   "S_adj": 0.795985
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "aa0fe0c566a01ba1c4e559890b8119d50c83db11710cdf4c02f00e4319dba22b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_050-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_050",
+  "seed": 12345,
+  "input_set_digest": "ca3dde45c40cc8685774caa0c5f1dde01e9563f2bacabe796382f012a591ac02",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "da6ae876bdd9322569d999006480276ed3aa0cb20bb962415fb4f5d0d83cc060",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "596c6d3a03ce4acd27e5967267e1c876ef0741db1031c1f263c6465236c06698"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_051-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_051",
+  "seed": 12345,
+  "input_set_digest": "7251b2a0eef1406328f736421df6bfa2c79a0ee63302c34dd961dd89e5e4bd74",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "98335fcc6ce0bba0dbf8fda79c0b6562dda2eb8867b3d0db85841b85c673f2e9",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 496 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.008,
+   "Q": 0.9925,
+   "S_adj": 0.00794
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "42768964161a4849048faf5cef8f18ad617a86b63ad8df93fe54f33ff17826ae"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_052-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_052",
+  "seed": 12345,
+  "input_set_digest": "e15dfc690a4779960d307975e40b9062e37f06af43f38d533a49fc24534eede9",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "5450fae9332ff6af0b6b5b0cefce0eda926ceed5dfadb95abd0b42399fd35374",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 492 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.016,
+   "Q": 0.9925,
+   "S_adj": 0.01588
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6a4061cad2d49faf68041e1b073eb5ac06025d995b7bbe51461bc9add0429b63"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_053-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_053",
+  "seed": 12345,
+  "input_set_digest": "010922c06c4e24d2bb1d173070ceabf3126b9e58a1613b4df90b3cb58b371f1f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "bd17ef83b444ed7329e1d8ad59f0ed5af16875ec605f600332a723bc0e202f0e",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 317 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.366,
+   "Q": 0.9925,
+   "S_adj": 0.363255
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "db1803d78fe278bc917fdd22653420701f34c473e7c5f37fed70784d13fda110"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_054-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_054",
+  "seed": 12345,
+  "input_set_digest": "590b01225f7d83ed420955a2bdc47596aeb35bba3b9aafe02c49dfa30dc2afa1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "7e04cc09b4dfdb7fcdbe459bf6f5953a4c0a2c32acb6e28b374c5c68235c1104",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 292 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.416,
+   "Q": 0.9925,
+   "S_adj": 0.41288
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "72624c65cb19a195215a1599b215ff1963d757f0cf59ae3d22b0cdde67adf680"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_055-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_055",
+  "seed": 12345,
+  "input_set_digest": "1c440814134d69c6437949ae7932966ee3a408ef1ae400e445f10e908faa9e58",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "d4593673372b2f8f9011ae8fe8010100ded77bc8b9e2704774751b658d4fef54",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 334 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.332,
+   "Q": 0.9925,
+   "S_adj": 0.32951
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "652e5936ae278e229d04ef7867f757d5056adc40a314b65be8bc60ace1a71956"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_056-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_056",
+  "seed": 12345,
+  "input_set_digest": "41d5ab3743a851b0aac8cd921463fb70b6a8e989f079632bfbfe97a88e79b6d2",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4efdf424934a7cfdf637539a762ccd0bb23a85bcd14d9cef358b9a5f9e026e81",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "a0086822569dc3f4c22601db67bb25cc171c494329418b028a82bd88f3f98b0d"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_057-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_057",
+  "seed": 12345,
+  "input_set_digest": "69d1ac43e8e39bc7487c6f350006041adc8a672572ba3bffe0939a662b61f503",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "cec837e8364efb6b1fa9235651ebf7ebdeeb1a59c7dfc8257e93eb0389ff56f6",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 126 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.748,
+   "Q": 0.9925,
+   "S_adj": 0.74239
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "37f9d2cabab05bb3b4aa3152db175a1bcd96c63574206983290b5569ae57b9ac"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_058-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_058",
+  "seed": 12345,
+  "input_set_digest": "ca3dde45c40cc8685774caa0c5f1dde01e9563f2bacabe796382f012a591ac02",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "8479569a4d2334dc606f0875843657423eeee3b61daae5be8e27868a938b6869",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3fee492e688c5bf2fe6f2d6bd419b159e711c94a7f6ff1462a007d646fbe0245"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_059-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_059",
+  "seed": 12345,
+  "input_set_digest": "7e3d01d5d7e4fb95ad09f0c4c0fc9e6bf06e72e5067c1e13080f75f4a8ade44e",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c82cea29deb2f1e52ffd139534846f525f1e744d01ba1aaebf2819f70185d863",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 203 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.594,
+   "Q": 0.9925,
+   "S_adj": 0.589545
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7ff03ff77968882806e5fafd7fd942aa7132f01b010e8154a625558ad49ed338"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_060-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_060",
+  "seed": 12345,
+  "input_set_digest": "5e6b7e66e472d03f2903f380f9d52a2e36960a861966197e27ec8e47f94831d1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "d845e59b479199748702e73c47103a02681bd0faa9ee6cc1ce6a4d3c09ca03ad",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 77 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.846,
+   "Q": 0.9925,
+   "S_adj": 0.839655
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3c55af2dd5894f6bac6afdbcebea3970593227fb70b976749c2790ad20d08d04"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_061-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_061",
+  "seed": 12345,
+  "input_set_digest": "7e3d01d5d7e4fb95ad09f0c4c0fc9e6bf06e72e5067c1e13080f75f4a8ade44e",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4d28da7650105a43ee145a5471497f53f3d81fae2fb7bd82618f98c94fa55ea9",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 203 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.594,
+   "Q": 0.9925,
+   "S_adj": 0.589545
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7e97e3e9b7c5e9be41029723a58b6028428c30ad6cad58c8dd6a97693a454930"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_062-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_062",
+  "seed": 12345,
+  "input_set_digest": "545cb9907f5d9b7acf5d3587f2d736e1105a36387da511b3a5cdf8e1fef40d90",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "1a76a51c715dbf4d5f2e3284696b085af6c6cc6bd746911d8fea06b2fcf205f0",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.376,
+   "Q": 0.6677,
+   "S_adj": 0.251055
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.376,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "bc8bec887e4f46eacadc38072a17fc162a86a8d192f846734015e4a075b0002c"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_063-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_063",
+  "seed": 12345,
+  "input_set_digest": "f8a1f2a9f93fdebca71013cf2dc9fc2e8f063c0acbca5c0109449177660a328f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "ab6c73e3e0b51a7ad294c57f34643e8eb9ddfd5cd6df170433fdb5dabf74b129",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 292 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.416,
+   "Q": 0.9925,
+   "S_adj": 0.41288
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "579f95f82b7a04cf7e64c2c7ce6d84f95879af2c7496049eebccca0d16f8a3d7"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_064-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_064",
+  "seed": 12345,
+  "input_set_digest": "30b9fe43bdbf9f47802ad516e1db91e2857ec4fedd01bae6963210edbb841ee0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "3b47b165ffd54b97aa06caf7b8284440dc0a4e0910daf53328e8d8d2d5e744b9",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 235 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.53,
+   "Q": 0.9925,
+   "S_adj": 0.526025
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3af5e68b0e15e173a0f57cf9382f532333eb31728a2dcee8560d9d0b44b71eec"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_065-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_065",
+  "seed": 12345,
+  "input_set_digest": "17a3f01a68020da0db172c6493e0cc6c39d8a49410ba0dd6973b7ff2fe091a85",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "a10dc303e5b15140c59a6dc21dbaad9b630dd46a83aca713e619f80b12e21892",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 294 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.412,
+   "Q": 0.9925,
+   "S_adj": 0.40891
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3322fdb2ea9e202c312bc2b695ea53bc86aee1aef778cf25267e915277b0bef0"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_066-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_066",
+  "seed": 12345,
+  "input_set_digest": "05d3f9748a3ce0274ef84fcbda966a9422461f20a37adf9599372c357547e1c3",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "9b2cb941bf7cb45aa96bfce9889d848bdfec628374fb35c8f27f7bbe72a0e234",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9957dd52f07633c4e52161d24b2c218796046e2bafef21cefe8b97450627c4cb"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_067-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_067",
+  "seed": 12345,
+  "input_set_digest": "2b011d961679244e629955c4525be430cc0ae778b84a63e09d93c619f170b66b",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "6a20283c22782919ac0568ba8fd863178b36ed8a32ca9203d5cc48806056b805",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 117 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.766,
+   "Q": 0.9925,
+   "S_adj": 0.760255
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "209b0e724c2a7a2dc1dafd830cfc7f7c0ff7c53b3181000d9eb79536cb545956"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_068-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_068",
+  "seed": 12345,
+  "input_set_digest": "a4ed8b60f3805717572ec8c50eebd6dc45039b4afd90892b55ac10cdb79b4df8",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "a759ca4122590e162e63e7165e6b69270d6190996f2419d19b3daa10f2e2cfd2",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 176 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.648,
+   "Q": 0.9925,
+   "S_adj": 0.64314
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "114b39c76acc0b2c180b3adaa6df12c86e71444bc158738171fffd0b20bd82fd"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_069-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_069",
+  "seed": 12345,
+  "input_set_digest": "266de78ad9ae2fb016fdd4dd03d43fbd5b58b0d3f813f37932cbf2dd95740487",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "8f50958b274d2bc9b99f992deff88b8ef7795f7d3b0879a6301015d8c6ff052f",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 57 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.886,
+   "Q": 0.9925,
+   "S_adj": 0.879355
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9614ce1a6e1123dff682915df8a6ae948dd3b71c5b38be74d7bb1857661af79d"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_070-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_070",
+  "seed": 12345,
+  "input_set_digest": "4f7bee1aa3662784001e03e6c9e27cc1ee9d06ef1afe980387480b4cf3e9f7ab",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4a8d8a4da980cb5277b2ffde992aa248bb0f1b26ac9999aa132821c4fe1e5115",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 285 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.43,
+   "Q": 0.9925,
+   "S_adj": 0.426775
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "70e652d5181a300c834040d75fda7248aaf8d28a3f0f1352e7d3448fe6f7965b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_071-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_071",
+  "seed": 12345,
+  "input_set_digest": "f8a1f2a9f93fdebca71013cf2dc9fc2e8f063c0acbca5c0109449177660a328f",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "14697991bb8f186e00c5ff1e773b2d316dcade74f4e531158efedf3bd64dd7aa",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 292 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.416,
+   "Q": 0.9925,
+   "S_adj": 0.41288
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e0813b6ca4c3e4dba7e9f70d22fe380d474fdd0f16bdd9f1fb3fe37117ed258c"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_072-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_072",
+  "seed": 12345,
+  "input_set_digest": "20424d731decfe4e487b9457a3e196752a28eebc3c5eccaf6737c2b838f639c3",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "41be1ad983a988656652349e953ffeae7469aa985452d218b01cdaf90b8f5c49",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 167 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.666,
+   "Q": 0.9925,
+   "S_adj": 0.661005
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "57c5d17127b27ea00e0688379fa9ce7b8ca9558beaa69fb02ad9e0f4e7b1b30a"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_073-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_073",
+  "seed": 12345,
+  "input_set_digest": "8820f03c1545a9b1b9fa63e2d97a342c05f21d76d656ac444d47299f162e7d10",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "8a8d4e6dda284d2933db30e4265a31afbb7f5d018295881c4724c468adfc24e4",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 193 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.614,
+   "Q": 0.9925,
+   "S_adj": 0.609395
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "24cfd8ba0d57af668a89080f456652b0acbf6d12d05531036674662ff5fd6abf"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_074-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_074",
+  "seed": 12345,
+  "input_set_digest": "291361557462f392746a6c0e539251b4da58c62c6af98f75ad2091f78e0a6cf7",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "b44ef98c4498816f78f99f4aec79ae1a32b80ba772de6e76fcb7881df1584cf8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 153 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.694,
+   "Q": 0.9925,
+   "S_adj": 0.688795
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "80319ddfd053ca931da7e439c6d45ff34b4b1a78fb7413d4b01efa0f3fc05392"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_075-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_075",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "0f64258bb8da37b3b97c06b57adea29570d944efa068d1bbe280d2e657974199",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "144ba654e390c6776ed4d5f40c72c18b790947c0453a831c4b75db808cba7a4b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_076-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_076",
+  "seed": 12345,
+  "input_set_digest": "355d34b74c8b59087a2d6242ba6ed70b73e8243d1ab0d592e64fbc4732c05456",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "30a5fab9fb2ca2a82425c56d02f981917fbec1cfb97b69f281f0b4fa63890c24",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f3fac92234cca1ffd123f53758e6e236761adc3a46553d07b653f2ca4c4a35c0"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_077-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_077",
+  "seed": 12345,
+  "input_set_digest": "772d41b44011979bb3011420f7cf29bd98da3d77d021162804c489bc7f8f2250",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "735d3429e63c2290d7cc7b0d26de05041caece49c1b78df1ec7dfe3f68704279",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 23 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.954,
+   "Q": 0.9925,
+   "S_adj": 0.946845
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "8208a42079193683841305971eb1482c69c05f9e93a9ddcb05f4c63b08de0a9e"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_078-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_078",
+  "seed": 12345,
+  "input_set_digest": "64995b3648e54b6a360f39b6dea1ec93e14b88c02425f28699c4d8b72549d29a",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c144a6b074f28461318ae0d39a339a0f8f2fa04685cffff1c83784b7da0dbabc",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.474,
+   "Q": 0.6873,
+   "S_adj": 0.32578
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.474,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d9f9cfa1d1e88ab24584832a033d94364d15e4775e6fcb03591ff9e7cacfd90b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_079-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_079",
+  "seed": 12345,
+  "input_set_digest": "f1161149be5e274df48304f160231a00f22c327057d582489e846ba0465fee37",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "b9c7a9aadfc65d68ec29e73a6c746686709efd9c83ce5ac975785e5001d4e341",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.462,
+   "Q": 0.6849,
+   "S_adj": 0.316424
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.462,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fcc7c89df228dc5a60497b63e2cc614982e08a44c6b1a63856ec445c3b14913c"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_080-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_080",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "6238ab70dac73a66abc3df0089c4968a05761944ba923f5aad0b383b7fdc93c3",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7cc59ba8ce9db1e5566cb901e6ced795a8bc18ce7d661e70878ea693f8c7e1f5"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_081-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_081",
+  "seed": 12345,
+  "input_set_digest": "de95d1185da6f568435cdf6189b521612f18315916a57133fc169814a8e8e75e",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "d8022922b9d946e44a4a09bde002d33987858186dc7d0dcaae6b91daf65e75a5",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (0.0%) below floor (90.0%)",
+  "scores": {
+   "R": 0.432,
+   "Q": 0.6789,
+   "S_adj": 0.293285
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.432,
+   "execution_reliability": 0.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "3906b5a2bfdd6f26960eeb38537d226c43c6f276ddee7ed09b1dc8b1285a9da8"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_082-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_082",
+  "seed": 12345,
+  "input_set_digest": "3cba87d700f53755d81f0804306b37f19b197e6c7073068274d9132772757b97",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "fec8252ae8c379419c1497bb7091337b5cc38f2a5807c4380e1a43c6054652db",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (22.7%) below floor (90.0%)",
+  "scores": {
+   "R": 0.564,
+   "Q": 0.7507,
+   "S_adj": 0.423395
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.564,
+   "execution_reliability": 0.227,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c01520fcd0c5ab63cf2fb1ee59e5bc56fc15fa7766956b9f7ebc1932d8595a76"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_083-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_083",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "f0c9eb41b24a081d6ea46519b70f31bccabb38eb67302995c56de41797df342d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 245 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.51,
+   "Q": 0.9925,
+   "S_adj": 0.506175
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6715fc2e59dd6b9a6dadb28fd72baff7d66a71c1dba903899097f3ea8f7f514e"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_084-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_084",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "e7f8df84c7d5fc1c35d24d9c052bf29631b118fda837224e68781596f7d4c0ed",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 245 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.51,
+   "Q": 0.9925,
+   "S_adj": 0.506175
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6e5239e251e22def9240582ff4e405c5e4006dd1ce874694440f5d33b9e127d7"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_085-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_085",
+  "seed": 12345,
+  "input_set_digest": "8b07d25e3a574a020b635e275741db9e7b374888a898d99565231a71923f6f5a",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "2c8e9ecb2386b13004e3a9093af6efcea0d78dd2cdefa00f9e2233547da171b4",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 34 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.932,
+   "Q": 0.9925,
+   "S_adj": 0.92501
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "09d7499422f9894b0fda11fbdd2ff6349c04dd62d28637f7b8ccfcb273bd0fdd"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_086-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_086",
+  "seed": 12345,
+  "input_set_digest": "b80a59493947f987f64c4245749561c06df8fe56649b68dfd3b880209a813647",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "82c2091477ead92b758382c21d84d6fee1de0de2d4947c39080e53ea022c1f5b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "040514eaac97eabbb76d3c9b393d10df3fcfc09359c07a506bbee6100d8c808f"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_087-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_087",
+  "seed": 12345,
+  "input_set_digest": "88e52044990b1e0964233f07d71c20c98d5a342bdcaeb65113d184ef358dfe95",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4f2fd8c563a161ca3aebcd083af12f851b1e86de4299ef7e95bfc48aee006071",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (30.5%) below floor (90.0%)",
+  "scores": {
+   "R": 0.59,
+   "Q": 0.77152,
+   "S_adj": 0.455197
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.59,
+   "execution_reliability": 0.3051,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6c9328e030e4c15e682038da2ecee0b4a145cd5b355beb0742be1a8a0074b914"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_088-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_088",
+  "seed": 12345,
+  "input_set_digest": "80475b9cfd74a9ad2b478f6cccf1cbcce7c44ff03259ceccb74b7520b855d973",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "a08f0d738cb3fd481ad63cc062b4aa847a8882eb51df6b240f3d8205482a98d8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "INSUFFICIENT_COVERAGE",
+  "verdict_reason": "G2 Gate Failure: Execution reliability (1.6%) below floor (90.0%)",
+  "scores": {
+   "R": 0.504,
+   "Q": 0.69648,
+   "S_adj": 0.351026
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 0.504,
+   "execution_reliability": 0.0159,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c20fe1796ba33216d326bb9fdbfd85d3910bf6a89ec1de22cee260a1ac73e248"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_089-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_089",
+  "seed": 12345,
+  "input_set_digest": "23da87d1f3fa6acdf576e7d852c63ab01083ae59a96688263d75c1677f0653e8",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "162719b133290f635c70666d04c4f218572138f9f3bb0f63ce3b0dcbd05fae04",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d91ddc2c432539d44c70abb49408d705d8ae4293a26f6ac0a58e046253984ac2"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_090-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_090",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "775de8a74f254de8fc9fdf28eec2e3e45764f76111ac8511f94c3ea8c31c8c5c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7be7590f2ec3645a27923dbde94b09187a895d297aa0d7b9d0fb35c66b7c7c91"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_091-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_091",
+  "seed": 12345,
+  "input_set_digest": "5e4dde3062ee7e004825ca5d591258287587543ba615892a9a42b52e26b855c1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "323a8952a36ab5c0be43397657204f7d63ade8ab6abc186d520348f02e9ca002",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "762f34b1aef51bf09308372a3997bacd6f49c8f3a02d36dfafd3ccaea051a5e3"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_092-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_092",
+  "seed": 12345,
+  "input_set_digest": "2584315a61cd94d3b2ecfeee97c89f166afcf5dc5a371d590457d23a9ef110c0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "bf8c798653aec872f98f034747d5ae09e84f709d00319d26d94fadda753a1e9c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "252cb3e688ba14ce1245b42869a18a0f085ed2e38a53f313662485be76e66cc7"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_093-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_093",
+  "seed": 12345,
+  "input_set_digest": "1cfeb278f57935af3c88f0183c7a98a6ea4436ffe562606bd5507ddf0d0d7bf9",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "6477bbca93932f77a863ac68ecb7c83d9e4964b9de05b0a6c7862563356b1e7a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 31 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.938,
+   "Q": 0.9925,
+   "S_adj": 0.930965
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "85209a5667fd3152a8b89563fa0a2fff77cc95d9699e6b0b9440c5f57b58523b"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_094-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_094",
+  "seed": 12345,
+  "input_set_digest": "f7a4a0642804026703e6858f30364dc01e7f1727f2cf9c44ac84e783f9b7f6e1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "95c0506ffb772a51e79510ad4f6fe437a4cb9b34b13e0a14c5950b0183f30a93",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 30 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.94,
+   "Q": 0.9925,
+   "S_adj": 0.93295
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "8e2e61b0490ebdb3b2c9eb0e331da240f568345319b4c6fc1be7ddc79f8e0517"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_095-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_095",
+  "seed": 12345,
+  "input_set_digest": "ca3dde45c40cc8685774caa0c5f1dde01e9563f2bacabe796382f012a591ac02",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c26bc29f0fe7e18c54006b6ec2dcf2b1f31abf0dbde13153ebca53c18b4ce1e0",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e0363d83040f880635d8dbdc9719abd9bc956ab14309d5a1c8c8897ee31230e4"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_096-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_096",
+  "seed": 12345,
+  "input_set_digest": "f04d49f794b6c75a997d1174fa131fb3d2e39c46ecfa4cdead6374436902dc6d",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "19754115a891f150d03febc9c9fc0740bf864f435098e928995cb7d8e887e6f6",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b792173dd6d4e523b91d10d7f8eae700ccfbefef1c1ac9dc7e2e2ace33fa40f3"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_097-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_097",
+  "seed": 12345,
+  "input_set_digest": "65892cd55d7f7e917b7a15740fd704efaca731ed928ac7f80f3fa3c632849c19",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "7ea95464cf13d8fcff5e6d6f719e7a63a5da6e0b930fa1a775defb6b64d2da6c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 26 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.948,
+   "Q": 0.9925,
+   "S_adj": 0.94089
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "a5f7cf587153dfc15e7101c635917298e8d7eed68598578b320de1fd8a18f69e"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_098-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_098",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "45a606be33f2407b751ec9ef5eaef954748d0605e171c1a8100972d46b00c3a0",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7ac8f2630c82ddd777709d7b9c5d164675c6d5f27948e36bb79daadf7216e8ac"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_099-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_099",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "183da201485f2ce4dd000596f8367c0fd31653b39cd57b420e73c69d584abaac",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c97d3cc0083108145de39c4430f7d6a8cd5aba86ca05370c4c9ddd243330f28e"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_100-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_100",
+  "seed": 12345,
+  "input_set_digest": "7d3db44a1c70ac1909cef23d4bf89163326a8203916f52fd73150520aa2bc468",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "a940ae18666db3d02c29085be13530505dc5e8493f561fdf8b209a4c36e5de7b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 32 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.936,
+   "Q": 0.9925,
+   "S_adj": 0.92898
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ac92fc2f9d30a05f2e5efead4ffac2b91a3f5c820ca5032eb2d1495008b378e9"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_101-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_101",
+  "seed": 12345,
+  "input_set_digest": "049b1ba6b03f705c57ee41063411c11736a3bf6c000b25d5af38b49f3d8445ca",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "c2e74e0ed50ff382a6f9f4a81a36fd84bfa90c7959237c0975fccbe5ec6f53fc",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 32 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.936,
+   "Q": 0.9925,
+   "S_adj": 0.92898
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "5bcfd402615f72ee8134a23760ae4db2ddddfa91d4282881afe5ec6cd6292671"
+ },
+ {
+  "certificate_id": "CERT-atheris-MUT_102-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "MUT_102",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "87e57e3117bcc6be44219cbd8219c13f8ef2729314b2a1a0d1e58d441cb7b36d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f659137a4e40ef1a9334cbb99b2465fc79f0bd67060a33a48ed9294d54edf31c"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_01-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_01",
+  "seed": 12345,
+  "input_set_digest": "ca3dde45c40cc8685774caa0c5f1dde01e9563f2bacabe796382f012a591ac02",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "ae63b33656a6173c345a973fa84f8b79f3c8df0634d6c34a9c58d76c225d972f",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2ab01ef43d17c80bbcc659052d0c227ad482bce697e036daac7b7b5d7e00a9e3"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_02-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_02",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "d428152f76115fc5ccca69027ab5ff7b8a29844ceb1902c0c5f671fe494c990c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "71ab9c637eba9b8ce9c1a4b10a59c6fc035c9f8f7e150e67d8e2ae028aca0b3a"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_03-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_03",
+  "seed": 12345,
+  "input_set_digest": "e7ecfaf1c884ad41ea4f70578941a2d41000257976e68b6c075131d11906e3a1",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "40a31cb3b16a106ac2b86c946d15c80954a74d750ef01df0d7f1bc1a60fb7302",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "07bdf9e6b99408ed2aa40ad7b18e22a3c3ccbbc0c4fd772bdaa8dac9593a648a"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_04-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_04",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "1c52e553667a374ec6768e3dc2a762c1fb182ecb043d71197e3039f5e96eca01",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "357e0f5d42d0977a9b089a918e581c28c47646ff63b684d49e79a3cc4b607cc2"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_05-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_05",
+  "seed": 12345,
+  "input_set_digest": "6fb4e7bdca5a951bd6af1d73bb07603ee42058f9e1417e8beb9bec0af98d6da9",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "f381064f52db485383e7a60c3e61af7897015555b405921e7dbe33476bc84c86",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "453fcce4b6ed9fc1c8c635d810e280c02704cca8a2333c97ca26422c2af64ba3"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_06-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_06",
+  "seed": 12345,
+  "input_set_digest": "0e85b64ea7f206f5b4739699bc09083e656e927c41c2f945d7a9a2021b4ba168",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "4473b3ce8bf266f01a92c68004c7c4ef11e5a3fe30882868ee9ae2d8b06b0a17",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f9bae2c3346510bd5423719f6e970446bedfa9fe266e7188cba60621b0055472"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_07-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_07",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "306de3509ab736624522c92075f5e67f63896c207af3448f22eca61f6349857a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9ae6680ef1a7ea611dc4c6a384307935172195dad50d89ed95ac46b6e57da55d"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_08-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_08",
+  "seed": 12345,
+  "input_set_digest": "de96c50514b2c7c1cfaaf153838ace7e961a11c7b3b26bad21ea3c199e37f325",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "b1e347bbcbb2ae893f7507c1d907cae44a562a2dcc71486e70521661b43fe112",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6cd20d46d170c976d48a30864f165d707eb79edbe043cf6e1c0f2b14b4361b42"
+ },
+ {
+  "certificate_id": "CERT-atheris-REF_09-12345",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "atheris",
+  "case_id": "REF_09",
+  "seed": 12345,
+  "input_set_digest": "7dca14b737af2151e3d0d0aec39c737adcfe6c2409d7087ea9f28c6db17e61e0",
+  "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+  "candidate_source_sha256": "751a4275a9571a616197be5e9eb234c8b4b8b3d51d948a505d0f6ea33726246a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "19321b265c4a267811542dd8619f6441e64cc3a46cfdcc65d65643f9418f9024"
+ }
+]

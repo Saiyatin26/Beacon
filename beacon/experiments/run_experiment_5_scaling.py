@@ -381,7 +381,7 @@ Across all workload sizes:
 
 - **Examined Target:** `masquerade-cobol` (`test-codebases/carddemo`)
 - **Status:** `not_done`
-- **Documented Rationale:** While `masquerade-cobol` provides genuine legacy COBOL sources and BMS map definitions, it does not include independently verified modern Python reimplementations for programs beyond COACTUPC. Generating an uncertified synthetic target would violate Rule 0. The exact adaptations and harness requirements are documented in `table25_independent_benchmark.json`.
+- **Documented Rationale:** `masquerade-cobol` provides COBOL sources and Python reimplementations (e.g. `pipeline/reimpl/python/cbtrn02c.py`). An exploratory CBTRN02C pilot was built, but its candidates were separately written re-implementations rather than source-level mutants of the reference, so their labels could not be validated to the COACTUPC standard; it is archived unreported in `archive/masquerade_cbtrn02c_pilot_unreported/`. A second subject with controlled mutants remains future work. The exact adaptations and harness requirements are documented in `table25_independent_benchmark.json`.
 
 ---
 

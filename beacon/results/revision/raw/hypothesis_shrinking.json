@@ -1,0 +1,6509 @@
+{
+ "CTRL_00": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.6638588109999546
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4060488580000765
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.447303748999957
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4463791189998574
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.45398755899987
+  }
+ },
+ "DEF_CALC_01": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 95,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5275981970000885
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 92,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5993740979999984
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 111,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6388095070001327
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 141,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.665718932000118
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 93,
+   "shrink_executions": 82,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6092203390001032
+  }
+ },
+ "DEF_CALC_02": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 108,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6434980390001783
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 113,
+   "shrink_executions": 108,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6716279750000922
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 128,
+   "shrink_executions": 102,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7434255480000047
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 49,
+   "total_executions": 152,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8048163789999307
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 16,
+   "total_executions": 110,
+   "shrink_executions": 94,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.583995988000197
+  }
+ },
+ "DEF_CALC_03": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 122,
+   "shrink_executions": 119,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.05",
+    "CASH_CREDIT_LIMIT": "0.05",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5992316159999973
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 119,
+   "shrink_executions": 114,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.05",
+    "CASH_CREDIT_LIMIT": "0.05",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7209129909999774
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 140,
+   "shrink_executions": 114,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.05",
+    "CASH_CREDIT_LIMIT": "0.05",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6705075940001279
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 176,
+   "shrink_executions": 141,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.05",
+    "CASH_CREDIT_LIMIT": "0.05",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7562145780000264
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 114,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.05",
+    "CASH_CREDIT_LIMIT": "0.05",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6174225129998376
+  }
+ },
+ "DEF_CALC_04": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 128,
+   "shrink_executions": 125,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.11",
+    "CASH_CREDIT_LIMIT": "0.11",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.674698977999924
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 124,
+   "shrink_executions": 119,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.11",
+    "CASH_CREDIT_LIMIT": "0.11",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5863641129999451
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 150,
+   "shrink_executions": 124,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.11",
+    "CASH_CREDIT_LIMIT": "0.11",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6730590269999084
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 181,
+   "shrink_executions": 146,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.11",
+    "CASH_CREDIT_LIMIT": "0.11",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7219254660001297
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 117,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.11",
+    "CASH_CREDIT_LIMIT": "0.11",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5500075219999871
+  }
+ },
+ "DEF_CALC_05": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 110,
+   "shrink_executions": 107,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6404237439999179
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 102,
+   "shrink_executions": 97,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5228436289999081
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 122,
+   "shrink_executions": 96,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5860493200000292
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 161,
+   "shrink_executions": 126,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7538172350000423
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 94,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5020450409999739
+  }
+ },
+ "DEF_CALC_06": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3004483039999286
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3984265260000939
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.34386465700004
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.332257256000048
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.327180652999914
+  }
+ },
+ "DEF_CALC_07": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 108,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.681784733999848
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 113,
+   "shrink_executions": 108,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.633033942000111
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 128,
+   "shrink_executions": 102,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6773597930000506
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 49,
+   "total_executions": 152,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7308135650000622
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 16,
+   "total_executions": 110,
+   "shrink_executions": 94,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6364327740000135
+  }
+ },
+ "DEF_CALC_08": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 95,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.48305489199992735
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 92,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5583102870000403
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 111,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6423049669999727
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 141,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6080392890000894
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 93,
+   "shrink_executions": 82,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5786522209998566
+  }
+ },
+ "DEF_CALC_09": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 110,
+   "shrink_executions": 107,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6267726940000102
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 118,
+   "shrink_executions": 113,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6842995009999413
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 113,
+   "total_executions": 239,
+   "shrink_executions": 126,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0062003629998344
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 163,
+   "shrink_executions": 128,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7713962010000159
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 34,
+   "total_executions": 110,
+   "shrink_executions": 76,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6200992269998551
+  }
+ },
+ "DEF_CALC_10": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3009735139999066
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2831241809999483
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3654509299999518
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4464601729998776
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4339855979999356
+  }
+ },
+ "DEF_CALC_11": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 96,
+   "total_executions": 273,
+   "shrink_executions": 177,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "99999.01",
+    "CASH_CREDIT_LIMIT": "99999.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.044590208000045
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 289,
+   "total_executions": 452,
+   "shrink_executions": 163,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "99999.01",
+    "CASH_CREDIT_LIMIT": "99999.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.5059430790001898
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3422033420001753
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 228,
+   "shrink_executions": 193,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "99999.01",
+    "CASH_CREDIT_LIMIT": "99999.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.8941668470001787
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 339,
+   "shrink_executions": 175,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "99999.01",
+    "CASH_CREDIT_LIMIT": "99999.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.1743735590000597
+  }
+ },
+ "DEF_CALC_12": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 36,
+   "total_executions": 161,
+   "shrink_executions": 125,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "-0.01",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7419748089998848
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 127,
+   "shrink_executions": 122,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "-0.01",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6468320779999885
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 138,
+   "shrink_executions": 112,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "-0.01",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6477732340001694
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 52,
+   "total_executions": 174,
+   "shrink_executions": 122,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "-0.01",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7701550150000003
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 70,
+   "total_executions": 194,
+   "shrink_executions": 124,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "-0.01",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.8402259179999874
+  }
+ },
+ "DEF_BOUND_01": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 96,
+   "total_executions": 157,
+   "shrink_executions": 61,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.586652888999879
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 69,
+   "shrink_executions": 64,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.32859141300014016
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 209,
+   "total_executions": 276,
+   "shrink_executions": 67,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8280536749998646
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 62,
+   "total_executions": 126,
+   "shrink_executions": 64,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5552278600000591
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 70,
+   "total_executions": 127,
+   "shrink_executions": 57,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4915264500000376
+  }
+ },
+ "DEF_BOUND_02": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 96,
+   "total_executions": 250,
+   "shrink_executions": 154,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "50000.01",
+    "CASH_CREDIT_LIMIT": "50000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8759461310000916
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 289,
+   "total_executions": 438,
+   "shrink_executions": 149,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "50000.01",
+    "CASH_CREDIT_LIMIT": "50000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.5854681789999177
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 293,
+   "total_executions": 440,
+   "shrink_executions": 147,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "50000.01",
+    "CASH_CREDIT_LIMIT": "50000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.8518490750000183
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 197,
+   "shrink_executions": 162,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "50000.01",
+    "CASH_CREDIT_LIMIT": "50000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.2814008269999704
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 329,
+   "shrink_executions": 165,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "50000.01",
+    "CASH_CREDIT_LIMIT": "50000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.1339593190000414
+  }
+ },
+ "DEF_BOUND_03": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 90,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4166464889999588
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 63,
+   "total_executions": 136,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7507336300000134
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 218,
+   "total_executions": 292,
+   "shrink_executions": 74,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.1235972660001607
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 122,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.5745191869998507
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 79,
+   "shrink_executions": 68,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0371550250001746
+  }
+ },
+ "DEF_BOUND_04": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 75,
+   "total_executions": 177,
+   "shrink_executions": 102,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "00000000000",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.9649370060001274
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 63,
+   "total_executions": 146,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "00000000000",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8267494630001693
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 113,
+   "total_executions": 218,
+   "shrink_executions": 105,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "00000000000",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.06380179100006
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 143,
+   "shrink_executions": 108,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "00000000000",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7104565059999004
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 415,
+   "total_executions": 500,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "00000000000",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.8545022739999695
+  }
+ },
+ "DEF_BOUND_05": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.15308214700007738
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.14001393800003825
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.2525922909999281
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.19829473799995867
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.14189795500010405
+  }
+ },
+ "DEF_BOUND_06": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 2.859297017000017
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5964530000001105
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.645332599999847
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.7606076339998253
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5244455009999456
+  }
+ },
+ "DEF_BOUND_07": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3463239540001268
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.379531003000011
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2517426350000278
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3085984120000376
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.1326327809999839
+  }
+ },
+ "DEF_BOUND_08": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 90,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4227642010000636
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 78,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3597453459999542
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 100,
+   "shrink_executions": 74,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3720344790001491
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 122,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.3505634949999603
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 79,
+   "shrink_executions": 68,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3146553640001457
+  }
+ },
+ "DEF_BOUND_09": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5731056670001635
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.964722108999922
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4702495589999671
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.7806931850000183
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 2.1166710360000707
+  }
+ },
+ "DEF_BOUND_10": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 159,
+   "shrink_executions": 133,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "999999999",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0190220180002143
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 498,
+   "total_executions": 626,
+   "shrink_executions": 128,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "999999999",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 2.7494091409998873
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5335482240000147
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.536266469000111
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 498,
+   "total_executions": 623,
+   "shrink_executions": 125,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "999999999",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.9030311839999285
+  }
+ },
+ "DEF_BOUND_11": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 36,
+   "total_executions": 149,
+   "shrink_executions": 113,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": ":",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.703522274000079
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 108,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": ":",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7036178359999212
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 135,
+   "shrink_executions": 109,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": ":",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6142741030000707
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 52,
+   "total_executions": 156,
+   "shrink_executions": 104,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": ":",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6251243889998932
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 109,
+   "shrink_executions": 98,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": ":",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.502111616999855
+  }
+ },
+ "DEF_BOUND_12": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.317201913999952
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3747927409999647
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3014314089998607
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2674947959999372
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3993929410000874
+  }
+ },
+ "DEF_RULE_01": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 36,
+   "total_executions": 142,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7478450700000394
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 133,
+   "shrink_executions": 128,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8644823290001113
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 110,
+   "shrink_executions": 84,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5582588219999707
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 38,
+   "total_executions": 124,
+   "shrink_executions": 86,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5315808889999971
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 73,
+   "total_executions": 162,
+   "shrink_executions": 89,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6359316389998639
+  }
+ },
+ "DEF_RULE_02": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 191,
+   "total_executions": 276,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.186829102000047
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 86,
+   "shrink_executions": 81,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5732036649999372
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 293,
+   "total_executions": 361,
+   "shrink_executions": 68,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.3132409280001411
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5832679089999147
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 237,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0358319859999483
+  }
+ },
+ "DEF_RULE_03": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 166,
+   "shrink_executions": 161,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "15000.01",
+    "CASH_CREDIT_LIMIT": "15000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7734800309999628
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 418,
+   "total_executions": 577,
+   "shrink_executions": 159,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "15000.01",
+    "CASH_CREDIT_LIMIT": "15000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 2.0641461660000004
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 293,
+   "total_executions": 454,
+   "shrink_executions": 161,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "15000.01",
+    "CASH_CREDIT_LIMIT": "15000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.4838087929999801
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 194,
+   "shrink_executions": 159,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "15000.01",
+    "CASH_CREDIT_LIMIT": "15000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8149318279999989
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 336,
+   "shrink_executions": 172,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "15000.01",
+    "CASH_CREDIT_LIMIT": "15000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.1986269720000564
+  }
+ },
+ "DEF_RULE_04": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 294,
+   "total_executions": 414,
+   "shrink_executions": 120,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.01",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.3683077540001705
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 289,
+   "total_executions": 395,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.01",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.386499841999921
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 213,
+   "total_executions": 319,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "0.01",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.411027865999813
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 466,
+   "total_executions": 563,
+   "shrink_executions": 97,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "1",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 2.249712819000024
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 74,
+   "total_executions": 184,
+   "shrink_executions": 110,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.01",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.101985028999934
+  }
+ },
+ "DEF_RULE_05": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 133,
+   "total_executions": 293,
+   "shrink_executions": 160,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "5000.01",
+    "CASH_CREDIT_LIMIT": "5000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.2056721589999597
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 291,
+   "total_executions": 428,
+   "shrink_executions": 137,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "5000.01",
+    "CASH_CREDIT_LIMIT": "5000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.5328595710000172
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4780828340001335
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 38,
+   "total_executions": 184,
+   "shrink_executions": 146,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "5000.01",
+    "CASH_CREDIT_LIMIT": "5000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7970588600001065
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 322,
+   "shrink_executions": 158,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "5000.01",
+    "CASH_CREDIT_LIMIT": "5000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0900005619998865
+  }
+ },
+ "DEF_RULE_06": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 97,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "0",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6336920840001312
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 97,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "0",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.652819591000025
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 218,
+   "total_executions": 305,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "0",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.2201763279999795
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 124,
+   "shrink_executions": 89,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "0",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6503255970001192
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 75,
+   "total_executions": 169,
+   "shrink_executions": 94,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "0",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7182323600000018
+  }
+ },
+ "DEF_RULE_07": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 93,
+   "shrink_executions": 88,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.49089742499995737
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 94,
+   "shrink_executions": 89,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5133082889999514
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 110,
+   "shrink_executions": 84,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6213784589999705
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 49,
+   "total_executions": 132,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.01",
+    "CASH_CREDIT_LIMIT": "0.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6007974250001098
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 137,
+   "shrink_executions": 126,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "NAN",
+    "CASH_CREDIT_LIMIT": "NAN",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6204429300000811
+  }
+ },
+ "DEF_RULE_08": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 102,
+   "shrink_executions": 99,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6208957999999711
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 63,
+   "total_executions": 163,
+   "shrink_executions": 100,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7013218360000337
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 121,
+   "shrink_executions": 95,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6754633519999516
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 39,
+   "total_executions": 157,
+   "shrink_executions": 118,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.773473992999925
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 105,
+   "shrink_executions": 94,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "0",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5570790530000522
+  }
+ },
+ "DEF_RULE_09": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 154,
+   "shrink_executions": 149,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "25000.01",
+    "CASH_CREDIT_LIMIT": "25000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5882701460000135
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 289,
+   "total_executions": 434,
+   "shrink_executions": 145,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "25000.01",
+    "CASH_CREDIT_LIMIT": "25000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.3320329110001694
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 293,
+   "total_executions": 448,
+   "shrink_executions": 155,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "25000.01",
+    "CASH_CREDIT_LIMIT": "25000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.4490386859999944
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 183,
+   "shrink_executions": 148,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "25000.01",
+    "CASH_CREDIT_LIMIT": "25000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7075178350000897
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 164,
+   "total_executions": 325,
+   "shrink_executions": 161,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "25000.01",
+    "CASH_CREDIT_LIMIT": "25000.01",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0626359030000003
+  }
+ },
+ "DEF_RULE_10": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 131,
+   "total_executions": 216,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.7664567610001995
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 310,
+   "total_executions": 389,
+   "shrink_executions": 79,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.4436940430000504
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 31,
+   "total_executions": 110,
+   "shrink_executions": 79,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.47401169900012974
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 466,
+   "total_executions": 539,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.82398804200011
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 75,
+   "total_executions": 151,
+   "shrink_executions": 76,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6006322509999791
+  }
+ },
+ "DEF_RULE_11": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 90,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.40500181099992005
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 88,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4438148589999855
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 100,
+   "shrink_executions": 74,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4872424449999926
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 122,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.7256725810000262
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 79,
+   "shrink_executions": 68,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.38586425199991936
+  }
+ },
+ "DEF_RULE_12": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 98,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5193373669999346
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 66,
+   "shrink_executions": 59,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.3649761579999904
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 48,
+   "total_executions": 120,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5443590369998219
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 19,
+   "total_executions": 92,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4854001840001274
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 27,
+   "total_executions": 99,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5115349420000257
+  }
+ },
+ "DEF_UPDATE_01": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 107,
+   "shrink_executions": 104,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.589687566000066
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 107,
+   "shrink_executions": 102,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5571640269999989
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 113,
+   "total_executions": 219,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.8168729859999075
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 62,
+   "total_executions": 168,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6993196229998375
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 34,
+   "total_executions": 102,
+   "shrink_executions": 68,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "0",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5215859460001866
+  }
+ },
+ "DEF_UPDATE_02": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 95,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5399783899999875
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 92,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5023394299998927
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 111,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.559533373000022
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 141,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6431634339999164
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 94,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5534866279999733
+  }
+ },
+ "DEF_UPDATE_03": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 95,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5277920789999371
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 92,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5184437719999551
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 111,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.585854455000117
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 141,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6782530780001252
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 94,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5169398919999821
+  }
+ },
+ "DEF_UPDATE_04": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 95,
+   "shrink_executions": 92,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5323221359999479
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 92,
+   "shrink_executions": 87,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5608995979998781
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 111,
+   "shrink_executions": 85,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6562005599998884
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 35,
+   "total_executions": 141,
+   "shrink_executions": 106,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6476366520000738
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 94,
+   "shrink_executions": 83,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.538631045999864
+  }
+ },
+ "DEF_UPDATE_05": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3256243090002044
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3258765720001975
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3129892280001059
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3691862889997992
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.337457258999848
+  }
+ },
+ "DEF_UPDATE_06": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3390938969998842
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3232483409999531
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3627882730002057
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3139071509999667
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3048191279999628
+  }
+ },
+ "DEF_UPDATE_07": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4269288849998247
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4202806550001696
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3705488760001572
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4034658220000438
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.457839495999906
+  }
+ },
+ "DEF_UPDATE_08": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 108,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6443896999999197
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 113,
+   "shrink_executions": 108,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6063239960001283
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 128,
+   "shrink_executions": 102,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6842970229999992
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 49,
+   "total_executions": 152,
+   "shrink_executions": 103,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0.00",
+    "CASH_CREDIT_LIMIT": "0.00",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.6969947150000735
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 16,
+   "total_executions": 110,
+   "shrink_executions": 94,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "0",
+    "CASH_CREDIT_LIMIT": "0",
+    "CURR_BAL": "0.00",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5723528829998941
+  }
+ },
+ "DEF_UPDATE_09": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2976130619999822
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.340423994000048
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3969035959999019
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.36709953400009
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.343930881999995
+  }
+ },
+ "DEF_UPDATE_10": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3907699850001336
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4039979450001283
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.385341255999947
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.436607304999825
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4099277539999093
+  }
+ },
+ "DEF_UPDATE_11": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3471472359999552
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3889110599998276
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5420970579998539
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.355665042000055
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.317058540999824
+  }
+ },
+ "DEF_UPDATE_12": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2685109359999842
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4573219499998231
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.40051908800001
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5919921729998805
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4608379199999035
+  }
+ },
+ "DEF_TX_01": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 38,
+   "shrink_executions": 31,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF3",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.21190362600009394
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 24,
+   "total_executions": 59,
+   "shrink_executions": 35,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF3",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.21566458500001318
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 29,
+   "shrink_executions": 26,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF3",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.13981806900005722
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 5,
+   "total_executions": 47,
+   "shrink_executions": 42,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF3",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.30661284999996496
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 28,
+   "shrink_executions": 25,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF3",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.14106359599986718
+  }
+ },
+ "DEF_TX_02": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 123,
+   "total_executions": 160,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.49878257099999246
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 173,
+   "total_executions": 214,
+   "shrink_executions": 41,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.650508144000014
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 19,
+   "total_executions": 81,
+   "shrink_executions": 62,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3917762920000314
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 64,
+   "shrink_executions": 57,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3152158790001067
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 373,
+   "total_executions": 408,
+   "shrink_executions": 35,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.213872838000043
+  }
+ },
+ "DEF_TX_03": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 45,
+   "shrink_executions": 42,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.19225538999990022
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3303573360001337
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 113,
+   "total_executions": 151,
+   "shrink_executions": 38,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.42600232200015853
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3733103160000155
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 34,
+   "total_executions": 71,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.2014557219999915
+  }
+ },
+ "DEF_TX_04": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10524812399989969
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.09988236199978928
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.11725447699996039
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10518253500003993
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10376345299982859
+  }
+ },
+ "DEF_TX_05": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 1,
+   "total_executions": 3,
+   "shrink_executions": 2,
+   "minimal_counterexample": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10669643899996117
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 1,
+   "total_executions": 3,
+   "shrink_executions": 2,
+   "minimal_counterexample": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.03486717300006603
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 1,
+   "total_executions": 3,
+   "shrink_executions": 2,
+   "minimal_counterexample": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.02679231999991316
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 1,
+   "total_executions": 3,
+   "shrink_executions": 2,
+   "minimal_counterexample": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.027685955999913858
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 1,
+   "total_executions": 3,
+   "shrink_executions": 2,
+   "minimal_counterexample": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.03463639999995394
+  }
+ },
+ "DEF_TX_06": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 34,
+   "total_executions": 78,
+   "shrink_executions": 44,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.35052321399984976
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 59,
+   "total_executions": 95,
+   "shrink_executions": 36,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.39727754199998344
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 52,
+   "shrink_executions": 41,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3228072939998583
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 89,
+   "total_executions": 122,
+   "shrink_executions": 33,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4726142270001219
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 17,
+   "total_executions": 54,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.3499214649998521
+  }
+ },
+ "DEF_TX_07": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 285,
+   "total_executions": 328,
+   "shrink_executions": 43,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 1.0749914999998964
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 59,
+   "total_executions": 94,
+   "shrink_executions": 35,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4712377620001007
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 11,
+   "total_executions": 48,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.21633119500006615
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 47,
+   "shrink_executions": 40,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.2567635259999861
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 95,
+   "total_executions": 123,
+   "shrink_executions": 28,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.3685324359998958
+  }
+ },
+ "DEF_TX_08": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 26,
+   "total_executions": 98,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.4512466979999772
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 66,
+   "shrink_executions": 59,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.3949375710001277
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 48,
+   "total_executions": 120,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.503599844000064
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 19,
+   "total_executions": 92,
+   "shrink_executions": 73,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.46604560300011144
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 27,
+   "total_executions": 99,
+   "shrink_executions": 72,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "1",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.5588064769999619
+  }
+ },
+ "DEF_TX_09": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2771540539999933
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3392911299999923
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3069173589999536
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.448277004999909
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3778210089999448
+  }
+ },
+ "DEF_TX_10": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 3,
+   "total_executions": 45,
+   "shrink_executions": 42,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.18768476299987924
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4117307850001453
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 113,
+   "total_executions": 151,
+   "shrink_executions": 38,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.4043097310000121
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.337491319000037
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 34,
+   "total_executions": 71,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.19093249699994885
+  }
+ },
+ "DEF_TX_11": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 123,
+   "total_executions": 160,
+   "shrink_executions": 37,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.4928786520001722
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 173,
+   "total_executions": 214,
+   "shrink_executions": 41,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.6162155479999001
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 19,
+   "total_executions": 81,
+   "shrink_executions": 62,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.37244610200013994
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 7,
+   "total_executions": 64,
+   "shrink_executions": 57,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": "CM00"
+   },
+   "seconds": 0.32432797499996013
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 373,
+   "total_executions": 408,
+   "shrink_executions": 35,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "PF12",
+    "ACTION": "E",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 1.0696378780000941
+  }
+ },
+ "DEF_TX_12": {
+  "12345": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.11580780999997842
+  },
+  "12346": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.11128462800002126
+  },
+  "12347": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10433071199986443
+  },
+  "12348": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10793696499990801
+  },
+  "12349": {
+   "failure_found": true,
+   "executions_to_first_failure": 2,
+   "total_executions": 14,
+   "shrink_executions": 12,
+   "minimal_counterexample": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "seconds": 0.10786648599992077
+  }
+ },
+ "EQUIV_01": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3969964269999764
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4234379010001703
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4117924649999622
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3549583049998546
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3321993110000676
+  }
+ },
+ "EQUIV_02": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.626567292000118
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.350236988000006
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4668685290000667
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.400857477000045
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3911384800001088
+  }
+ },
+ "EQUIV_03": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3287192980001237
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3215243610000016
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.335094214000037
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.359436548000076
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3165818219999892
+  }
+ },
+ "EQUIV_04": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4033461349999925
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.441024883000182
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4340005589999691
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.328603755999893
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.338610633999906
+  }
+ },
+ "EQUIV_05": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2818275220001851
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.370292228999915
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3261225009998725
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3334356370000933
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3031318379998993
+  }
+ },
+ "EQUIV_06": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.324992557999849
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3761910560001525
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5062858890000825
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3103598039999724
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.324164423999946
+  }
+ },
+ "EQUIV_07": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.2791133220000575
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.433897854999941
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.374286328999915
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.407344978999845
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.358112482000024
+  }
+ },
+ "EQUIV_08": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3289080019999346
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3288773799999944
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3330904829999781
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3057201440001336
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3986768700001448
+  }
+ },
+ "EQUIV_09": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3238339049999013
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4152069340000253
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3934339949998957
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.495556550999936
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3666106929999842
+  }
+ },
+ "EQUIV_10": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.8919353539999975
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 2.4383519210000486
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.7914657559999796
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.392789121000078
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.6283466170000338
+  }
+ },
+ "EQUIV_11": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4680321180001101
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5891342200000054
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4405329769999753
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.6300873239999873
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5244286419999753
+  }
+ },
+ "EQUIV_12": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.492082221000146
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5191493199999968
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3628823090000424
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4734720589999597
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5343994730001214
+  }
+ },
+ "EQUIV_13": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4686728869999115
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5049874579999596
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3882768390001274
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4663713039999493
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.260554159999856
+  }
+ },
+ "EQUIV_14": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.489832885999931
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.4871874330001447
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 2.0882524829999056
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.3533841049998045
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 2.01233460200001
+  }
+ },
+ "EQUIV_15": {
+  "12345": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.6758125859998927
+  },
+  "12346": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.5126961830001164
+  },
+  "12347": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.6588617140000679
+  },
+  "12348": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.525519266000174
+  },
+  "12349": {
+   "failure_found": false,
+   "executions_to_first_failure": null,
+   "total_executions": 500,
+   "shrink_executions": 0,
+   "minimal_counterexample": null,
+   "seconds": 1.510014627999908
+  }
+ }
+}

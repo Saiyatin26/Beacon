@@ -1,0 +1,3042 @@
+[
+ {
+  "certificate_id": "CERT-random-CTRL_00-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "CTRL_00",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d209380117815022952af0ac424ce2c5f7babd3e00bcedd2bff527cd39a9d2ce"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "6bea57af34c8e831a4bd50ce1107a8f063ce95498b468d5cf05a50d8bf08fa2a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 155 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.69,
+   "Q": 0.9925,
+   "S_adj": 0.684825
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "904cc94ecf7d03d814459bb7d0ecb40bbe197744ca0b289a884ab0955551dcd4"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "5a4a1e579bfb4611c9feecc46216b228e9ec532be1ebc1462e27b87dea36f52c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 155 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.69,
+   "Q": 0.9925,
+   "S_adj": 0.684825
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f0bdda818bca5e25036946078718c4d12ba9fe85010f3ff2aa9b4a1c6b28f86d"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "6e7ba5aad91b0a7bdd37fc5084741d003e0a80ec4d6e3c94485fb8c2366a7119",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 150 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.7,
+   "Q": 0.9925,
+   "S_adj": 0.69475
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "df7aa77586c656f959f89eaa4f57ab9ae16d56a9cd3e8c25d4844f7c00771061"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "6225e1be730f661950ef3d233e2658fbe1b74c42592eac17c3cb38bf3d3848f1",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 150 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.7,
+   "Q": 0.9925,
+   "S_adj": 0.69475
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4dc53e968d1a32e2134e92776ba534be7813d9f5b5ff78c2d96700638e0185d6"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "d8a77039e9808a85594d6f57bc4105443e7f64639417097efe2d71ff58b4ddcb",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 7 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.986,
+   "Q": 0.9925,
+   "S_adj": 0.978605
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "5438894adea971e3fad64ba64d0410b068dfb30e61c1a2b02fc9fc24e9f6a5aa"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "ac066e915712fc9d3a6b9f45ac385afb79938473f9c68ff56c0d1e44bc639393",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "87b77a580402db3b6fc13b8781a540ec5f56a167b0c724d3fe0673662640e6fa"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "3b469e70db6ee27c3648a647651fe8c5e3fb1e15954eb54add5b05f39a66d1a2",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 155 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.69,
+   "Q": 0.9925,
+   "S_adj": 0.684825
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "454ac83f571d9a3c0c4f89c8b72f11cf01d14c096870c8f2ec58e123d902e2a0"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "45c043bbfad7a1197ac8508932eb1135f49b9bc21441e2f66619a0ebf0977608",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 155 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.69,
+   "Q": 0.9925,
+   "S_adj": 0.684825
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fdbd43fe17fa2d6d8bcf5de1c1c5ca852c50a7dd806319fc957453e3daa96691"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "07dd593d429fae02267419f7b229e684008ee7629d62368415e8eeeb7a62f039",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 150 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.7,
+   "Q": 0.9925,
+   "S_adj": 0.69475
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "40ea6e7f442141efa03f7a231a924cb9a71f4c46141f7dcd41f6b9dc4801d378"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "48f73de92dac7c6768eeb3d3fed2222f9246a88d8fbf8a860b1e603b3af33e88",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2845d531360ebaaac7ee56d07c1f7a986638b6f6dee548f829cec9e6b684be64"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "dcb7d469f59899791e7d6408b6b4480586090b8ff499754064ec4fa1ccb35a11",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 4 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.992,
+   "Q": 0.9925,
+   "S_adj": 0.98456
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d0b53d597a5d23f9d2a4c3213c55fd106da4d3d0b7991977c4b5feea52c8ec86"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_CALC_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_CALC_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "a23648596022f550cfda30c474786c069cd0332247b81ec7e9b33579d93fa17a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 10 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.98,
+   "Q": 0.9925,
+   "S_adj": 0.97265
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "bc886f83959a43953bf7dacca2df939a074fffbcfc22aaf9c1b8dc1039ed5232"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "e7166b978e68d25864e12fa8cc2d627923076c1c686334b9cb94736497c32640",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 67 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.866,
+   "Q": 0.9925,
+   "S_adj": 0.859505
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "27de0bc03c6a31df745a1c8630913a7c06d9fa99a3bc390a253e112f7c645c48"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "ed1759867268bad420a06d4f5a6f34d5965016a757cf86c434219e0c5b82dc52",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 12 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.976,
+   "Q": 0.9925,
+   "S_adj": 0.96868
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6e5d4dda5aa17f762d09a5038a8863628fdff381e2bfb9dae110132dc3c0e980"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "20e9e709e6e2263585115b0e38d97df244d1aa2a48a81731a9befb5bb8ef5056",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 14 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.972,
+   "Q": 0.9925,
+   "S_adj": 0.96471
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "631f4e8dc55c0db2def9d6e89c18ee98f3b17f76aa20632eedc9d47bba088196"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "728a3b993b91c9714fa839fba6a34072a6942ea317179aa86a70efcb01e8650e",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 36 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.928,
+   "Q": 0.9925,
+   "S_adj": 0.92104
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b59b4adbe6253e8506e3a69874b575e832941fd740765195218fbebaf232ff69"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "f9421b7186c2f7cdf80f1bbb36e12f3d17ce56b38e6dfee1a8ef4bc1c3662e45",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 22 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.956,
+   "Q": 0.9925,
+   "S_adj": 0.94883
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "d6ea9ff7045a6f5a13d4e37716d67c35b64c48dbb7e50280e03eb7dadbb3d3f3"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "3f5e127fcb0a7abe970efe7698ed77f39ccdbf5144dfe6b00368a343b4e8417a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b10d2c7554b775ed9b7d125256db2c5a683303691cbf464200438b22ccf6af86"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "c59ea0be64859549cf9da1d95195e4eb14725fdfea69586f0a54377d058f6bf6",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e826b83191b1d9fd6582c4dc38f8069458f18d474e4d9e9638b7562a41b82c73"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "db21f44e1f18868b0ab0aee9981cd53442bf90f3501796cc4f1c3b9f7514dccd",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 14 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.972,
+   "Q": 0.9925,
+   "S_adj": 0.96471
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c54e82e11b6f10d3a451089c063f8b610c932a48430538be1877e8def2b8bfef"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "2077fd52fb36b39e4e7990696d8fdea2c029960ce3c85ec87c3c9a182ab0bdd5",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "a80d154ef9e29e7d8f6e2c613b81f4a9e05fdc23d723ec5df034730eb412ea99"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "9bfe8634b80e9cb6ec78216c709513102327d509db4530b6073bf2e00d35092a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 10 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.98,
+   "Q": 0.9925,
+   "S_adj": 0.97265
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cd56095737e17ea0bf284b47fcca54a0f37798739a37980bbb65baa639dc1b50"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "47ee4586d0b8a0085bfd515ed021963de3d76875ad55913494fca73e3603bd15",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 13 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.974,
+   "Q": 0.9925,
+   "S_adj": 0.966695
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7d476544b8ea1184b301c54ad151f035642431a801ae6cf02f89a3de25b4c91c"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_BOUND_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_BOUND_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "030357f6939efc60baf96e5251320ce3a78d953b9fccbb2d5d71bbe3b118680c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "8f9b9193502d4f4854d95d64ac6e18081d7f605043d306184031a184667e2d89"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "23dcc57bad33f695902ac516f5461112fcab93246aa4a8aa1e4a0ebf83c53025",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 13 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.974,
+   "Q": 0.9925,
+   "S_adj": 0.966695
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "8425330bc4b50234a6631fce2db6e68cb5395fbdb2be9cf8840571aafb8be8c0"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "447682ea6088f3daff3321e665cb3f9ddf7e425aa1c2bdbf5a07176391fc4c07",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 10 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.98,
+   "Q": 0.9925,
+   "S_adj": 0.97265
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "90b7c26a812cca9a5576279dd5aa3c85b6f889f0ddaf97f1fb6113e8e0b8f0c5"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "381905138767bcbf2b9eb3805cf6c5a731471161e92403970b6e5c81c2b95cb7",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 9 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.982,
+   "Q": 0.9925,
+   "S_adj": 0.974635
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "1aa9d655414f29c652a21169c0f2ad0eebebdb5c243d8119d502a337b8a5b510"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "0e5f732e4f7456b4600e4b7ece7b38025c2ceb14049b3fec752916af4a99da4d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 36 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.928,
+   "Q": 0.9925,
+   "S_adj": 0.92104
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "25f74fc41fcb725367dc7bfefba415d52ac0bde7cc81ee7e82001cfe06712526"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "2123ec7e06f42832eedc7f7993c1f8c0497a4d22946791627782dcce11ddd92b",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 65 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.87,
+   "Q": 0.9925,
+   "S_adj": 0.863475
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c1edb9cb97e90b5f4234ba7eb3cf1c3ef2bd691e2caeff6c7d9c26859bb59d78"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "0099e0502c5b00d97e2a6d1c991dde38a76d31f963d2bfdf1f543b9d53269956",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "babcc1992b994e4c97daa2a65c0caff2a0003f7850ab56078c44124d30dd0466"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "18cd04e923d5c25a4a34b49ed725fa920b9fdf6f8b67176cb27caee608082599",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 21 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.958,
+   "Q": 0.9925,
+   "S_adj": 0.950815
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c13cc4a62d27b32ba1d3f3674295096c9544d46e6219ef6af4d2a80f0ee64900"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "bedadb56fb3e674b14d13671a2fa693093c8c6bd8b281781678b9f724ed8659e",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 6 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.988,
+   "Q": 0.9925,
+   "S_adj": 0.98059
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9996f27b1b05b006bdd79027ffda8ad83bf0e39863a213cc08d3a865a8e5df73"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "1ba432ad5e6292beee93a45153037e5dbd6d42c47219940c55b7d5ea8846d1d5",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 17 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.966,
+   "Q": 0.9925,
+   "S_adj": 0.958755
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c8be5c9e9e2a62a7b8f27dd655efab6866de23973c61cadd462d94d7e29e47e4"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "dbe6101e186fe979887aca735ecfe90c2659369a30119221533852e89aff7964",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 20 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.96,
+   "Q": 0.9925,
+   "S_adj": 0.9528
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "1e4a44dccead1f59a21b42afd221e3deccfe38ff0b3df3dd8e179494dba310b6"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "00f15f868b86270c828b5260199f3dcb66b1ad96bda50ee852d43480bc491a62",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 14 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.972,
+   "Q": 0.9925,
+   "S_adj": 0.96471
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "b13c22046141f5012199ebd3e43cb4fb2741c5e72eae4a8e64b8f70c123240c1"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_RULE_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_RULE_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "9c141e21d4900e03741464b994eb4d9451d1a50b16aa0c6a19a75d022db915a8",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 33 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.934,
+   "Q": 0.9925,
+   "S_adj": 0.926995
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fcc2ca2f7b93453c8572a1938e5d39b6e8bc759206b594293d1341814c85a71c"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "44775244dfa0fe9d28d421fb6507db5bcd57963514356506ea773fa39aa3e51c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 87 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.826,
+   "Q": 0.9925,
+   "S_adj": 0.819805
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "af823a6e0c056f62b3177cbb545ada8688ad5fb4eb46ca5b1d91c75cdb340266"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "43bd23887fc1d94ea9b7a09f4c5d4fbce65458c60f64223424b39130e1fc27c6",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 148 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.704,
+   "Q": 0.9925,
+   "S_adj": 0.69872
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "bed80f777f6eddb4c7126a801fa4064ffb1f210f26d6d325f9ca62bcd7c47a65"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "8913c0c26ab5b82a400cb84e526ace1502381ec9b7339f1e047ef0c82e62e62c",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 148 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.704,
+   "Q": 0.9925,
+   "S_adj": 0.69872
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "768ab32903088406c2eef5c9606edee3ba0713ebc1adc768005fbd070189b67c"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "e348e630d2093c9cc96f001f7e2db6be8810b0e62269e1ca2ef25d197e6e3312",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 150 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.7,
+   "Q": 0.9925,
+   "S_adj": 0.69475
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "63275cfb7fd1422aacd250ab866440e82dd037434e7118cd153a795b45316e56"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "262439867ef0dca0c46ae6ec49ea619fa21c908bd113c69dc3ed5bc08abfa9c4",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6f1c60869257682ed55079dcbcca21accc588f5c974c7e5ddb27c20e94516f79"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "27b946197e4e213307ab5855b5a6a402f6e33ff27ee76cbe385cfb8532111cf3",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fa80ae13a88d23aaeb2bf7009665cc0a5cc26e07fc5e0b54122000aba265f259"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "88eaf6ef7fffaca6051c26f221922e92833c8bd8832c3e57a8dc584d87f9ee94",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4fe110a5f9b7517016961d7be3e178b09bdafda3421d14a2c4d8c1d31a9be44d"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "3d2ae440133621068b12f51eaf7120682179f6c9286ca56d42aab3b0a96791d5",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 37 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.926,
+   "Q": 0.9925,
+   "S_adj": 0.919055
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6d15fb25d541f3a502c8f901453239ca092e4a189b8aab35eaeed14f877ca3c5"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "f751b82dbabbbcf99f15a092d7b2752bc64e5e5c12164d2023f219538a6838ca",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2158c66a2e4daa645e8f11a0242c7f5fb94f9db4450b5df2178bf24d02f3a434"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "c10c10547d21a3ff1d2fb9c6768d43bb616cbb78151d2244dfac34153b4cb837",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "56d807a57d6dae843add787809abe2e12edd5594d02315694f9fdbcd14293c57"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "9d2b99107d42436946e94c97286b93250e5196005e0d32a9deb449145b173582",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "7b9935f15277674e6f78c97daacffb3432c755e75befd374c450c25a3af9ce73"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_UPDATE_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_UPDATE_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "bd20f797382aca5f9ae5bda81965b775fade88da992a3a30ac9fa843e882a969",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "78fd946454ab87b2e2c587a2e2f4b69416b37b6596583fe123bdd60fcd804f2c"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "9a8cfc6b63ddc3e9073a27105e6aecb47bc022483775c68af27fb36766ed25d1",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 70 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.86,
+   "Q": 0.9925,
+   "S_adj": 0.85355
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "88f7336e3ce560a8dda7d93f1e80d60be1a2330a6f14fb7cb90337058c407f2c"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "33f0d1968b52774eade4fe423cc944c731353d1d883d95434e3657f4ff551e18",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 67 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.866,
+   "Q": 0.9925,
+   "S_adj": 0.859505
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "f2392fb72e8a9435d312561cfc25be3f388b65c08a8d60c4d81e2975d7811ac4"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "0e0694ea9f65a881b7e4c6800cd71ca738ed05a5b4f834f3e9919b6c03462cb9",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 70 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.86,
+   "Q": 0.9925,
+   "S_adj": 0.85355
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "057d750d8f48cdcb60e56d849d5f4c1dc8dc14c09983bb32856a95f811f42ecc"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "47c48f500070649237ed33a994a932c7f2e8957f4566dceb584446f366127273",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 10 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.98,
+   "Q": 0.9925,
+   "S_adj": 0.97265
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "be19a90bbba929ca1c56177fe8a4f2bf5e94b646e2f1906f0e4150aeeed097e9"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "bf23d1fb79816780a6fccd1bae572a3e0bd55ea261c6bd27d2c0c33a80b68caf",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 39 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.922,
+   "Q": 0.9925,
+   "S_adj": 0.915085
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cb7e5bacdd0103006d63901d05f55ebc552b91bd44821e45557cfe7331afab03"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "be8614cefd3110fe8ef7cf608d76bc486a8ad2b71c3909bc62c894f34370c086",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 79 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.842,
+   "Q": 0.9925,
+   "S_adj": 0.835685
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "952b1fa93a4df2cb793c940e9f5441b4c172de817215e66eb21e1bb51de97d0e"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "6a9c8466957d5ba9c1422b3523fd286eeaa2d8d2ebb757c1d317d21203648b5d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 99 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.802,
+   "Q": 0.9925,
+   "S_adj": 0.795985
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "22cb8bd967f5640984134d39c6821d3b35453ca4be7cdcf62988610a0049333a"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "30ddf26ee7ebe702f699e85077f93a792a460d5988be8d26fb3fd7f2e9d2ad90",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 45 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.91,
+   "Q": 0.9925,
+   "S_adj": 0.903175
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "9fef8a909508f722b21bd9ebdac747e0d381fc6ffe0f3e0b202b636e4f7ec83d"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "ad81d8cb5668c073d0db9cf53bb8659dd689964001ab3fb5b94723c0f6e319a0",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "e42f496c898232ca1b498d373951e9a5406e2bd47b6ccc470463ea93121ff6b8"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "29282b56f3be0c10161ecc0932e357e6e5f6ff2bf163cc32eee2e7eae0ffd443",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 70 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.86,
+   "Q": 0.9925,
+   "S_adj": 0.85355
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4974a2a0f50da53460096087d260fc8e1dc827cd0a30cb29bd7df726277bc772"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "8d7364911d10e3704cb5bd0963e9f623784ee1664d1e4818dad19b03953d222d",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 67 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.866,
+   "Q": 0.9925,
+   "S_adj": 0.859505
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "036dc8806d6dff557b3db93c8fc28d95c10a37afe95da4437515b98e3170ba16"
+ },
+ {
+  "certificate_id": "CERT-random-DEF_TX_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "DEF_TX_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "0b8f8e21fe121ded6e43e86f87d5454f8e67d9d9f28ba9c3abbb0ffe8287d8ac",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "NOT_CERTIFIED",
+  "verdict_reason": "G6 Gate Failure: 5 behavioral mismatches detected on contract",
+  "scores": {
+   "R": 0.99,
+   "Q": 0.9925,
+   "S_adj": 0.982575
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ab66266ade11e46902bd823ab9d538a12cf4e06e7c3999feeabf43548548c5e2"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_01-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_01",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "1aedc683208592116bf2656732c3cfd08010b978984786c1c2cfb527c7c48f79",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "6fe1b78e49315ba8aa051fa93181932191d8641479fb9fc481228ff3428340d8"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_02-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_02",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "1883734a3f8c9b866a7a4d806bba958a8a8dab5fc164496dc7b4dfe065292c3a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2dcff0748093b139cabbf95d30ac497172b5e181d677924effa003e696c981eb"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_03-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_03",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "c3214480e1c201791a0e3511fe5dcb52970d40ead7d3aad0c118653eee577609",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "fc4826286a22d7a6efcacddc3f4ab5542e5ef1589d3c70ca286d569e49ec48fe"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_04-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_04",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "742474961ec7b24b188ab1472d83b48efd19793ff3c60f0146350bdc9cfba64a",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2ecf21dd127cdaf6bb52883999931204b3c2df4c65337d85c17e9b3386e1faad"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_05-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_05",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "374c566cb6a036d0b40a50ea8bb238e5ae48e4985b2b5aae74857e7bcdcee6d2",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "bf679fce80d294c10846dfd5113bf35247d7bbf104f3ed4e8e59b51f0d67eacd"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_06-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_06",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "587612bac43d4bbbbfca513554aeedc2ddfdb923096fa654ca1ae34b8306dcb3",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cce167a6a02c7e7f8bd07c219492a8c872393a390c68c87a35d5e2013ed9d9a7"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_07-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_07",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "bb16a7b84a91bdc4f5eabf63ac8546494604ce463b93be6fc68ca0c15ac249dd",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "230c1194a827d0516a050308609ee3a8e988d686cf93f51bf22692a8356fd1ae"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_08-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_08",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "ad8251cb123cd3a2f3f32286d7551e100c9f6bab94022d373d1f05a213cf9d99",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "4f0d667d1d195133e807803a2130e21b8cfaacbd25e2e7116002b3e98a293e36"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_09-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_09",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "a6f2ff1d218cf27275b40c701c14fa732948e4af4b843e89a6e8fd3e126d6cf3",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "2aba4fadc95bae2bc4d141f514e742332d8b08a0a35b79e24e63d64ff303fec5"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_10-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_10",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "fa7bcff242d500985b43ad6ac84b97be32f0fcfcce6bf03a08649eac302eb510",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "cd5d5490d6ffd1aa5dd6fe5320d1ff3121d17b0c89559c09adcd7b80ca5322e3"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_11-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_11",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "2dc5876c9c45c6d140cf61a95e9ebc0ce0b626842378411ff0e949edc3484eb4",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "c974c7e48e0d7fd6374f46debefeca61d0469f2bd825e0a276265551af69333b"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_12-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_12",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "e2e807615848c5c921b34a83aae98149a4d310c4ed48e7a763cf99d405e2ce93",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "0c94afad956d1b366ac4171e80d9645c784ec7776ad84d228222e5bcd2c978ae"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_13-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_13",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "eea7f952ffd3c413f74823894fe7ca68e1bdb7d59a5f57d715ebbc7c197dcac6",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "02ecf57d6b14b475fa264e9c6e1b80ab599a07797eee83da11477d17258786d4"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_14-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_14",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "8130dbade6e77b1d5e251c0a3cc4f65c4601e9eac029d9feb426b6eda30af036",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "ffc219cc49e0242bb983d6c9a74dd7e85f40a110e3d0586d5056eae72746adfa"
+ },
+ {
+  "certificate_id": "CERT-random-EQUIV_15-12346",
+  "schema": "beacon-revision-certificate/1",
+  "strategy": "random",
+  "case_id": "EQUIV_15",
+  "seed": 12346,
+  "input_set_digest": "23831a6cebc4389e78fb4f81312dd2bda7ccba3728514d5dac419a106f2b32d6",
+  "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+  "candidate_source_sha256": "12454856a0e4136456d1c62989285b91d933eb151e5a1b2f32722793c8ba57ae",
+  "policy": {
+   "theta": 0.9,
+   "min_coverage": 0.8,
+   "min_reliability": 0.9,
+   "weights": "experiments.baselines.DEFAULT_WEIGHTS"
+  },
+  "verdict": "CERTIFIED",
+  "verdict_reason": "Adjusted score 0.9925 meets policy threshold 0.90 with all active gates satisfied",
+  "scores": {
+   "R": 1.0,
+   "Q": 0.9925,
+   "S_adj": 0.9925
+  },
+  "evidence_factors": {
+   "oracle_coverage": 1.0,
+   "input_coverage": 1.0,
+   "execution_reliability": 1.0,
+   "oracle_confidence": 0.95,
+   "input_set_integrity": 1.0,
+   "source_hash_integrity": 1.0
+  },
+  "active_gates": [
+   "G1_input_floor",
+   "G2_reliability_floor",
+   "G3_integrity",
+   "G4_provenance",
+   "G5_coverage_floor",
+   "G6_mismatch"
+  ],
+  "certificate_digest_sha256": "02b3beb9051bf1bcf061e77534d4204bdfa2964d01a80f5009ebf0b9d9b33cb1"
+ }
+]

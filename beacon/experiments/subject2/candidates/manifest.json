@@ -1,0 +1,920 @@
+[
+ {
+  "case_id": "MUT_001",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 108,
+  "original": "result = PostResult()",
+  "mutated": "pass",
+  "sha256": "0ba1846b4013167d723b40f336b4f19a5eb6f66c193b6d2006fec667728a1fea"
+ },
+ {
+  "case_id": "MUT_002",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (not result.reject_count > 0):",
+  "sha256": "958c4ae1ad281a5a022cb39f01c7b2d65b3c45292fc55d8851658a5eec8740c0"
+ },
+ {
+  "case_id": "MUT_003",
+  "operator": "ASR",
+  "function": "post_daily_transactions",
+  "line": 112,
+  "original": "result.transaction_count += 1",
+  "mutated": "result.transaction_count -= 1",
+  "sha256": "af32977732547d6afcf40cae7445e963561b3b783c606ca8941164a9828345f3"
+ },
+ {
+  "case_id": "MUT_004",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 112,
+  "original": "result.transaction_count += 1",
+  "mutated": "pass",
+  "sha256": "9ce31ca6ecc12ee23906e6610ba1dfdedb4e33572e891eb33fb1db48d1abc614"
+ },
+ {
+  "case_id": "MUT_005",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 114,
+  "original": "fail_reason = 0",
+  "mutated": "pass",
+  "sha256": "9d438446b0ebf834af2c92a46316640e84c73efb532acec80b13ffb0b4a20f1a"
+ },
+ {
+  "case_id": "MUT_006",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 115,
+  "original": "fail_desc = \"\"",
+  "mutated": "pass",
+  "sha256": "7e10c9cbb2e3ee0a5ac2e17831b6d6da213f86b64aac8732ec20f1021abebdbe"
+ },
+ {
+  "case_id": "MUT_007",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 116,
+  "original": "xref = None",
+  "mutated": "pass",
+  "sha256": "178d56dc7e10dcef742e09a7cbba5d6ab846b7268bdee703ef21de00f31c9230"
+ },
+ {
+  "case_id": "MUT_008",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 117,
+  "original": "acct = None",
+  "mutated": "pass",
+  "sha256": "99678435de6d1991e12913d1b255ce94f517a7c45bd2a8a519615597409c4f9c"
+ },
+ {
+  "case_id": "MUT_009",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 120,
+  "original": "xref = xref_repo.find_by_card(tran.tran_card_num)",
+  "mutated": "pass",
+  "sha256": "db5288bb842ca175f88d92b4cf255ae04cdd7addbfab87485656179be928a25a"
+ },
+ {
+  "case_id": "MUT_010",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 121,
+  "original": "if xref is None:",
+  "mutated": "if (not xref is None):",
+  "sha256": "2b12354564c1689100d9ca3d92932a8b44d9630016be1fdb90ea2bccb109c7b6"
+ },
+ {
+  "case_id": "MUT_011",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (not (fail_reason == 0 and xref is not None and (acct is not None))):",
+  "sha256": "705d3654ab76c6ac3e6fd3224bd6fae0a0dd48665078901ce16891078fb5b0dc"
+ },
+ {
+  "case_id": "MUT_012",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (result.reject_count < 0):",
+  "sha256": "2dd7e414206e46edb04d872c391648b175458216aea91c3ef8f6c656deb2a432"
+ },
+ {
+  "case_id": "MUT_013",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (result.reject_count <= 0):",
+  "sha256": "8bda7b2b5747d0b80d66dd1174afea1656495a87e87d51d6110bb5516c13ede6"
+ },
+ {
+  "case_id": "MUT_014",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (result.reject_count >= 0):",
+  "sha256": "26e101fd875450ae418ece4b03482f92a8e07214063d5c4e4c7682845a1226d7"
+ },
+ {
+  "case_id": "MUT_015",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (result.reject_count == 0):",
+  "sha256": "6fd303b5aae5ee8f60b1edb3624d55914916d349981a0dabc9188f335047b5fd"
+ },
+ {
+  "case_id": "MUT_016",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if (result.reject_count != 0):",
+  "sha256": "f513270b842582afa54cd473a0ad7b0862add4b1a2f203eb4ef343620fc3947d"
+ },
+ {
+  "case_id": "MUT_017",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 162,
+  "original": "result.return_code = 4",
+  "mutated": "pass",
+  "sha256": "6d2ab53a0b3a33d80ae3d8cf7e9c89cd03f0b584d8edebd8895c50ea0347f93c"
+ },
+ {
+  "case_id": "MUT_018",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 112,
+  "original": "result.transaction_count += 1",
+  "mutated": "result.transaction_count += 2",
+  "sha256": "697674084db17aeb093e03b307bbf9abe4df89334ae4303ed7ae0d202ecde62f"
+ },
+ {
+  "case_id": "MUT_019",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 114,
+  "original": "fail_reason = 0",
+  "mutated": "fail_reason = 1",
+  "sha256": "f3e4ef438713982a1ea7dcb673cb87c2046b1391765e8bf77d648b3f3816e951"
+ },
+ {
+  "case_id": "MUT_020",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 121,
+  "original": "if xref is None:",
+  "mutated": "if (xref is not None):",
+  "sha256": "6ee1e9491df442330710078046d47f51eaeaa01a0412889d484ee13d49e79ac6"
+ },
+ {
+  "case_id": "MUT_021",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 122,
+  "original": "fail_reason = FAIL_INVALID_CARD",
+  "mutated": "pass",
+  "sha256": "0e4e1df3f5dd0fae18251e2b95d2b1ea6e355de83a211aaaaec3f11882a9241d"
+ },
+ {
+  "case_id": "MUT_022",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 123,
+  "original": "fail_desc = \"INVALID CARD NUMBER FOUND\"",
+  "mutated": "pass",
+  "sha256": "99d5706ffd08292d4334cca779f4058cd2b6f06401b2a56072a587362912857b"
+ },
+ {
+  "case_id": "MUT_023",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 126,
+  "original": "acct = account_repo.find(xref.xref_acct_id)",
+  "mutated": "pass",
+  "sha256": "9e590698e583c888920ef5cd27d642e48b578514cc9404ca7ad825c972bf258c"
+ },
+ {
+  "case_id": "MUT_024",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 127,
+  "original": "if acct is None:",
+  "mutated": "if (not acct is None):",
+  "sha256": "831a70271bb3b5c83e3c0b0b44b989570a30077df06a26d7fa44c25bcdf3f42c"
+ },
+ {
+  "case_id": "MUT_025",
+  "operator": "LCR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason == 0 or xref is not None or acct is not None):",
+  "sha256": "93f73e167076618f5c3654a682080a9ed524919ab227412747d7091dbcc65116"
+ },
+ {
+  "case_id": "MUT_026",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 149,
+  "original": "posted = _post_transaction(tran, xref, acct, tcatbal_repo, account_repo)",
+  "mutated": "pass",
+  "sha256": "289381f5b7467401e106dc086e5a561ff68afa5eb4607e5aea4c443e84d31973"
+ },
+ {
+  "case_id": "MUT_027",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 150,
+  "original": "result.posted_transactions.append(posted)",
+  "mutated": "pass",
+  "sha256": "219e5bb618ed030edd149fb651e0e275b242375e1be486f4e5610bedae257316"
+ },
+ {
+  "case_id": "MUT_028",
+  "operator": "ASR",
+  "function": "post_daily_transactions",
+  "line": 153,
+  "original": "result.reject_count += 1",
+  "mutated": "result.reject_count -= 1",
+  "sha256": "d80ab11d0f6c21e54423a5e79af4fb3d283075884e4591e634eccc078a5d25c5"
+ },
+ {
+  "case_id": "MUT_029",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 153,
+  "original": "result.reject_count += 1",
+  "mutated": "pass",
+  "sha256": "ee1c99c0ff2683047a08fa10c93d31be6ef906a9ee2a2d3b37c024a69df16155"
+ },
+ {
+  "case_id": "MUT_030",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 154,
+  "original": "result.rejected_records.append(",
+  "mutated": "pass",
+  "sha256": "dc8eb26451f860a5efade4d08e5e414043bee5593354ac5116778b9db4f775bb"
+ },
+ {
+  "case_id": "MUT_031",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 161,
+  "original": "if result.reject_count > 0:",
+  "mutated": "if result.reject_count > 1:",
+  "sha256": "363d3d68e1dde23f4377d5040d5c62283d78165d539edd741801c8b5d52939ed"
+ },
+ {
+  "case_id": "MUT_032",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 162,
+  "original": "result.return_code = 4",
+  "mutated": "result.return_code = 5",
+  "sha256": "52a85254c7528beeba837e3112c50efddafccb3a6b7c6165804f50b89546e664"
+ },
+ {
+  "case_id": "MUT_033",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 123,
+  "original": "fail_desc = \"INVALID CARD NUMBER FOUND\"",
+  "mutated": "fail_desc = ''",
+  "sha256": "230ad56959d5cd368d901c498b08469e5629e53992e53649954c26274a83bdcb"
+ },
+ {
+  "case_id": "MUT_034",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 127,
+  "original": "if acct is None:",
+  "mutated": "if (acct is not None):",
+  "sha256": "fc9468e051461c103f2d0647556e809f87d8dd4d0958f1f002624210c221ee0a"
+ },
+ {
+  "case_id": "MUT_035",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 128,
+  "original": "fail_reason = FAIL_ACCOUNT_NF",
+  "mutated": "pass",
+  "sha256": "b3ecb892dab60e2fa6d2b66e2b02bb79e41453ad5113babd2594d90de21165a1"
+ },
+ {
+  "case_id": "MUT_036",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 129,
+  "original": "fail_desc = \"ACCOUNT RECORD NOT FOUND\"",
+  "mutated": "pass",
+  "sha256": "6a9198f89493827979194d5247accd9e10ca7a80662b0ae1d5be340f1ad9e1ca"
+ },
+ {
+  "case_id": "MUT_037",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 132,
+  "original": "temp_bal = (",
+  "mutated": "pass",
+  "sha256": "e19a8be1b72433eb99cb712ed8f7025e77c8355fec728c55af1bf48716946c05"
+ },
+ {
+  "case_id": "MUT_038",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (not acct.acct_credit_limit < temp_bal):",
+  "sha256": "879eaa45050bb78314e180ff285045c8587b30df1d3e7771a3d6ffa6b4e7d391"
+ },
+ {
+  "case_id": "MUT_039",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (not fail_reason == 0):",
+  "sha256": "d680c1ab2c40b48679492f48673d6cc2c8b14caf3b507987f487caa705379b2e"
+ },
+ {
+  "case_id": "MUT_040",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason < 0) and xref is not None and acct is not None:",
+  "sha256": "251dd1a3f6c54a97e2696705c385755722c31f75480833097c63033794a92095"
+ },
+ {
+  "case_id": "MUT_041",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason <= 0) and xref is not None and acct is not None:",
+  "sha256": "8a7f82837791760739def0c47f8804f4e46d4596cb70ae909c696b352633aed3"
+ },
+ {
+  "case_id": "MUT_042",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason > 0) and xref is not None and acct is not None:",
+  "sha256": "947464f7abfe1e2d393f61c6bfb5937e7d0f94046d9cf5d956aae9fa6b035aeb"
+ },
+ {
+  "case_id": "MUT_043",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason >= 0) and xref is not None and acct is not None:",
+  "sha256": "66f2f79e5c06d4aa605cb0c3cf41bd85c418a0b9679a20fb2aeed6d425fde67f"
+ },
+ {
+  "case_id": "MUT_044",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if (fail_reason != 0) and xref is not None and acct is not None:",
+  "sha256": "f4533d4c4d0b7149a344d091910687aff2c084aca8a3e0940b6dd470cebbb749"
+ },
+ {
+  "case_id": "MUT_045",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if fail_reason == 0 and (xref is None) and acct is not None:",
+  "sha256": "716af28673b054045646da5d1d19290d35233bfcfe12acec2005a17791e66cfb"
+ },
+ {
+  "case_id": "MUT_046",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if fail_reason == 0 and xref is not None and (acct is None):",
+  "sha256": "b6b066e451c807ef30e6876d1c2ee407562a019867ba50c5866aa0dcddfdccf8"
+ },
+ {
+  "case_id": "MUT_047",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 153,
+  "original": "result.reject_count += 1",
+  "mutated": "result.reject_count += 2",
+  "sha256": "42c4131d30fbb65ae8bedc3b9937fe124f83147daeb8e4a4a8e608d3284f8097"
+ },
+ {
+  "case_id": "MUT_048",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 129,
+  "original": "fail_desc = \"ACCOUNT RECORD NOT FOUND\"",
+  "mutated": "fail_desc = ''",
+  "sha256": "68d4513bcda44bf173c520497d23e9aede5eb6ffed114fcc4acec2b51253549b"
+ },
+ {
+  "case_id": "MUT_049",
+  "operator": "AOR",
+  "function": "post_daily_transactions",
+  "line": 133,
+  "original": "acct.acct_curr_cyc_credit",
+  "mutated": "(acct.acct_curr_cyc_credit - acct.acct_curr_cyc_debit - Decimal(str(tran.tran_amt)))",
+  "sha256": "b61447f932713d7f3f8daedb954f2980bb9ca029390a88e27bedf700db1b3791"
+ },
+ {
+  "case_id": "MUT_050",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (acct.acct_credit_limit <= temp_bal):",
+  "sha256": "d07f7bb711502f1488d6060963d260f7f7e5e78052d247ebf59564ada0f02b30"
+ },
+ {
+  "case_id": "MUT_051",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (acct.acct_credit_limit > temp_bal):",
+  "sha256": "339d350432f23b8071c8572c36f8491ca940c8d0ea2707dca25ad3c4d4c5174d"
+ },
+ {
+  "case_id": "MUT_052",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (acct.acct_credit_limit >= temp_bal):",
+  "sha256": "ef95f0b68838c04dd776a0d0efaaf8a28ecdf321a36f3fd9f880a8058e1b82e1"
+ },
+ {
+  "case_id": "MUT_053",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (acct.acct_credit_limit == temp_bal):",
+  "sha256": "49db09d6e2438bbead88e381d0f21c6d62cdcebc1cf8871608edffbb9cc40510"
+ },
+ {
+  "case_id": "MUT_054",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 137,
+  "original": "if acct.acct_credit_limit < temp_bal:",
+  "mutated": "if (acct.acct_credit_limit != temp_bal):",
+  "sha256": "d349209a7667bb1910ca58e9e6d9bfb4f3917c9415ef5e7c00ea9ce9ca95ee81"
+ },
+ {
+  "case_id": "MUT_055",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 138,
+  "original": "fail_reason = FAIL_OVERLIMIT",
+  "mutated": "pass",
+  "sha256": "a66da2dd7701c921f41eeb1c465b7aa75e9012f66a2b8c23d775915aa4829181"
+ },
+ {
+  "case_id": "MUT_056",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 139,
+  "original": "fail_desc = \"OVERLIMIT TRANSACTION\"",
+  "mutated": "pass",
+  "sha256": "91f3dacb88359807297dfe60f01033d41ec7ffd24b44d8e5eb6036908c022af8"
+ },
+ {
+  "case_id": "MUT_057",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (fail_reason < 0):",
+  "sha256": "23e1f0c3a18f19ea99b088d6e448bc611fac979b48b132b9bd3293898742243a"
+ },
+ {
+  "case_id": "MUT_058",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (fail_reason <= 0):",
+  "sha256": "81d94eb94273e003015fe8a8a4a98862628dcc50fda19be778cf47cb5afed899"
+ },
+ {
+  "case_id": "MUT_059",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (fail_reason > 0):",
+  "sha256": "33807bada6e5d90223cdf7e9f0a5bb99b7f4105448c69ef7303a6a2243577254"
+ },
+ {
+  "case_id": "MUT_060",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (fail_reason >= 0):",
+  "sha256": "244a5dafd8000410462667a1783edd3a641cf2b9dceeee801111976b27c9f6ea"
+ },
+ {
+  "case_id": "MUT_061",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if (fail_reason != 0):",
+  "sha256": "80be81e7c9533e7d56b71c45656cacf8fdb65dc08db0f56fa682a0aa70019349"
+ },
+ {
+  "case_id": "MUT_062",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 142,
+  "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+  "mutated": "pass",
+  "sha256": "ead27495d94c2306d455f82e2f7e77af0744f66ca818b7f211ee56c05d8ef6ca"
+ },
+ {
+  "case_id": "MUT_063",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (not acct.acct_expiration_date < tran_date):",
+  "sha256": "b19e924c423b3beee1fa23557245297fb8a476781c7b29d0537eb8a1f820e44b"
+ },
+ {
+  "case_id": "MUT_064",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 147,
+  "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+  "mutated": "if fail_reason == 1 and xref is not None and acct is not None:",
+  "sha256": "bde78f040dcc3fc1f3e6d56d47db778faaca2c7f462fb8436b53e81685e860c1"
+ },
+ {
+  "case_id": "MUT_065",
+  "operator": "AOR",
+  "function": "post_daily_transactions",
+  "line": 133,
+  "original": "acct.acct_curr_cyc_credit",
+  "mutated": "(acct.acct_curr_cyc_credit + acct.acct_curr_cyc_debit)",
+  "sha256": "c694faa4b6a8983da622eb3a07d28adbe65935957604395e57cff9608dd98165"
+ },
+ {
+  "case_id": "MUT_066",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 139,
+  "original": "fail_desc = \"OVERLIMIT TRANSACTION\"",
+  "mutated": "fail_desc = ''",
+  "sha256": "873b2e7b1c39a77d2c976dbc467cb00273603c2c825a7dbd45d27aab492e42cc"
+ },
+ {
+  "case_id": "MUT_067",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 141,
+  "original": "if fail_reason == 0:",
+  "mutated": "if fail_reason == 1:",
+  "sha256": "ef0bfaf29e3a1ee038e58ab7810640b29fa4a652409f712e6ecf4f9c4432f391"
+ },
+ {
+  "case_id": "MUT_068",
+  "operator": "COI",
+  "function": "post_daily_transactions",
+  "line": 142,
+  "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+  "mutated": "tran_date = tran.tran_orig_ts[:10] if (not tran.tran_orig_ts) else \"\"",
+  "sha256": "b8bfe6420bbe430743826077e8750c459aea7a64fd36da101e67f75e4694c966"
+ },
+ {
+  "case_id": "MUT_069",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (acct.acct_expiration_date <= tran_date):",
+  "sha256": "ec40a3edf2e02741f5a27f12d26b9b91d9f4c52b394d51a7c5fc99b71368374a"
+ },
+ {
+  "case_id": "MUT_070",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (acct.acct_expiration_date > tran_date):",
+  "sha256": "56031d685cfd6ee6bdb3acf5454c05a4bb5ef3f571ee069aa13ab6097d2bd3c7"
+ },
+ {
+  "case_id": "MUT_071",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (acct.acct_expiration_date >= tran_date):",
+  "sha256": "5f341693e34c5987ef7f3e30178e8d9b0613efae82fa028d504442aacf3108f9"
+ },
+ {
+  "case_id": "MUT_072",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (acct.acct_expiration_date == tran_date):",
+  "sha256": "e9cf1088ac066b12fa187259e1fc13a6f682d49887d32a70c69e2042e37a2b23"
+ },
+ {
+  "case_id": "MUT_073",
+  "operator": "ROR",
+  "function": "post_daily_transactions",
+  "line": 143,
+  "original": "if acct.acct_expiration_date < tran_date:",
+  "mutated": "if (acct.acct_expiration_date != tran_date):",
+  "sha256": "d9e1651583a8d10b81498ec97f1e682bcc54e21c0c421cbf50f50d40075a14ac"
+ },
+ {
+  "case_id": "MUT_074",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 144,
+  "original": "fail_reason = FAIL_EXPIRED",
+  "mutated": "pass",
+  "sha256": "34523257b0b5c4a50a2936e1f463f77d643523750ad9ed854af177cc597c470a"
+ },
+ {
+  "case_id": "MUT_075",
+  "operator": "SDL",
+  "function": "post_daily_transactions",
+  "line": 145,
+  "original": "fail_desc = \"TRANSACTION RECEIVED AFTER ACCT EXPIRATION\"",
+  "mutated": "pass",
+  "sha256": "25a294247029e49d2382bc584df37a9480766d67fe954b3b558a1c52dac75727"
+ },
+ {
+  "case_id": "MUT_076",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 145,
+  "original": "fail_desc = \"TRANSACTION RECEIVED AFTER ACCT EXPIRATION\"",
+  "mutated": "fail_desc = ''",
+  "sha256": "43fd1ecd684115a32a4e3fadec096a714a8301601b68cbc91b8487ba6ba37ae2"
+ },
+ {
+  "case_id": "MUT_077",
+  "operator": "CRP",
+  "function": "post_daily_transactions",
+  "line": 142,
+  "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+  "mutated": "tran_date = tran.tran_orig_ts[:11] if tran.tran_orig_ts else \"\"",
+  "sha256": "af809b915f40b2ba965a4d8c52b87580b4a5a40079dbb536f3adb5ceaab7a754"
+ },
+ {
+  "case_id": "MUT_078",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 441,
+  "original": "amt = Decimal(str(tran.tran_amt))",
+  "mutated": "pass",
+  "sha256": "76387515b87a5cb3642a54cf27fdb9cd2d8108a7e0b7128c7c1f16a52700d95f"
+ },
+ {
+  "case_id": "MUT_079",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 442,
+  "original": "ts = get_db2_timestamp()",
+  "mutated": "pass",
+  "sha256": "f5f1250b3e32301524d5c94a15d27c03a5f01c0a6e32a1955a5b917db8321f49"
+ },
+ {
+  "case_id": "MUT_080",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 445,
+  "original": "cat_key = (xref.xref_acct_id, tran.tran_type_cd, tran.tran_cat_cd)",
+  "mutated": "pass",
+  "sha256": "380af0d105b841851bd0c91026f35183b86134fb7d13c4fa90ec012e5e3a98a2"
+ },
+ {
+  "case_id": "MUT_081",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 446,
+  "original": "existing = tcatbal_repo.find(xref.xref_acct_id, tran.tran_type_cd, tran.tran_cat_cd)",
+  "mutated": "pass",
+  "sha256": "99bf3930708c4f64db6614e8d11a6c22a390207b992a26de71dc02178468e4c1"
+ },
+ {
+  "case_id": "MUT_082",
+  "operator": "COI",
+  "function": "_post_transaction",
+  "line": 447,
+  "original": "if existing is None:",
+  "mutated": "if (not existing is None):",
+  "sha256": "6aa076b4ed0521b54c7c693dbd8cdf9a7fa1e0931f8808b36a5c8bb243db0901"
+ },
+ {
+  "case_id": "MUT_083",
+  "operator": "ASR",
+  "function": "_post_transaction",
+  "line": 460,
+  "original": "acct.acct_curr_bal += amt",
+  "mutated": "acct.acct_curr_bal -= amt",
+  "sha256": "4d591287f0bdc46df6eb4ca3580a78dc806cea7c3ac2bc571354f974519a3531"
+ },
+ {
+  "case_id": "MUT_084",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 460,
+  "original": "acct.acct_curr_bal += amt",
+  "mutated": "pass",
+  "sha256": "5b6577fee4b7ea1c74de84857fa7f0187a0f718c628157c8e8e9a0509eee3637"
+ },
+ {
+  "case_id": "MUT_085",
+  "operator": "COI",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (not amt >= 0):",
+  "sha256": "26c7e34598f7580fd0f05e6475941cf3d98db23d267a3323bd79b87e7a6da424"
+ },
+ {
+  "case_id": "MUT_086",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 465,
+  "original": "account_repo.update(acct)",
+  "mutated": "pass",
+  "sha256": "7971965b34b6fed907cac0829604f18367d1b3b1eda6f7a29f6b8cd51d363afb"
+ },
+ {
+  "case_id": "MUT_087",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 447,
+  "original": "if existing is None:",
+  "mutated": "if (existing is not None):",
+  "sha256": "bcb811f3d1c5cd224866cc037001cf9105c9548d9204c5fbb71019c1ec829f30"
+ },
+ {
+  "case_id": "MUT_088",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 448,
+  "original": "new_cat = TranCatBalRecord(",
+  "mutated": "pass",
+  "sha256": "241fe17d7bc64dd0dcac9d126f315053dac14ca0b714ca00f7d38aa825f51590"
+ },
+ {
+  "case_id": "MUT_089",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 454,
+  "original": "tcatbal_repo.upsert(new_cat)",
+  "mutated": "pass",
+  "sha256": "572ce8e5270dfda097a5909713f22e17fcaa0bd2e4bd7870a6f4bbd184dc3dc7"
+ },
+ {
+  "case_id": "MUT_090",
+  "operator": "ASR",
+  "function": "_post_transaction",
+  "line": 456,
+  "original": "existing.tran_cat_bal += amt",
+  "mutated": "existing.tran_cat_bal -= amt",
+  "sha256": "b004280684bcf842b9c9d7e3ff16fa45a9d3ef89054b1254bf295034c2e835ec"
+ },
+ {
+  "case_id": "MUT_091",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 456,
+  "original": "existing.tran_cat_bal += amt",
+  "mutated": "pass",
+  "sha256": "068f44a3a3604055c06030f7b458610dbae40051b486e3830e10dd3bb691c0c6"
+ },
+ {
+  "case_id": "MUT_092",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 457,
+  "original": "tcatbal_repo.upsert(existing)",
+  "mutated": "pass",
+  "sha256": "1686dae56e0a57db63cc09ffc594205c5963fb866fec571a5044697adb2ac532"
+ },
+ {
+  "case_id": "MUT_093",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (amt < 0):",
+  "sha256": "234a4eae255294fcbf02f0b9e59c109411810620fce22b7a060371650c8ca7f5"
+ },
+ {
+  "case_id": "MUT_094",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (amt <= 0):",
+  "sha256": "36f8dd709809f2f466f0b412d0e7b8b59953df7882672168ab1c4c8b388dce32"
+ },
+ {
+  "case_id": "MUT_095",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (amt > 0):",
+  "sha256": "bc23326871c4685cef4fb3d279ad9ccd5a9949022c90e9080cbc60d3b1bb78b1"
+ },
+ {
+  "case_id": "MUT_096",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (amt == 0):",
+  "sha256": "49affa1ebd246c82770bb5d2d6ea56c06ebe323dd45a3b67125afbcf83d5b85c"
+ },
+ {
+  "case_id": "MUT_097",
+  "operator": "ROR",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if (amt != 0):",
+  "sha256": "1fc7c75daf7f21a73b99ff2d1d11fb41f551ec58ad8449c3e613c7a49b6150a0"
+ },
+ {
+  "case_id": "MUT_098",
+  "operator": "ASR",
+  "function": "_post_transaction",
+  "line": 462,
+  "original": "acct.acct_curr_cyc_credit += amt",
+  "mutated": "acct.acct_curr_cyc_credit -= amt",
+  "sha256": "c50c23edced656cf7bbdc0dae42c43f6b9a824eb5a3bf4539d6c451efc379b1d"
+ },
+ {
+  "case_id": "MUT_099",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 462,
+  "original": "acct.acct_curr_cyc_credit += amt",
+  "mutated": "pass",
+  "sha256": "9d095118c0afb872bee8f6f0e587558a868fcca3c40d3e3b5c78f6597f804dfe"
+ },
+ {
+  "case_id": "MUT_100",
+  "operator": "ASR",
+  "function": "_post_transaction",
+  "line": 464,
+  "original": "acct.acct_curr_cyc_debit += amt",
+  "mutated": "acct.acct_curr_cyc_debit -= amt",
+  "sha256": "af47809c6a9bc0871ac2f7dbac64e78608ab7c7b070de70a475d8d1deec891c2"
+ },
+ {
+  "case_id": "MUT_101",
+  "operator": "SDL",
+  "function": "_post_transaction",
+  "line": 464,
+  "original": "acct.acct_curr_cyc_debit += amt",
+  "mutated": "pass",
+  "sha256": "c31f888305f26c5ca3cdbb2d470c6554d5cb2a95a2479c85de6a4ffd71b01bb1"
+ },
+ {
+  "case_id": "MUT_102",
+  "operator": "CRP",
+  "function": "_post_transaction",
+  "line": 461,
+  "original": "if amt >= 0:",
+  "mutated": "if amt >= 1:",
+  "sha256": "63ac08c0ccb95978a7ac2a4010b30fcfd4694c1d72d4ae91e549dc1ce82c466d"
+ }
+]

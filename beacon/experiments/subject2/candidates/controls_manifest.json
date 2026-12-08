@@ -1,0 +1,52 @@
+[
+ {
+  "case_id": "CTRL_00",
+  "description": "unmodified reference",
+  "sha256": "41c5a7aa4a63b923dd15422b18c743f4e37ee30cc1b10a3d61e8db34021e9a2f"
+ },
+ {
+  "case_id": "REF_01",
+  "description": "swap the operands of the credit-limit comparison",
+  "sha256": "e8f8e60f77723f106cf23704d04cc1f0581f69412df1c4ade0336605369775d0"
+ },
+ {
+  "case_id": "REF_02",
+  "description": "reorder the terms of the exact Decimal sum temp_bal",
+  "sha256": "0487bca2d8bb78f5db28e7f0e00628d2e91f99b666ff7a228002607f606b7eec"
+ },
+ {
+  "case_id": "REF_03",
+  "description": "replace the conditional expression for the transaction date by `or`",
+  "sha256": "84bc49ae4aba7d903de84cadaf019f86e95a83ea52d8d4c8a0cb7bbbddf88e3f"
+ },
+ {
+  "case_id": "REF_04",
+  "description": "invert the credit/debit test and swap its branches",
+  "sha256": "73b33e78cd623e8ea4a72135e2dce0c56e401def96a45a6502c4b6947a1b75bf"
+ },
+ {
+  "case_id": "REF_05",
+  "description": "set the return code with a conditional expression",
+  "sha256": "1457657c92ba30d15df83bbc1055181f7faf34a3ea270644cb67dcaa6a2d27d3"
+ },
+ {
+  "case_id": "REF_06",
+  "description": "rename the local variable fail_desc to reason_text",
+  "sha256": "ae0f6323a280c38a2c64c0fb692901dad0e1b86ed3ca8b7502903ca1b9e288dc"
+ },
+ {
+  "case_id": "REF_07",
+  "description": "expand the augmented category-balance update",
+  "sha256": "9a3f725be4ba9cd629bde16622e4df8d75fff791a6560acb8e6ac183168664eb"
+ },
+ {
+  "case_id": "REF_08",
+  "description": "extract the expiration test into a helper function",
+  "sha256": "28eb148b13f18bd0ca2dc8db1b53eef466dbf7b7321e8e248c93641604ab3773"
+ },
+ {
+  "case_id": "REF_09",
+  "description": "update the cycle totals before the current balance (independent fields)",
+  "sha256": "50a68853daa792200ded9bd3760c35adf69367ddbc4cc50cc5bac21602c0d1d2"
+ }
+]

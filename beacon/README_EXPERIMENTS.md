@@ -38,7 +38,7 @@ results/
   05_scaling/                               # Comment 5: Runtime, Memory & Second Benchmark
     table23_scaling.json                    # Table XXIII: Workload scaling (100 to 50,000 cases)
     table24_stage_breakdown.json            # Table XXIV: Processing stage runtime breakdown
-    table25_independent_benchmark.json      # Table XXV: Masquerade COBOL audit & rationale
+    table25_independent_benchmark.json      # Table XXV: second benchmark not reported (rationale)
     scaling_curves.json                     # Log-log power law scaling regression
     05_summary.md                           # Empirical scaling limitations
   raw/                                      # 380 raw certificate JSONs (76 cases x 5 reps)
@@ -50,3 +50,7 @@ results/
 # Run all experiments sequentially
 bash run_all.sh
 ```
+
+## Revision experiment (independent baselines)
+
+See README_REVISION.md: B1 random, B2 Hypothesis, B3 Atheris; paired output-only vs full-BEACON evaluation; outputs under results/revision/, datasets/test_inputs/, figures/revision/.

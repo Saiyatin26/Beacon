@@ -1,0 +1,21 @@
+{
+ "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+ "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "hypothesis": "6.170.33",
+ "reference_source_sha256": "c3d09d80b2d16f6bdc00d58aef3c18f0eb7ee2a36bd3d8cc007c5d3bba85933a",
+ "seeds": [
+  12345,
+  12346,
+  12347,
+  12348,
+  12349
+ ],
+ "budget": 500,
+ "atheris_raw_budget": 100000,
+ "timing": {
+  "b1_b2_generation_seconds": 206.37042621599994,
+  "atheris_wall_seconds": 3745.694520817,
+  "total_seconds": 4263.470645231
+ },
+ "atheris": "3.1.0"
+}

@@ -1,0 +1,1051 @@
+
+=== run_random.py  ===
+random seed=12345 n=500 invalid=0 digest=6fb07c8979bb7532 t=0.020s
+random seed=12346 n=500 invalid=0 digest=23831a6cebc4389e t=0.024s
+random seed=12347 n=500 invalid=0 digest=b6823cd5e7fb8a0e t=0.015s
+random seed=12348 n=500 invalid=0 digest=ed0e196f0e3d2f2c t=0.012s
+random seed=12349 n=500 invalid=0 digest=69c1317eb3232006 t=0.014s
+--- run_random.py finished in 0.2s
+
+=== run_hypothesis.py  ===
+hypothesis seed=12345 n=500 reached=True invalid=0 t=1.50s v=6.170.33
+hypothesis seed=12346 n=500 reached=True invalid=0 t=1.57s v=6.170.33
+hypothesis seed=12347 n=500 reached=True invalid=0 t=1.64s v=6.170.33
+hypothesis seed=12348 n=500 reached=True invalid=0 t=1.47s v=6.170.33
+hypothesis seed=12349 n=500 reached=True invalid=0 t=1.36s v=6.170.33
+--- run_hypothesis.py finished in 7.9s
+
+=== run_atheris.py --force ===
+CTRL_00 12345 ok
+CTRL_00 12346 ok
+CTRL_00 12347 ok
+CTRL_00 12348 ok
+CTRL_00 12349 ok
+DEF_CALC_01 12345 ok
+DEF_CALC_01 12346 ok
+DEF_CALC_01 12347 ok
+DEF_CALC_01 12348 ok
+DEF_CALC_01 12349 ok
+DEF_CALC_02 12345 ok
+DEF_CALC_02 12346 ok
+DEF_CALC_02 12347 ok
+DEF_CALC_02 12348 ok
+DEF_CALC_02 12349 ok
+DEF_CALC_03 12345 ok
+DEF_CALC_03 12346 ok
+DEF_CALC_03 12347 ok
+DEF_CALC_03 12348 ok
+DEF_CALC_03 12349 ok
+DEF_CALC_04 12345 ok
+DEF_CALC_04 12346 ok
+DEF_CALC_04 12347 ok
+DEF_CALC_04 12348 ok
+DEF_CALC_04 12349 ok
+DEF_CALC_05 12345 ok
+DEF_CALC_05 12346 ok
+DEF_CALC_05 12347 ok
+DEF_CALC_05 12348 ok
+DEF_CALC_05 12349 ok
+DEF_CALC_06 12345 ok
+DEF_CALC_06 12346 ok
+DEF_CALC_06 12347 ok
+DEF_CALC_06 12348 ok
+DEF_CALC_06 12349 ok
+DEF_CALC_07 12345 ok
+DEF_CALC_07 12346 ok
+DEF_CALC_07 12347 ok
+DEF_CALC_07 12348 ok
+DEF_CALC_07 12349 ok
+DEF_CALC_08 12345 ok
+DEF_CALC_08 12346 ok
+DEF_CALC_08 12347 ok
+DEF_CALC_08 12348 ok
+DEF_CALC_08 12349 ok
+DEF_CALC_09 12345 ok
+DEF_CALC_09 12346 ok
+DEF_CALC_09 12347 ok
+DEF_CALC_09 12348 ok
+DEF_CALC_09 12349 ok
+DEF_CALC_10 12345 ok
+DEF_CALC_10 12346 ok
+DEF_CALC_10 12347 ok
+DEF_CALC_10 12348 ok
+DEF_CALC_10 12349 ok
+DEF_CALC_11 12345 ok
+DEF_CALC_11 12346 ok
+DEF_CALC_11 12347 ok
+DEF_CALC_11 12348 ok
+DEF_CALC_11 12349 ok
+DEF_CALC_12 12345 ok
+DEF_CALC_12 12346 ok
+DEF_CALC_12 12347 ok
+DEF_CALC_12 12348 ok
+DEF_CALC_12 12349 ok
+DEF_BOUND_01 12345 ok
+DEF_BOUND_01 12346 ok
+DEF_BOUND_01 12347 ok
+DEF_BOUND_01 12348 ok
+DEF_BOUND_01 12349 ok
+DEF_BOUND_02 12345 ok
+DEF_BOUND_02 12346 ok
+DEF_BOUND_02 12347 ok
+DEF_BOUND_02 12348 ok
+DEF_BOUND_02 12349 ok
+DEF_BOUND_03 12345 ok
+DEF_BOUND_03 12346 ok
+DEF_BOUND_03 12347 ok
+DEF_BOUND_03 12348 ok
+DEF_BOUND_03 12349 ok
+DEF_BOUND_04 12345 ok
+DEF_BOUND_04 12346 ok
+DEF_BOUND_04 12347 ok
+DEF_BOUND_04 12348 ok
+DEF_BOUND_04 12349 ok
+DEF_BOUND_05 12345 ok
+DEF_BOUND_05 12346 ok
+DEF_BOUND_05 12347 ok
+DEF_BOUND_05 12348 ok
+DEF_BOUND_05 12349 ok
+DEF_BOUND_06 12345 ok
+DEF_BOUND_06 12346 ok
+DEF_BOUND_06 12347 ok
+DEF_BOUND_06 12348 ok
+DEF_BOUND_06 12349 ok
+DEF_BOUND_07 12345 ok
+DEF_BOUND_07 12346 ok
+DEF_BOUND_07 12347 ok
+DEF_BOUND_07 12348 ok
+DEF_BOUND_07 12349 ok
+DEF_BOUND_08 12345 ok
+DEF_BOUND_08 12346 ok
+DEF_BOUND_08 12347 ok
+DEF_BOUND_08 12348 ok
+DEF_BOUND_08 12349 ok
+DEF_BOUND_09 12345 ok
+DEF_BOUND_09 12346 ok
+DEF_BOUND_09 12347 ok
+DEF_BOUND_09 12348 ok
+DEF_BOUND_09 12349 ok
+DEF_BOUND_10 12345 ok
+DEF_BOUND_10 12346 ok
+DEF_BOUND_10 12347 ok
+DEF_BOUND_10 12348 ok
+DEF_BOUND_10 12349 ok
+DEF_BOUND_11 12345 ok
+DEF_BOUND_11 12346 ok
+DEF_BOUND_11 12347 ok
+DEF_BOUND_11 12348 ok
+DEF_BOUND_11 12349 ok
+DEF_BOUND_12 12345 ok
+DEF_BOUND_12 12346 ok
+DEF_BOUND_12 12347 ok
+DEF_BOUND_12 12348 ok
+DEF_BOUND_12 12349 ok
+DEF_RULE_01 12345 ok
+DEF_RULE_01 12346 ok
+DEF_RULE_01 12347 ok
+DEF_RULE_01 12348 ok
+DEF_RULE_01 12349 ok
+DEF_RULE_02 12345 ok
+DEF_RULE_02 12346 ok
+DEF_RULE_02 12347 ok
+DEF_RULE_02 12348 ok
+DEF_RULE_02 12349 ok
+DEF_RULE_03 12345 ok
+DEF_RULE_03 12346 ok
+DEF_RULE_03 12347 ok
+DEF_RULE_03 12348 ok
+DEF_RULE_03 12349 ok
+DEF_RULE_04 12345 ok
+DEF_RULE_04 12346 ok
+DEF_RULE_04 12347 ok
+DEF_RULE_04 12348 ok
+DEF_RULE_04 12349 ok
+DEF_RULE_05 12345 ok
+DEF_RULE_05 12346 ok
+DEF_RULE_05 12347 ok
+DEF_RULE_05 12348 ok
+DEF_RULE_05 12349 ok
+DEF_RULE_06 12345 ok
+DEF_RULE_06 12346 ok
+DEF_RULE_06 12347 ok
+DEF_RULE_06 12348 ok
+DEF_RULE_06 12349 ok
+DEF_RULE_07 12345 ok
+DEF_RULE_07 12346 ok
+DEF_RULE_07 12347 ok
+DEF_RULE_07 12348 ok
+DEF_RULE_07 12349 ok
+DEF_RULE_08 12345 ok
+DEF_RULE_08 12346 ok
+DEF_RULE_08 12347 ok
+DEF_RULE_08 12348 ok
+DEF_RULE_08 12349 ok
+DEF_RULE_09 12345 ok
+DEF_RULE_09 12346 ok
+DEF_RULE_09 12347 ok
+DEF_RULE_09 12348 ok
+DEF_RULE_09 12349 ok
+DEF_RULE_10 12345 ok
+DEF_RULE_10 12346 ok
+DEF_RULE_10 12347 ok
+DEF_RULE_10 12348 ok
+DEF_RULE_10 12349 ok
+DEF_RULE_11 12345 ok
+DEF_RULE_11 12346 ok
+DEF_RULE_11 12347 ok
+DEF_RULE_11 12348 ok
+DEF_RULE_11 12349 ok
+DEF_RULE_12 12345 ok
+DEF_RULE_12 12346 ok
+DEF_RULE_12 12347 ok
+DEF_RULE_12 12348 ok
+DEF_RULE_12 12349 ok
+DEF_UPDATE_01 12345 ok
+DEF_UPDATE_01 12346 ok
+DEF_UPDATE_01 12347 ok
+DEF_UPDATE_01 12348 ok
+DEF_UPDATE_01 12349 ok
+DEF_UPDATE_02 12345 ok
+DEF_UPDATE_02 12346 ok
+DEF_UPDATE_02 12347 ok
+DEF_UPDATE_02 12348 ok
+DEF_UPDATE_02 12349 ok
+DEF_UPDATE_03 12345 ok
+DEF_UPDATE_03 12346 ok
+DEF_UPDATE_03 12347 ok
+DEF_UPDATE_03 12348 ok
+DEF_UPDATE_03 12349 ok
+DEF_UPDATE_04 12345 ok
+DEF_UPDATE_04 12346 ok
+DEF_UPDATE_04 12347 ok
+DEF_UPDATE_04 12348 ok
+DEF_UPDATE_04 12349 ok
+DEF_UPDATE_05 12345 ok
+DEF_UPDATE_05 12346 ok
+DEF_UPDATE_05 12347 ok
+DEF_UPDATE_05 12348 ok
+DEF_UPDATE_05 12349 ok
+DEF_UPDATE_06 12345 ok
+DEF_UPDATE_06 12346 ok
+DEF_UPDATE_06 12347 ok
+DEF_UPDATE_06 12348 ok
+DEF_UPDATE_06 12349 ok
+DEF_UPDATE_07 12345 ok
+DEF_UPDATE_07 12346 ok
+DEF_UPDATE_07 12347 ok
+DEF_UPDATE_07 12348 ok
+DEF_UPDATE_07 12349 ok
+DEF_UPDATE_08 12345 ok
+DEF_UPDATE_08 12346 ok
+DEF_UPDATE_08 12347 ok
+DEF_UPDATE_08 12348 ok
+DEF_UPDATE_08 12349 ok
+DEF_UPDATE_09 12345 ok
+DEF_UPDATE_09 12346 ok
+DEF_UPDATE_09 12347 ok
+DEF_UPDATE_09 12348 ok
+DEF_UPDATE_09 12349 ok
+DEF_UPDATE_10 12345 ok
+DEF_UPDATE_10 12346 ok
+DEF_UPDATE_10 12347 ok
+DEF_UPDATE_10 12348 ok
+DEF_UPDATE_10 12349 ok
+DEF_UPDATE_11 12345 ok
+DEF_UPDATE_11 12346 ok
+DEF_UPDATE_11 12347 ok
+DEF_UPDATE_11 12348 ok
+DEF_UPDATE_11 12349 ok
+DEF_UPDATE_12 12345 ok
+DEF_UPDATE_12 12346 ok
+DEF_UPDATE_12 12347 ok
+DEF_UPDATE_12 12348 ok
+DEF_UPDATE_12 12349 ok
+DEF_TX_01 12345 ok
+DEF_TX_01 12346 ok
+DEF_TX_01 12347 ok
+DEF_TX_01 12348 ok
+DEF_TX_01 12349 ok
+DEF_TX_02 12345 ok
+DEF_TX_02 12346 ok
+DEF_TX_02 12347 ok
+DEF_TX_02 12348 ok
+DEF_TX_02 12349 ok
+DEF_TX_03 12345 ok
+DEF_TX_03 12346 ok
+DEF_TX_03 12347 ok
+DEF_TX_03 12348 ok
+DEF_TX_03 12349 ok
+DEF_TX_04 12345 ok
+DEF_TX_04 12346 ok
+DEF_TX_04 12347 ok
+DEF_TX_04 12348 ok
+DEF_TX_04 12349 ok
+DEF_TX_05 12345 ok
+DEF_TX_05 12346 ok
+DEF_TX_05 12347 ok
+DEF_TX_05 12348 ok
+DEF_TX_05 12349 ok
+DEF_TX_06 12345 ok
+DEF_TX_06 12346 ok
+DEF_TX_06 12347 ok
+DEF_TX_06 12348 ok
+DEF_TX_06 12349 ok
+DEF_TX_07 12345 ok
+DEF_TX_07 12346 ok
+DEF_TX_07 12347 ok
+DEF_TX_07 12348 ok
+DEF_TX_07 12349 ok
+DEF_TX_08 12345 ok
+DEF_TX_08 12346 ok
+DEF_TX_08 12347 ok
+DEF_TX_08 12348 ok
+DEF_TX_08 12349 ok
+DEF_TX_09 12345 ok
+DEF_TX_09 12346 ok
+DEF_TX_09 12347 ok
+DEF_TX_09 12348 ok
+DEF_TX_09 12349 ok
+DEF_TX_10 12345 ok
+DEF_TX_10 12346 ok
+DEF_TX_10 12347 ok
+DEF_TX_10 12348 ok
+DEF_TX_10 12349 ok
+DEF_TX_11 12345 ok
+DEF_TX_11 12346 ok
+DEF_TX_11 12347 ok
+DEF_TX_11 12348 ok
+DEF_TX_11 12349 ok
+DEF_TX_12 12345 ok
+DEF_TX_12 12346 ok
+DEF_TX_12 12347 ok
+DEF_TX_12 12348 ok
+DEF_TX_12 12349 ok
+EQUIV_01 12345 ok
+EQUIV_01 12346 ok
+EQUIV_01 12347 ok
+EQUIV_01 12348 ok
+EQUIV_01 12349 ok
+EQUIV_02 12345 ok
+EQUIV_02 12346 ok
+EQUIV_02 12347 ok
+EQUIV_02 12348 ok
+EQUIV_02 12349 ok
+EQUIV_03 12345 ok
+EQUIV_03 12346 ok
+EQUIV_03 12347 ok
+EQUIV_03 12348 ok
+EQUIV_03 12349 ok
+EQUIV_04 12345 ok
+EQUIV_04 12346 ok
+EQUIV_04 12347 ok
+EQUIV_04 12348 ok
+EQUIV_04 12349 ok
+EQUIV_05 12345 ok
+EQUIV_05 12346 ok
+EQUIV_05 12347 ok
+EQUIV_05 12348 ok
+EQUIV_05 12349 ok
+EQUIV_06 12345 ok
+EQUIV_06 12346 ok
+EQUIV_06 12347 ok
+EQUIV_06 12348 ok
+EQUIV_06 12349 ok
+EQUIV_07 12345 ok
+EQUIV_07 12346 ok
+EQUIV_07 12347 ok
+EQUIV_07 12348 ok
+EQUIV_07 12349 ok
+EQUIV_08 12345 ok
+EQUIV_08 12346 ok
+EQUIV_08 12347 ok
+EQUIV_08 12348 ok
+EQUIV_08 12349 ok
+EQUIV_09 12345 ok
+EQUIV_09 12346 ok
+EQUIV_09 12347 ok
+EQUIV_09 12348 ok
+EQUIV_09 12349 ok
+EQUIV_10 12345 ok
+EQUIV_10 12346 ok
+EQUIV_10 12347 ok
+EQUIV_10 12348 ok
+EQUIV_10 12349 ok
+EQUIV_11 12345 ok
+EQUIV_11 12346 ok
+EQUIV_11 12347 ok
+EQUIV_11 12348 ok
+EQUIV_11 12349 ok
+EQUIV_12 12345 ok
+EQUIV_12 12346 ok
+EQUIV_12 12347 ok
+EQUIV_12 12348 ok
+EQUIV_12 12349 ok
+EQUIV_13 12345 ok
+EQUIV_13 12346 ok
+EQUIV_13 12347 ok
+EQUIV_13 12348 ok
+EQUIV_13 12349 ok
+EQUIV_14 12345 ok
+EQUIV_14 12346 ok
+EQUIV_14 12347 ok
+EQUIV_14 12348 ok
+EQUIV_14 12349 ok
+EQUIV_15 12345 ok
+EQUIV_15 12346 ok
+EQUIV_15 12347 ok
+EQUIV_15 12348 ok
+EQUIV_15 12349 ok
+--- run_atheris.py finished in 401.7s
+
+=== run_paired_execution.py  ===
+random seed=12345: candidates with >=1 divergence = 45/76
+random seed=12346: candidates with >=1 divergence = 45/76
+random seed=12347: candidates with >=1 divergence = 45/76
+random seed=12348: candidates with >=1 divergence = 45/76
+random seed=12349: candidates with >=1 divergence = 45/76
+hypothesis seed=12345: candidates with >=1 divergence = 45/76
+hypothesis seed=12346: candidates with >=1 divergence = 43/76
+hypothesis seed=12347: candidates with >=1 divergence = 43/76
+hypothesis seed=12348: candidates with >=1 divergence = 42/76
+hypothesis seed=12349: candidates with >=1 divergence = 45/76
+atheris seed=12345: candidates with >=1 divergence = 26/76
+atheris seed=12346: candidates with >=1 divergence = 38/76
+atheris seed=12347: candidates with >=1 divergence = 23/76
+atheris seed=12348: candidates with >=1 divergence = 31/76
+atheris seed=12349: candidates with >=1 divergence = 27/76
+--- run_paired_execution.py finished in 18.6s
+
+=== run_output_only.py  ===
+output_only  random     seed=12345: TP=45 FC=15 IC=0
+output_only  random     seed=12346: TP=45 FC=15 IC=0
+output_only  random     seed=12347: TP=45 FC=15 IC=0
+output_only  random     seed=12348: TP=45 FC=15 IC=0
+output_only  random     seed=12349: TP=45 FC=15 IC=0
+output_only  hypothesis seed=12345: TP=45 FC=15 IC=0
+output_only  hypothesis seed=12346: TP=43 FC=17 IC=0
+output_only  hypothesis seed=12347: TP=43 FC=17 IC=0
+output_only  hypothesis seed=12348: TP=42 FC=18 IC=0
+output_only  hypothesis seed=12349: TP=45 FC=15 IC=0
+output_only  atheris    seed=12345: TP=26 FC=34 IC=0
+output_only  atheris    seed=12346: TP=38 FC=22 IC=0
+output_only  atheris    seed=12347: TP=23 FC=37 IC=0
+output_only  atheris    seed=12348: TP=31 FC=29 IC=0
+output_only  atheris    seed=12349: TP=27 FC=33 IC=0
+--- run_output_only.py finished in 1.7s
+
+=== run_beacon.py  ===
+beacon       random     seed=12345: TP=45 FC=15 IC=0
+beacon       random     seed=12346: TP=45 FC=15 IC=0
+beacon       random     seed=12347: TP=45 FC=15 IC=0
+beacon       random     seed=12348: TP=45 FC=15 IC=0
+beacon       random     seed=12349: TP=45 FC=15 IC=0
+beacon       hypothesis seed=12345: TP=45 FC=15 IC=0
+beacon       hypothesis seed=12346: TP=43 FC=17 IC=0
+beacon       hypothesis seed=12347: TP=43 FC=17 IC=0
+beacon       hypothesis seed=12348: TP=42 FC=18 IC=0
+beacon       hypothesis seed=12349: TP=45 FC=15 IC=0
+beacon       atheris    seed=12345: TP=24 FC=30 IC=6
+beacon       atheris    seed=12346: TP=37 FC=18 IC=7
+beacon       atheris    seed=12347: TP=15 FC=9 IC=47
+beacon       atheris    seed=12348: TP=30 FC=27 IC=6
+beacon       atheris    seed=12349: TP=27 FC=33 IC=1
+--- run_beacon.py finished in 2.2s
+
+=== run_coverage.py  ===
+random done
+hypothesis done
+atheris done
+--- run_coverage.py finished in 28.9s
+
+=== run_hypothesis.py --shrink ===
+CTRL_00 [False, False, False, False, False]
+DEF_CALC_01 [True, True, True, True, True]
+DEF_CALC_02 [True, True, True, True, True]
+DEF_CALC_03 [True, True, True, True, True]
+DEF_CALC_04 [True, True, True, True, True]
+DEF_CALC_05 [True, True, True, True, True]
+DEF_CALC_06 [False, False, False, False, False]
+DEF_CALC_07 [True, True, True, True, True]
+DEF_CALC_08 [True, True, True, True, True]
+DEF_CALC_09 [True, True, True, True, True]
+DEF_CALC_10 [False, False, False, False, False]
+DEF_CALC_11 [True, True, False, True, True]
+DEF_CALC_12 [True, True, True, True, True]
+DEF_BOUND_01 [True, True, True, True, True]
+DEF_BOUND_02 [True, True, True, True, True]
+DEF_BOUND_03 [True, True, True, True, True]
+DEF_BOUND_04 [True, True, True, True, True]
+DEF_BOUND_05 [True, True, True, True, True]
+DEF_BOUND_06 [False, False, False, False, False]
+DEF_BOUND_07 [False, False, False, False, False]
+DEF_BOUND_08 [True, True, True, True, True]
+DEF_BOUND_09 [False, False, False, False, False]
+DEF_BOUND_10 [True, True, False, False, True]
+DEF_BOUND_11 [True, True, True, True, True]
+DEF_BOUND_12 [False, False, False, False, False]
+DEF_RULE_01 [True, True, True, True, True]
+DEF_RULE_02 [True, True, True, False, True]
+DEF_RULE_03 [True, True, True, True, True]
+DEF_RULE_04 [True, True, True, True, True]
+DEF_RULE_05 [True, True, False, True, True]
+DEF_RULE_06 [True, True, True, True, True]
+DEF_RULE_07 [True, True, True, True, True]
+DEF_RULE_08 [True, True, True, True, True]
+DEF_RULE_09 [True, True, True, True, True]
+DEF_RULE_10 [True, True, True, True, True]
+DEF_RULE_11 [True, True, True, True, True]
+DEF_RULE_12 [True, True, True, True, True]
+DEF_UPDATE_01 [True, True, True, True, True]
+DEF_UPDATE_02 [True, True, True, True, True]
+DEF_UPDATE_03 [True, True, True, True, True]
+DEF_UPDATE_04 [True, True, True, True, True]
+DEF_UPDATE_05 [False, False, False, False, False]
+DEF_UPDATE_06 [False, False, False, False, False]
+DEF_UPDATE_07 [False, False, False, False, False]
+DEF_UPDATE_08 [True, True, True, True, True]
+DEF_UPDATE_09 [False, False, False, False, False]
+DEF_UPDATE_10 [False, False, False, False, False]
+DEF_UPDATE_11 [False, False, False, False, False]
+DEF_UPDATE_12 [False, False, False, False, False]
+DEF_TX_01 [True, True, True, True, True]
+DEF_TX_02 [True, True, True, True, True]
+DEF_TX_03 [True, False, True, False, True]
+DEF_TX_04 [True, True, True, True, True]
+DEF_TX_05 [True, True, True, True, True]
+DEF_TX_06 [True, True, True, True, True]
+DEF_TX_07 [True, True, True, True, True]
+DEF_TX_08 [True, True, True, True, True]
+DEF_TX_09 [False, False, False, False, False]
+DEF_TX_10 [True, False, True, False, True]
+DEF_TX_11 [True, True, True, True, True]
+DEF_TX_12 [True, True, True, True, True]
+EQUIV_01 [False, False, False, False, False]
+EQUIV_02 [False, False, False, False, False]
+EQUIV_03 [False, False, False, False, False]
+EQUIV_04 [False, False, False, False, False]
+EQUIV_05 [False, False, False, False, False]
+EQUIV_06 [False, False, False, False, False]
+EQUIV_07 [False, False, False, False, False]
+EQUIV_08 [False, False, False, False, False]
+EQUIV_09 [False, False, False, False, False]
+EQUIV_10 [False, False, False, False, False]
+EQUIV_11 [False, False, False, False, False]
+EQUIV_12 [False, False, False, False, False]
+EQUIV_13 [False, False, False, False, False]
+EQUIV_14 [False, False, False, False, False]
+EQUIV_15 [False, False, False, False, False]
+--- run_hypothesis.py finished in 377.5s
+
+=== run_observation_diagnostic.py  ===
+CTRL_00 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+DEF_CALC_01 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_02 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_03 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_04 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_05 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_06 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_07 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_08 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_09 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_10 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_11 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 4, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 4, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_CALC_12 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_01 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_02 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_03 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_04 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 4, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 4}
+DEF_BOUND_05 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_06 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_07 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 2, 'I2_hypothesis_extended|O1_extended': 2}
+DEF_BOUND_08 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_09 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_10 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 1, 'I2_hypothesis_extended|O0_12_fields': 2, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 1, 'I2_hypothesis_extended|O1_extended': 2}
+DEF_BOUND_11 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_BOUND_12 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 4}
+DEF_RULE_01 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_02 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 3, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 3, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_03 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 4, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 4}
+DEF_RULE_04 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_05 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 4, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 4, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_06 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_07 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_08 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_09 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_10 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_11 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_RULE_12 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_01 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_02 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_03 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_04 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_05 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_06 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_07 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_08 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_09 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 3, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_10 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 3, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_11 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_UPDATE_12 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_01 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_02 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_03 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 3, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 3, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_04 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_05 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_06 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_07 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_08 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_09 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+DEF_TX_10 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 3, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 3, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_11 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+DEF_TX_12 {'I0_random|O0_12_fields': 5, 'I1_hypothesis|O0_12_fields': 5, 'I2_hypothesis_extended|O0_12_fields': 5, 'I0_random|O1_extended': 5, 'I1_hypothesis|O1_extended': 5, 'I2_hypothesis_extended|O1_extended': 5}
+EQUIV_01 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_02 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_03 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_04 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_05 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_06 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_07 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_08 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_09 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_10 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_11 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_12 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_13 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_14 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+EQUIV_15 {'I0_random|O0_12_fields': 0, 'I1_hypothesis|O0_12_fields': 0, 'I2_hypothesis_extended|O0_12_fields': 0, 'I0_random|O1_extended': 0, 'I1_hypothesis|O1_extended': 0, 'I2_hypothesis_extended|O1_extended': 0}
+validation CTRL_00 0 0 0 0
+validation DEF_TX_09 0 0 0 0
+validation EQUIV_01 0 0 0 0
+validation EQUIV_02 0 0 0 0
+validation EQUIV_03 0 0 0 0
+validation EQUIV_04 0 0 0 0
+validation EQUIV_05 0 0 0 0
+validation EQUIV_06 0 0 0 0
+validation EQUIV_07 0 0 0 0
+validation EQUIV_08 0 0 0 0
+validation EQUIV_09 0 0 0 0
+validation EQUIV_10 0 0 0 0
+validation EQUIV_11 0 0 0 0
+validation EQUIV_12 0 0 0 0
+validation EQUIV_13 0 0 0 0
+validation EQUIV_14 0 0 0 0
+validation EQUIV_15 0 0 0 0
+--- run_observation_diagnostic.py finished in 222.6s
+
+=== analyze_revision.py  ===
+{
+ "random": {
+  "output_only": {
+   "TP": 45,
+   "FC": 15,
+   "TN": 16,
+   "IC": 0,
+   "TP_any_seed": 45,
+   "TP_all_seeds": 45,
+   "recall_ci": [
+    0.6277,
+    0.8422
+   ],
+   "fcr_ci": [
+    0.1578,
+    0.3723
+   ],
+   "ctrl_ci": [
+    0.8064,
+    1.0
+   ],
+   "ic_ci": [
+    0.0,
+    0.0481
+   ]
+  },
+  "beacon": {
+   "TP": 45,
+   "FC": 15,
+   "TN": 16,
+   "IC": 0,
+   "TP_any_seed": 45,
+   "TP_all_seeds": 45,
+   "recall_ci": [
+    0.6277,
+    0.8422
+   ],
+   "fcr_ci": [
+    0.1578,
+    0.3723
+   ],
+   "ctrl_ci": [
+    0.8064,
+    1.0
+   ],
+   "ic_ci": [
+    0.0,
+    0.0481
+   ]
+  }
+ },
+ "hypothesis": {
+  "output_only": {
+   "TP": 45,
+   "FC": 15,
+   "TN": 16,
+   "IC": 0,
+   "TP_any_seed": 46,
+   "TP_all_seeds": 40,
+   "recall_ci": [
+    0.6277,
+    0.8422
+   ],
+   "fcr_ci": [
+    0.1578,
+    0.3723
+   ],
+   "ctrl_ci": [
+    0.8064,
+    1.0
+   ],
+   "ic_ci": [
+    0.0,
+    0.0481
+   ]
+  },
+  "beacon": {
+   "TP": 45,
+   "FC": 15,
+   "TN": 16,
+   "IC": 0,
+   "TP_any_seed": 46,
+   "TP_all_seeds": 40,
+   "recall_ci": [
+    0.6277,
+    0.8422
+   ],
+   "fcr_ci": [
+    0.1578,
+    0.3723
+   ],
+   "ctrl_ci": [
+    0.8064,
+    1.0
+   ],
+   "ic_ci": [
+    0.0,
+    0.0481
+   ]
+  }
+ },
+ "atheris": {
+  "output_only": {
+   "TP": 29,
+   "FC": 31,
+   "TN": 16,
+   "IC": 0,
+   "TP_any_seed": 44,
+   "TP_all_seeds": 15,
+   "recall_ci": [
+    0.3618,
+    0.6069
+   ],
+   "fcr_ci": [
+    0.3931,
+    0.6382
+   ],
+   "ctrl_ci": [
+    0.8064,
+    1.0
+   ],
+   "ic_ci": [
+    0.0,
+    0.0481
+   ]
+  },
+  "beacon": {
+   "TP": 27,
+   "FC": 24,
+   "TN": 15,
+   "IC": 2,
+   "TP_any_seed": 44,
+   "TP_all_seeds": 8,
+   "recall_ci": [
+    0.3309,
+    0.5751
+   ],
+   "fcr_ci": [
+    0.2857,
+    0.5263
+   ],
+   "ctrl_ci": [
+    0.7167,
+    0.9889
+   ],
+   "ic_ci": [
+    0.0072,
+    0.091
+   ]
+  }
+ }
+}
+{
+ "random": {
+  "output_only": {
+   "recall": {
+    "mean": 0.75,
+    "min": 0.75,
+    "max": 0.75
+   },
+   "fcr": {
+    "mean": 0.25,
+    "min": 0.25,
+    "max": 0.25
+   },
+   "control_acceptance": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "beacon": {
+   "recall": {
+    "mean": 0.75,
+    "min": 0.75,
+    "max": 0.75
+   },
+   "fcr": {
+    "mean": 0.25,
+    "min": 0.25,
+    "max": 0.25
+   },
+   "control_acceptance": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  }
+ },
+ "hypothesis": {
+  "output_only": {
+   "recall": {
+    "mean": 0.7266666666666667,
+    "min": 0.7,
+    "max": 0.75
+   },
+   "fcr": {
+    "mean": 0.2733333333333333,
+    "min": 0.25,
+    "max": 0.3
+   },
+   "control_acceptance": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "beacon": {
+   "recall": {
+    "mean": 0.7266666666666667,
+    "min": 0.7,
+    "max": 0.75
+   },
+   "fcr": {
+    "mean": 0.2733333333333333,
+    "min": 0.25,
+    "max": 0.3
+   },
+   "control_acceptance": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  }
+ },
+ "atheris": {
+  "output_only": {
+   "recall": {
+    "mean": 0.48333333333333334,
+    "min": 0.38333333333333336,
+    "max": 0.6333333333333333
+   },
+   "fcr": {
+    "mean": 0.5166666666666667,
+    "min": 0.36666666666666664,
+    "max": 0.6166666666666667
+   },
+   "control_acceptance": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "beacon": {
+   "recall": {
+    "mean": 0.44333333333333336,
+    "min": 0.25,
+    "max": 0.6166666666666667
+   },
+   "fcr": {
+    "mean": 0.39,
+    "min": 0.15,
+    "max": 0.55
+   },
+   "control_acceptance": {
+    "mean": 0.7875,
+    "min": 0.3125,
+    "max": 1.0
+   },
+   "ic_rate": {
+    "mean": 0.1763157894736842,
+    "min": 0.013157894736842105,
+    "max": 0.618421052631579
+   }
+  }
+ }
+}
+union any: 46 never: ['DEF_CALC_06', 'DEF_CALC_10', 'DEF_BOUND_06', 'DEF_BOUND_07', 'DEF_BOUND_09', 'DEF_BOUND_12', 'DEF_UPDATE_05', 'DEF_UPDATE_06', 'DEF_UPDATE_07', 'DEF_UPDATE_09', 'DEF_UPDATE_10', 'DEF_UPDATE_11', 'DEF_UPDATE_12', 'DEF_TX_09']
+IC reasons: {'random': {}, 'hypothesis': {}, 'atheris': {'G5 Gate Failure': 67}}
+McNemar strategies: {
+"hypothesis_vs_random": {
+"12345": {
+"hypothesis_only": 1,
+"random_only": 1,
+"p": 1.0
+},
+"12346": {
+"hypothesis_only": 1,
+"random_only": 3,
+"p": 0.625
+},
+"12347": {
+"hypothesis_only": 1,
+"random_only": 3,
+"p": 0.625
+},
+"12348": {
+"hypothesis_only": 1,
+"random_only": 4,
+"p": 0.375
+},
+"12349": {
+"hypothesis_only": 1,
+"random_only": 1,
+"p": 1.0
+},
+"majority": {
+"hypothesis_only": 1,
+"random_only": 1,
+"p": 1.0
+}
+},
+"atheris_vs_random": {
+"12345": {
+"atheris_only": 0,
+"random_only": 19,
+"p": 4e-06
+},
+"12346": {
+"atheris_only": 0,
+"random_only": 7,
+"p": 0.015625
+},
+"12347": {
+"atheris_only": 0,
+"random_only": 22,
+"p": 0.0
+},
+"12348": {
+"atheris_only": 1,
+"random_only": 15,
+"p": 0.000519
+},
+"12349": {
+"atheris_only": 0,
+"random_only": 18,
+"p": 8e-06
+},
+"majority": {
+"atheris_only": 0,
+"random_only": 16,
+"p": 3.1e-05
+}
+},
+"atheris_vs_hypothesis": {
+"12345": {
+"atheris_only": 0,
+"hypothesis_only": 19,
+"p": 4e-06
+},
+"12346": {
+"atheris_only": 2,
+"hypothesis_only": 7,
+"p": 0.179688
+},
+"12347": {
+"atheris_only": 2,
+"hypothesis_only": 22,
+"p": 3.6e-05
+},
+"12348": {
+"atheris_only": 3,
+"hypothesis_only": 14,
+"p": 0.012726
+},
+"12349": {
+"atheris_only": 1,
+"hypothesis_only": 19,
+"p": 4e-05
+},
+"majority": {
+"atheris_only": 1,
+"hypothesis_only": 17,
+"p": 0.000145
+}
+}
+}
+diag cells: {'I0_random|O0_12_fields': 45, 'I1_hypothesis|O0_12_fields': 45, 'I2_hypothesis_extended|O0_12_fields': 45, 'I0_random|O1_extended': 55, 'I1_hypothesis|O1_extended': 55, 'I2_hypothesis_extended|O1_extended': 57}
+DEF_CALC_06 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_CALC_10 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_BOUND_06 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_BOUND_07 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_BOUND_09 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_BOUND_12 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_RULE_06 {'random': 0.0, 'hypothesis': 1.0, 'atheris': 0.2} input distribution (exposed by a stronge
+DEF_UPDATE_05 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_UPDATE_06 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_UPDATE_07 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_UPDATE_09 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_UPDATE_10 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} observation contract (difference only in
+DEF_UPDATE_11 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} input and observation contracts (field n
+DEF_UPDATE_12 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} input and observation contracts (field n
+DEF_TX_09 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} no observable difference found (candidat
+--- analyze_revision.py finished in 3.2s
+
+=== make_revision_figures.py  ===
+figures written to /home/yatin/beacon_run/figures/revision
+--- make_revision_figures.py finished in 2.9s
+
+Manifest: 435 files hashed -> results/revision/MANIFEST.json

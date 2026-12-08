@@ -1,0 +1,1717 @@
+{
+ "CTRL_00": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CASH_CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CASH_CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CASH_CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_CALC_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "LAST_NAME",
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   9,
+   15,
+   21,
+   28,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   50,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   193,
+   194,
+   251,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   307,
+   308,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   375,
+   377,
+   378,
+   379,
+   399,
+   400,
+   401,
+   402,
+   403,
+   428,
+   429,
+   430,
+   431,
+   432,
+   434,
+   435,
+   436,
+   437,
+   438,
+   439,
+   440,
+   441,
+   442,
+   443,
+   444,
+   445,
+   446,
+   453,
+   454,
+   455,
+   456,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACCT_ID",
+   "ACCT_STATUS",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   132,
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_BOUND_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   134,
+   135,
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131,
+   133,
+   134,
+   135
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_RULE_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   193,
+   194,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   307,
+   308,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   375,
+   377,
+   378,
+   379,
+   428,
+   429,
+   430,
+   431,
+   432,
+   441,
+   442,
+   443,
+   444,
+   445,
+   446,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_STATUS",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "CASH_CREDIT_LIMIT",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "LAST_NAME",
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_CUSTOMER_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_CUSTOMER_1"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_ACCOUNT_100000001"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_UPDATE_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "PERSISTED_ACCOUNT_100000001",
+   "RESULT_ACCOUNT_RECORD"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   4,
+   6,
+   16,
+   17,
+   18,
+   19,
+   20,
+   32,
+   33,
+   34,
+   35,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   284,
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319,
+   320,
+   321,
+   322,
+   343,
+   344,
+   345,
+   346,
+   347,
+   348,
+   349,
+   350,
+   351,
+   352,
+   353,
+   354,
+   355,
+   386,
+   387,
+   388,
+   389,
+   390,
+   391,
+   392,
+   408,
+   409,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416,
+   477,
+   478
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "XCTL_PROGRAM"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "XCTL_PROGRAM"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACTION"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   9,
+   15,
+   21,
+   28,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   50,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   399,
+   400,
+   401,
+   402,
+   403,
+   434,
+   435,
+   436,
+   437,
+   438,
+   439,
+   440,
+   453,
+   454,
+   455,
+   456,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACTION"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   0,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   118,
+   119,
+   120,
+   121,
+   122,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   195,
+   196,
+   197,
+   198,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   220,
+   221,
+   222,
+   223,
+   224,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   369,
+   370,
+   371,
+   372,
+   373,
+   374,
+   417,
+   418,
+   419,
+   420,
+   421,
+   422,
+   479,
+   480,
+   481,
+   482,
+   483,
+   484,
+   485,
+   493,
+   494,
+   495,
+   496,
+   497,
+   498,
+   499
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "RETURN_TO_PREV"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   368
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACTION"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACCT_ID",
+   "ACCT_STATUS",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "PERSISTED_ACCOUNT_100000001",
+   "PERSISTED_CUSTOMER_1",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD",
+   "RETURN_TO_PREV",
+   "SUCCESS",
+   "XCTL_PROGRAM"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   193,
+   194,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   307,
+   308,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   375,
+   377,
+   378,
+   379,
+   428,
+   429,
+   430,
+   431,
+   432,
+   441,
+   442,
+   443,
+   444,
+   445,
+   446,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ERROR"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   271,
+   272,
+   273,
+   274,
+   275,
+   276
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "MESSAGE"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   380,
+   381,
+   382,
+   383,
+   384,
+   385,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "XCTL_PROGRAM"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "DEF_TX_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   5,
+   9,
+   21,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   50,
+   204,
+   205,
+   416,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452
+  ],
+  "candidate_error_indices": [],
+  "differing_observables": [
+   "ACCT_BAL",
+   "ACCT_ID",
+   "ACCT_STATUS",
+   "ACTION",
+   "CASH_CREDIT_LIMIT",
+   "COMMAREA",
+   "COMMAREA_PRESENT",
+   "CREDIT_LIMIT",
+   "ERROR",
+   "LAST_NAME",
+   "MESSAGE",
+   "RESULT_ACCOUNT_RECORD",
+   "RESULT_CUSTOMER_RECORD",
+   "RETURN_TO_PREV",
+   "XCTL_PROGRAM"
+  ],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_13": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_14": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ },
+ "EQUIV_15": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "differing_observables": [],
+  "input_set_digest": "bf8504999d01c293ef98dd7820985c303f0c5ba0c4b4bc78dcddac1889bf6225"
+ }
+}

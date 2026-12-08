@@ -1,0 +1,3141 @@
+{
+ "tool": "coverage.py 7.18.0 (branch=True)",
+ "file": "data/staged_sources/modern/coactupc.py",
+ "excluded": "run_vector()",
+ "random": {
+  "12345": {
+   "statements": 292,
+   "covered_statements": 243,
+   "statement_coverage": 0.8321917808219178,
+   "branches": 64,
+   "covered_branches": 46,
+   "branch_coverage": 0.71875
+  },
+  "12346": {
+   "statements": 292,
+   "covered_statements": 243,
+   "statement_coverage": 0.8321917808219178,
+   "branches": 64,
+   "covered_branches": 46,
+   "branch_coverage": 0.71875
+  },
+  "12347": {
+   "statements": 292,
+   "covered_statements": 243,
+   "statement_coverage": 0.8321917808219178,
+   "branches": 64,
+   "covered_branches": 46,
+   "branch_coverage": 0.71875
+  },
+  "12348": {
+   "statements": 292,
+   "covered_statements": 243,
+   "statement_coverage": 0.8321917808219178,
+   "branches": 64,
+   "covered_branches": 46,
+   "branch_coverage": 0.71875
+  },
+  "12349": {
+   "statements": 292,
+   "covered_statements": 243,
+   "statement_coverage": 0.8321917808219178,
+   "branches": 64,
+   "covered_branches": 46,
+   "branch_coverage": 0.71875
+  }
+ },
+ "hypothesis": {
+  "12345": {
+   "statements": 292,
+   "covered_statements": 253,
+   "statement_coverage": 0.8664383561643836,
+   "branches": 64,
+   "covered_branches": 50,
+   "branch_coverage": 0.78125
+  },
+  "12346": {
+   "statements": 292,
+   "covered_statements": 233,
+   "statement_coverage": 0.797945205479452,
+   "branches": 64,
+   "covered_branches": 45,
+   "branch_coverage": 0.703125
+  },
+  "12347": {
+   "statements": 292,
+   "covered_statements": 251,
+   "statement_coverage": 0.8595890410958904,
+   "branches": 64,
+   "covered_branches": 50,
+   "branch_coverage": 0.78125
+  },
+  "12348": {
+   "statements": 292,
+   "covered_statements": 231,
+   "statement_coverage": 0.791095890410959,
+   "branches": 64,
+   "covered_branches": 44,
+   "branch_coverage": 0.6875
+  },
+  "12349": {
+   "statements": 292,
+   "covered_statements": 249,
+   "statement_coverage": 0.8527397260273972,
+   "branches": 64,
+   "covered_branches": 48,
+   "branch_coverage": 0.75
+  }
+ },
+ "atheris": {
+  "12345": {
+   "CTRL_00": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_12": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_02": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_06": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_BOUND_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_09": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_BOUND_10": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_BOUND_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_12": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_RULE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_07": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_03": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_05": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_08": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_01": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_TX_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_13": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_14": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_15": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   }
+  },
+  "12346": {
+   "CTRL_00": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_01": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_02": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_03": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_04": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_05": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_06": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_07": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_08": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_09": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_10": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_02": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_03": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_07": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_BOUND_08": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_10": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_BOUND_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_02": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_03": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_06": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_07": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_09": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_10": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_RULE_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_01": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_UPDATE_02": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_03": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_07": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_11": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_UPDATE_12": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_02": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_03": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_04": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_05": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_06": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_08": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_09": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_10": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_11": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_TX_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_07": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "EQUIV_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_09": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_10": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_11": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_12": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_13": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_14": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_15": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   }
+  },
+  "12347": {
+   "CTRL_00": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_01": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_CALC_02": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_CALC_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_05": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_CALC_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_07": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_CALC_08": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_CALC_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_11": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_CALC_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_06": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "DEF_BOUND_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_08": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_BOUND_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_02": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_RULE_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_09": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_RULE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_03": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_07": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_09": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_11": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_UPDATE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_03": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_06": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "DEF_TX_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_12": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "EQUIV_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_02": {
+    "statements": 292,
+    "covered_statements": 232,
+    "statement_coverage": 0.7945205479452054,
+    "branches": 64,
+    "covered_branches": 48,
+    "branch_coverage": 0.75
+   },
+   "EQUIV_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_13": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_14": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_15": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   }
+  },
+  "12348": {
+   "CTRL_00": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_CALC_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_CALC_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_09": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_02": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_09": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_10": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_RULE_12": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_UPDATE_01": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_02": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_03": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_06": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_08": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_10": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_UPDATE_12": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_05": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_12": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "EQUIV_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_06": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "EQUIV_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_08": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_10": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "EQUIV_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_13": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_14": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_15": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   }
+  },
+  "12349": {
+   "CTRL_00": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_03": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_CALC_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_CALC_11": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_CALC_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_01": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_04": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_BOUND_05": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_06": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_07": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_10": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_BOUND_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_BOUND_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_03": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_RULE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_07": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_RULE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_10": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_RULE_11": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_RULE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_09": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_UPDATE_10": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_UPDATE_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_UPDATE_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_04": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_05": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_08": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_TX_09": {
+    "statements": 292,
+    "covered_statements": 243,
+    "statement_coverage": 0.8321917808219178,
+    "branches": 64,
+    "covered_branches": 50,
+    "branch_coverage": 0.78125
+   },
+   "DEF_TX_10": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "DEF_TX_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "DEF_TX_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_01": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_02": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_03": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_04": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "EQUIV_05": {
+    "statements": 292,
+    "covered_statements": 218,
+    "statement_coverage": 0.7465753424657534,
+    "branches": 64,
+    "covered_branches": 42,
+    "branch_coverage": 0.65625
+   },
+   "EQUIV_06": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_07": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_08": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_09": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_10": {
+    "statements": 292,
+    "covered_statements": 223,
+    "statement_coverage": 0.7636986301369864,
+    "branches": 64,
+    "covered_branches": 45,
+    "branch_coverage": 0.703125
+   },
+   "EQUIV_11": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_12": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_13": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_14": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   },
+   "EQUIV_15": {
+    "statements": 292,
+    "covered_statements": 228,
+    "statement_coverage": 0.7808219178082192,
+    "branches": 64,
+    "covered_branches": 46,
+    "branch_coverage": 0.71875
+   }
+  }
+ }
+}

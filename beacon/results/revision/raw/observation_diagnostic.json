@@ -1,0 +1,3958 @@
+{
+ "description": "Diagnostic (NOT part of the primary comparison): why were defects missed?\n\nPlan Sec. 8, outcome (4): when a candidate is falsely certified, determine whether\nthe miss arose from the input distribution, from the input contract (fields the\nharness cannot supply), or from the observation contract (fields that are not\ncompared).  We cross two factors on all 76 candidates and all 5 seeds:\n\n  Inputs       I0 random suites (primary B1)\n               I1 Hypothesis suites (primary B2)\n               I2 Hypothesis suites over an EXTENDED input contract that also supplies\n                  the remaining AccountUpdateInput fields (dates, group id, middle name,\n                  address, phones, ...), which the primary harness never sets\n  Observation  O0 the primary 12-field observation contract\n               O1 an EXTENDED contract: the 12 fields + every field of the returned\n                  account and customer records + the persisted repository state after\n                  the transaction (account 100000001, customer 1) + commarea presence\n\nThe primary comparison (B1-B3) uses only O0 and the 14-field input contract.  This\nexperiment only attributes misses; it changes no verdict of the primary comparison.\n\nLabel validation: every equivalent control and DEF_TX_09 is additionally run on\n20,000 extended-contract Hypothesis inputs plus 10,000 random inputs under O1.\n",
+ "budget_per_seed": 500,
+ "seeds": [
+  12345,
+  12346,
+  12347,
+  12348,
+  12349
+ ],
+ "grid": {
+  "CTRL_00": {
+   "ground_truth": "EQUIVALENT",
+   "category": "clean_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "DEF_CALC_01": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_02": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_03": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_04": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_05": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_06": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_07": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_08": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_09": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_10": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_11": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_CALC_12": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_calculation",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_01": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_02": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_03": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_04": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_05": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_06": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_07": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 2,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_08": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_09": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_10": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 1,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 1,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   }
+  },
+  "DEF_BOUND_11": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_BOUND_12": {
+   "ground_truth": "DEFECTIVE",
+   "category": "boundary_condition",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_01": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_02": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_03": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_04": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_05": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_06": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_07": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_08": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_09": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 4,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_10": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_11": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_RULE_12": {
+   "ground_truth": "DEFECTIVE",
+   "category": "altered_business_rule",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   }
+  },
+  "DEF_UPDATE_01": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_STATUS",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_02": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_03": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "CASH_CREDIT_LIMIT",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_04": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "LAST_NAME",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_05": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_06": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_07": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_CUSTOMER_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_08": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_09": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_CUSTOMER_1"
+    ]
+   }
+  },
+  "DEF_UPDATE_10": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_ACCOUNT_100000001"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "PERSISTED_ACCOUNT_100000001"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_ACCOUNT_100000001"
+    ]
+   }
+  },
+  "DEF_UPDATE_11": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_UPDATE_12": {
+   "ground_truth": "DEFECTIVE",
+   "category": "missing_update",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "PERSISTED_ACCOUNT_100000001",
+     "RESULT_ACCOUNT_RECORD"
+    ]
+   }
+  },
+  "DEF_TX_01": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   }
+  },
+  "DEF_TX_02": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   }
+  },
+  "DEF_TX_03": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   }
+  },
+  "DEF_TX_04": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   }
+  },
+  "DEF_TX_05": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "RETURN_TO_PREV"
+    ]
+   }
+  },
+  "DEF_TX_06": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACTION"
+    ]
+   }
+  },
+  "DEF_TX_07": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "LAST_NAME",
+     "MESSAGE",
+     "PERSISTED_ACCOUNT_100000001",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "PERSISTED_ACCOUNT_100000001",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "PERSISTED_ACCOUNT_100000001",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   }
+  },
+  "DEF_TX_08": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ERROR"
+    ]
+   }
+  },
+  "DEF_TX_09": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "DEF_TX_10": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 3,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "MESSAGE"
+    ]
+   }
+  },
+  "DEF_TX_11": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "XCTL_PROGRAM"
+    ]
+   }
+  },
+  "DEF_TX_12": {
+   "ground_truth": "DEFECTIVE",
+   "category": "incorrect_transaction_handling",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RETURN_TO_PREV",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "COMMAREA",
+     "COMMAREA_PRESENT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "PERSISTED_ACCOUNT_100000001",
+     "PERSISTED_CUSTOMER_1",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "SUCCESS",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "COMMAREA",
+     "COMMAREA_PRESENT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "XCTL_PROGRAM"
+    ]
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 5,
+    "differing_observables": [
+     "ACCT_BAL",
+     "ACCT_ID",
+     "ACCT_STATUS",
+     "ACTION",
+     "CASH_CREDIT_LIMIT",
+     "COMMAREA",
+     "COMMAREA_PRESENT",
+     "CREDIT_LIMIT",
+     "ERROR",
+     "LAST_NAME",
+     "MESSAGE",
+     "RESULT_ACCOUNT_RECORD",
+     "RESULT_CUSTOMER_RECORD",
+     "RETURN_TO_PREV",
+     "XCTL_PROGRAM"
+    ]
+   }
+  },
+  "EQUIV_01": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_02": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_03": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_04": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_05": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_06": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_07": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_08": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_09": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_10": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_11": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_12": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_13": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_14": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  },
+  "EQUIV_15": {
+   "ground_truth": "EQUIVALENT",
+   "category": "equivalent_control",
+   "I0_random|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O0_12_fields": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I0_random|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I1_hypothesis|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   },
+   "I2_hypothesis_extended|O1_extended": {
+    "seeds_detected": 0,
+    "differing_observables": []
+   }
+  }
+ },
+ "label_validation": {
+  "CTRL_00": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "DEF_TX_09": {
+   "ground_truth": "DEFECTIVE",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_01": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_02": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_03": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_04": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_05": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_06": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_07": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_08": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_09": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_10": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_11": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_12": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_13": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_14": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  },
+  "EQUIV_15": {
+   "ground_truth": "EQUIVALENT",
+   "extended_hypothesis_inputs": 20000,
+   "divergences_hypothesis": 0,
+   "errors_hypothesis": 0,
+   "random_inputs": 10000,
+   "divergences_random": 0,
+   "errors_random": 0,
+   "differing_observables": []
+  }
+ },
+ "seconds": 546.4192899700001
+}

@@ -1,0 +1,1763 @@
+{
+ "definition": "DEFECTIVE iff some contract-valid input makes the full-state observation (O1) differ from the reference or makes the candidate raise",
+ "label_pool": "20,000 rule-boundary batches + 10,000 Hypothesis batches (seed 777777), O1",
+ "fixed_before_comparison": true,
+ "cases": {
+  "CTRL_00": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "unmodified reference",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "Unmodified reference."
+  },
+  "MUT_001": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 108,
+   "original": "result = PostResult()",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_002": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (not result.reject_count > 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_003": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 112,
+   "original": "result.transaction_count += 1",
+   "mutated": "result.transaction_count -= 1",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "TRANSACTION_COUNT"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_004": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 112,
+   "original": "result.transaction_count += 1",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "TRANSACTION_COUNT"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_005": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 114,
+   "original": "fail_reason = 0",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "UnboundLocalError"
+  },
+  "MUT_006": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 115,
+   "original": "fail_desc = \"\"",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes the initialisation fail_desc = \"\". fail_desc is read only when a reject record is written; a reject is written only when fail_reason != 0, and every branch that sets a non-zero fail_reason also sets fail_desc in the same iteration."
+  },
+  "MUT_007": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 116,
+   "original": "xref = None",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes xref = None; the next statement unconditionally assigns xref."
+  },
+  "MUT_008": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 117,
+   "original": "acct = None",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes acct = None. acct is read only in the posting condition `fail_reason == 0 and ... and acct is not None`; when the account lookup is skipped (xref is None) fail_reason is 100, so the short-circuit `and` never reads acct, and otherwise acct is assigned by the lookup."
+  },
+  "MUT_009": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 120,
+   "original": "xref = xref_repo.find_by_card(tran.tran_card_num)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_010": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 121,
+   "original": "if xref is None:",
+   "mutated": "if (not xref is None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_011": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (not (fail_reason == 0 and xref is not None and (acct is not None))):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_012": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (result.reject_count < 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_013": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (result.reject_count <= 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_014": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (result.reject_count >= 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_015": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (result.reject_count == 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_016": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "ROR",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if (result.reject_count != 0):",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Replaces reject_count > 0 by reject_count != 0; reject_count starts at 0 and is only incremented."
+  },
+  "MUT_017": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 162,
+   "original": "result.return_code = 4",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_018": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 112,
+   "original": "result.transaction_count += 1",
+   "mutated": "result.transaction_count += 2",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "TRANSACTION_COUNT"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_019": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 114,
+   "original": "fail_reason = 0",
+   "mutated": "fail_reason = 1",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_020": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 121,
+   "original": "if xref is None:",
+   "mutated": "if (xref is not None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_021": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 122,
+   "original": "fail_reason = FAIL_INVALID_CARD",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_022": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 123,
+   "original": "fail_desc = \"INVALID CARD NUMBER FOUND\"",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_023": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 126,
+   "original": "acct = account_repo.find(xref.xref_acct_id)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_024": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 127,
+   "original": "if acct is None:",
+   "mutated": "if (not acct is None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_025": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "LCR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason == 0 or xref is not None or acct is not None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_026": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 149,
+   "original": "posted = _post_transaction(tran, xref, acct, tcatbal_repo, account_repo)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_027": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 150,
+   "original": "result.posted_transactions.append(posted)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_028": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 153,
+   "original": "result.reject_count += 1",
+   "mutated": "result.reject_count -= 1",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "REJECT_COUNT",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_029": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 153,
+   "original": "result.reject_count += 1",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "REJECT_COUNT",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_030": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 154,
+   "original": "result.rejected_records.append(",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_031": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 161,
+   "original": "if result.reject_count > 0:",
+   "mutated": "if result.reject_count > 1:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 4,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_032": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 162,
+   "original": "result.return_code = 4",
+   "mutated": "result.return_code = 5",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_033": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 123,
+   "original": "fail_desc = \"INVALID CARD NUMBER FOUND\"",
+   "mutated": "fail_desc = ''",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_034": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 127,
+   "original": "if acct is None:",
+   "mutated": "if (acct is not None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_035": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 128,
+   "original": "fail_reason = FAIL_ACCOUNT_NF",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 8,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_036": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 129,
+   "original": "fail_desc = \"ACCOUNT RECORD NOT FOUND\"",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 8,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_037": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 132,
+   "original": "temp_bal = (",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_038": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (not acct.acct_credit_limit < temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_039": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (not fail_reason == 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_040": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason < 0) and xref is not None and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_041": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason <= 0) and xref is not None and acct is not None:",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Replaces fail_reason == 0 by fail_reason <= 0 in the posting condition; fail_reason is always 0, 100, 101, 102 or 103, never negative."
+  },
+  "MUT_042": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason > 0) and xref is not None and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_043": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason >= 0) and xref is not None and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_044": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if (fail_reason != 0) and xref is not None and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_045": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if fail_reason == 0 and (xref is None) and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_046": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if fail_reason == 0 and xref is not None and (acct is None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_047": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 153,
+   "original": "result.reject_count += 1",
+   "mutated": "result.reject_count += 2",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "REJECT_COUNT"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_048": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 129,
+   "original": "fail_desc = \"ACCOUNT RECORD NOT FOUND\"",
+   "mutated": "fail_desc = ''",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 8,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_049": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "AOR",
+   "line": 133,
+   "original": "acct.acct_curr_cyc_credit",
+   "mutated": "(acct.acct_curr_cyc_credit - acct.acct_curr_cyc_debit - Decimal(str(tran.tran_amt)))",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_TRANSACTIONS",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_050": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (acct.acct_credit_limit <= temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 5,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000002",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_051": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (acct.acct_credit_limit > temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_052": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (acct.acct_credit_limit >= temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_053": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (acct.acct_credit_limit == temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_054": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 137,
+   "original": "if acct.acct_credit_limit < temp_bal:",
+   "mutated": "if (acct.acct_credit_limit != temp_bal):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_055": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 138,
+   "original": "fail_reason = FAIL_OVERLIMIT",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_056": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 139,
+   "original": "fail_desc = \"OVERLIMIT TRANSACTION\"",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_057": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (fail_reason < 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_058": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "ROR",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (fail_reason <= 0):",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Replaces fail_reason == 0 by fail_reason <= 0 before the expiration check; same argument as MUT_041."
+  },
+  "MUT_059": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (fail_reason > 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_060": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (fail_reason >= 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_061": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if (fail_reason != 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_062": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 142,
+   "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_063": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (not acct.acct_expiration_date < tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_064": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 147,
+   "original": "if fail_reason == 0 and xref is not None and acct is not None:",
+   "mutated": "if fail_reason == 1 and xref is not None and acct is not None:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_065": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "AOR",
+   "line": 133,
+   "original": "acct.acct_curr_cyc_credit",
+   "mutated": "(acct.acct_curr_cyc_credit + acct.acct_curr_cyc_debit)",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_066": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 139,
+   "original": "fail_desc = \"OVERLIMIT TRANSACTION\"",
+   "mutated": "fail_desc = ''",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_067": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 141,
+   "original": "if fail_reason == 0:",
+   "mutated": "if fail_reason == 1:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_068": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 142,
+   "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+   "mutated": "tran_date = tran.tran_orig_ts[:10] if (not tran.tran_orig_ts) else \"\"",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_069": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (acct.acct_expiration_date <= tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "POSTED_TRANSACTIONS",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_070": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (acct.acct_expiration_date > tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_071": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (acct.acct_expiration_date >= tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_072": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (acct.acct_expiration_date == tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "POSTED_TRANSACTIONS",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_073": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 143,
+   "original": "if acct.acct_expiration_date < tran_date:",
+   "mutated": "if (acct.acct_expiration_date != tran_date):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS",
+    "RETURN_CODE"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_074": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 144,
+   "original": "fail_reason = FAIL_EXPIRED",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_075": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 145,
+   "original": "fail_desc = \"TRANSACTION RECEIVED AFTER ACCT EXPIRATION\"",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_076": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 145,
+   "original": "fail_desc = \"TRANSACTION RECEIVED AFTER ACCT EXPIRATION\"",
+   "mutated": "fail_desc = ''",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 2,
+   "witness_differing_observables": [
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_077": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 142,
+   "original": "tran_date = tran.tran_orig_ts[:10] if tran.tran_orig_ts else \"\"",
+   "mutated": "tran_date = tran.tran_orig_ts[:11] if tran.tran_orig_ts else \"\"",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "FAIL_CODES",
+    "POSTED_TRANSACTIONS",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_078": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 441,
+   "original": "amt = Decimal(str(tran.tran_amt))",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_079": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 442,
+   "original": "ts = get_db2_timestamp()",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_080": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 445,
+   "original": "cat_key = (xref.xref_acct_id, tran.tran_type_cd, tran.tran_cat_cd)",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes the assignment of the local variable cat_key, which is never read."
+  },
+  "MUT_081": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 446,
+   "original": "existing = tcatbal_repo.find(xref.xref_acct_id, tran.tran_type_cd, tran.tran_cat_cd)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_082": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 447,
+   "original": "if existing is None:",
+   "mutated": "if (not existing is None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "AttributeError"
+  },
+  "MUT_083": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 460,
+   "original": "acct.acct_curr_bal += amt",
+   "mutated": "acct.acct_curr_bal -= amt",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "FINAL_BAL_100000001"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_084": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 460,
+   "original": "acct.acct_curr_bal += amt",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "FINAL_BAL_100000001"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_085": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "COI",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (not amt >= 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_086": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 465,
+   "original": "account_repo.update(acct)",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes account_repo.update(acct). acct is the object stored in the repository (find() returns the stored record) and is modified in place, and update() would store the same object under the same key, so the repository state is identical."
+  },
+  "MUT_087": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 447,
+   "original": "if existing is None:",
+   "mutated": "if (existing is not None):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "AttributeError"
+  },
+  "MUT_088": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 448,
+   "original": "new_cat = TranCatBalRecord(",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": null,
+   "witness_candidate_exception": "NameError"
+  },
+  "MUT_089": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 454,
+   "original": "tcatbal_repo.upsert(new_cat)",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "CATEGORY_BALANCES"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_090": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 456,
+   "original": "existing.tran_cat_bal += amt",
+   "mutated": "existing.tran_cat_bal -= amt",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "CATEGORY_BALANCES"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_091": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 456,
+   "original": "existing.tran_cat_bal += amt",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "CATEGORY_BALANCES"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_092": {
+   "label": "EQUIVALENT",
+   "kind": "equivalent mutant",
+   "operator": "SDL",
+   "line": 457,
+   "original": "tcatbal_repo.upsert(existing)",
+   "mutated": "pass",
+   "basis": "no divergence on the 30,000-input label pool under O1; manual argument",
+   "argument": "Deletes tcatbal_repo.upsert(existing) on the update path. existing is the stored record, modified in place; upsert() would store the same object under the same key."
+  },
+  "MUT_093": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (amt < 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_094": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (amt <= 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_095": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (amt > 0):",
+   "basis": "survived the label pool; hand-constructed witness verified to diverge under O1",
+   "argument": "Replaces amt >= 0 by amt > 0, so a zero amount is added to the cycle debit instead of the cycle credit. With a cycle credit of -0.00 (a valid S9(10)V99 value) the reference's sum gives 0.00 while the mutant leaves -0.00, so the account record differs.",
+   "manual_witness": {
+    "ACCOUNTS": [
+     {
+      "ACCT_ID": 100000001,
+      "CREDIT_LIMIT": "1000.00",
+      "CURR_BAL": "0.00",
+      "CYC_CREDIT": "-0.00",
+      "CYC_DEBIT": "0.00",
+      "EXPIRATION_DATE": "2099-12-31"
+     }
+    ],
+    "XREFS": [
+     {
+      "CARD_NUM": "4111000000000001",
+      "ACCT_ID": 100000001
+     }
+    ],
+    "TCATBALS": [],
+    "TRANSACTIONS": [
+     {
+      "TRAN_ID": "TRN0000000000000",
+      "CARD_NUM": "4111000000000001",
+      "TYPE_CD": "01",
+      "CAT_CD": 1,
+      "AMT": "0.00",
+      "ORIG_TS": "2026-04-09-12.00.00.000000",
+      "SOURCE": "POS",
+      "DESC": "x"
+     }
+    ]
+   },
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ]
+  },
+  "MUT_096": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (amt == 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_097": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ROR",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if (amt != 0):",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_098": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 462,
+   "original": "acct.acct_curr_cyc_credit += amt",
+   "mutated": "acct.acct_curr_cyc_credit -= amt",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_099": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 462,
+   "original": "acct.acct_curr_cyc_credit += amt",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 0,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_100": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "ASR",
+   "line": 464,
+   "original": "acct.acct_curr_cyc_debit += amt",
+   "mutated": "acct.acct_curr_cyc_debit -= amt",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_101": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "SDL",
+   "line": 464,
+   "original": "acct.acct_curr_cyc_debit += amt",
+   "mutated": "pass",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 1,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS",
+    "CATEGORY_BALANCES",
+    "FAIL_CODES",
+    "FINAL_BAL_100000001",
+    "POSTED_COUNT",
+    "POSTED_TRANSACTIONS",
+    "REJECT_COUNT",
+    "REJECT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "MUT_102": {
+   "label": "DEFECTIVE",
+   "kind": "mutant",
+   "operator": "CRP",
+   "line": 461,
+   "original": "if amt >= 0:",
+   "mutated": "if amt >= 1:",
+   "basis": "diverged on the label pool under O1",
+   "witness_pool_index": 14,
+   "witness_differing_observables": [
+    "ACCOUNT_RECORDS"
+   ],
+   "witness_candidate_exception": null
+  },
+  "REF_01": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "swap the operands of the credit-limit comparison",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "swap the operands of the credit-limit comparison"
+  },
+  "REF_02": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "reorder the terms of the exact Decimal sum temp_bal",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "reorder the terms of the exact Decimal sum temp_bal"
+  },
+  "REF_03": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "replace the conditional expression for the transaction date by `or`",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "replace the conditional expression for the transaction date by `or`"
+  },
+  "REF_04": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "invert the credit/debit test and swap its branches",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "invert the credit/debit test and swap its branches"
+  },
+  "REF_05": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "set the return code with a conditional expression",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "set the return code with a conditional expression"
+  },
+  "REF_06": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "rename the local variable fail_desc to reason_text",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "rename the local variable fail_desc to reason_text"
+  },
+  "REF_07": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "expand the augmented category-balance update",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "expand the augmented category-balance update"
+  },
+  "REF_08": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "extract the expiration test into a helper function",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "extract the expiration test into a helper function"
+  },
+  "REF_09": {
+   "label": "EQUIVALENT",
+   "kind": "control",
+   "description": "update the cycle totals before the current balance (independent fields)",
+   "basis": "semantics-preserving by construction; no divergence on the label pool under O1",
+   "argument": "update the cycle totals before the current balance (independent fields)"
+  }
+ }
+}

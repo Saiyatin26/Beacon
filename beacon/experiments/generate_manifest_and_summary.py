@@ -47,11 +47,7 @@ file_commands = {
     "04_ablation/ablation_examples.json": "python experiments/run_experiment_4_ablation.py",
     "05_scaling/table23_scaling.json": "python experiments/run_experiment_5_scaling.py",
     "05_scaling/table24_stage_breakdown.json": "python experiments/run_experiment_5_scaling.py",
-    "05_scaling/table25_independent_benchmark.json": "python experiments/run_experiment_6_masquerade.py",
-    "05_scaling/table25_comparison.md": "python experiments/run_experiment_6_masquerade.py",
-    "05_scaling/table25_case_results.json": "python experiments/run_experiment_6_masquerade.py",
-    "05_scaling/masquerade_ground_truth.json": "python experiments/build_masquerade_mutants.py",
-    "05_scaling/masquerade_mutants_manifest.json": "python experiments/build_masquerade_mutants.py",
+    "05_scaling/table25_independent_benchmark.json": "static: second benchmark not reported (see archive/masquerade_cbtrn02c_pilot_unreported/README.md)",
     "05_scaling/scaling_curves.json": "python experiments/run_experiment_5_scaling.py",
     "05_scaling/05_summary.md": "python experiments/run_experiment_5_scaling.py",
 }
@@ -126,9 +122,6 @@ python experiments/run_experiment_4_ablation.py
 echo "=== Step 6: Experiment 5 (Runtime & Memory Scaling Microbenchmark) ==="
 python experiments/run_experiment_5_scaling.py
 
-echo "=== Step 7: Experiment 6 (Independent Benchmark — Masquerade CBTRN02C) ==="
-python experiments/run_experiment_6_masquerade.py
-
 echo "=== Step 8: Manifest Generation & Verification ==="
 python experiments/generate_manifest_and_summary.py
 
@@ -177,7 +170,7 @@ results/
   05_scaling/                               # Comment 5: Runtime, Memory & Second Benchmark
     table23_scaling.json                    # Table XXIII: Workload scaling (100 to 50,000 cases)
     table24_stage_breakdown.json            # Table XXIV: Processing stage runtime breakdown
-    table25_independent_benchmark.json      # Table XXV: Masquerade COBOL audit & rationale
+    table25_independent_benchmark.json      # Table XXV: second benchmark not reported (rationale)
     scaling_curves.json                     # Log-log power law scaling regression
     05_summary.md                           # Empirical scaling limitations
   raw/                                      # 380 raw certificate JSONs (76 cases x 5 reps)
@@ -275,13 +268,8 @@ summary_report = f"""# BEACON Empirical Research Evaluation: Executive Summary R
   - Total runtime scaled with empirical power law.
   - Paired execution of genuine candidate modules (`candidate_CTRL_00.py`) dominated wall-clock time (>93%), while AST rule validation via `RuleValidator` and SHA-256 verification consumed <5% combined.
   - Unsupported end-to-end distributed system scalability claims have been explicitly removed.
-- **Independent Benchmark Evaluation: CardDemo versus Masquerade (Table XXV):**
-  - Evaluated on program `CBTRN02C` (Batch Daily Transaction Posting & Balancing) from the Masquerade repository (`masquerade-cobol`, commit `685c484`).
-  - Reference: Native WSL GnuCOBOL 3.1.2.0 binary paired with high-throughput companion runner cross-validated against COBOL binary.
-  - Candidate: Masquerade Python modernization (`pipeline/reimpl/python/cbtrn02c.py`).
-  - 30 benchmark cases (24 defective mutants across 5 categories + 6 equivalent controls) evaluated across 5 repetitions ($B=250$).
-  - Results: Recall = **62.50%** (15/24 detected), Precision = **100.0%** (0 false alarms on controls), F1 = **0.7692**, False Certification Rate = **37.50%** (9/24 subtle edge defects).
-  - Confirms BEACON's sufficiency gates and evidence scoring generalize across distinct architectural domains (CICS online screen vs batch sequential processing) with zero false alarms.
+- **Second benchmark (Table XXV): not reported.**
+  - An exploratory pilot on Masquerade `CBTRN02C` (commit `685c484`) was built but excluded: its candidates are separately written re-implementations, not source-level mutants of the reference, so labels could not be established to the COACTUPC standard. It is archived, unreported, in `archive/masquerade_cbtrn02c_pilot_unreported/`.
 
 ---
 

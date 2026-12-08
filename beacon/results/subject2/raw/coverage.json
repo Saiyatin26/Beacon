@@ -1,0 +1,3438 @@
+{
+ "random": {
+  "12345": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12346": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12347": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12348": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12349": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  }
+ },
+ "hypothesis": {
+  "12345": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12346": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12347": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12348": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  },
+  "12349": {
+   "statement_coverage": 0.9805825242718447,
+   "branch_coverage": 1.0,
+   "statements": 103,
+   "branches": 20
+  }
+ },
+ "atheris": {
+  "12345": {
+   "CTRL_00": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_001": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_002": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_003": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_004": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_005": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_006": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_007": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_008": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_009": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_010": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_011": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_012": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_013": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_014": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_015": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_016": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_017": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_018": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_019": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_020": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_021": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_022": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_023": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_024": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_025": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_026": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_027": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_028": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_029": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_030": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_031": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_032": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_033": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_034": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_035": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_036": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_037": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_038": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_039": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_040": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_041": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_042": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_043": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_044": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_045": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_046": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_047": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_048": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_049": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_050": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_051": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_052": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_053": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_054": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_055": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_056": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_057": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_058": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_059": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_060": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_061": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_062": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_063": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_064": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_065": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_066": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_067": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_068": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_069": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_070": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_071": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_072": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_073": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_074": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_075": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_076": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_077": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_078": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_079": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_080": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_081": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_082": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_083": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_084": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_085": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_086": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_087": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_088": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_089": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_090": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_091": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_092": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_093": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_094": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_095": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_096": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_097": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_098": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_099": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_100": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_101": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_102": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_01": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_02": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_03": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_04": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_05": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_06": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_07": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_08": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_09": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   }
+  },
+  "12346": {
+   "CTRL_00": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_001": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_002": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_003": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_004": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_005": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_006": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_007": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_008": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_009": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_010": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_011": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_012": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_013": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_014": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_015": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_016": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_017": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_018": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_019": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_020": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_021": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_022": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_023": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_024": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_025": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_026": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_027": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_028": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_029": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_030": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_031": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_032": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_033": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_034": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_035": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_036": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_037": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_038": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_039": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_040": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_041": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_042": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_043": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_044": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_045": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_046": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_047": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_048": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_049": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_050": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_051": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_052": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_053": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_054": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_055": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_056": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_057": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_058": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_059": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_060": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_061": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_062": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_063": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_064": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_065": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_066": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_067": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_068": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_069": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_070": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_071": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_072": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_073": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_074": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_075": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_076": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_077": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_078": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_079": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_080": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_081": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_082": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_083": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_084": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_085": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_086": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_087": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_088": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_089": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_090": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_091": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_092": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_093": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_094": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_095": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_096": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_097": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_098": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_099": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_100": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_101": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_102": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_01": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_02": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_03": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_04": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_05": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_06": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_07": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_08": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_09": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   }
+  },
+  "12347": {
+   "CTRL_00": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_001": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_002": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_003": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_004": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_005": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_006": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_007": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_008": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_009": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_010": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_011": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_012": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_013": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_014": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_015": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_016": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_017": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_018": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_019": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_020": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_021": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_022": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_023": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_024": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_025": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_026": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_027": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_028": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_029": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_030": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_031": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_032": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_033": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_034": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_035": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_036": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_037": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_038": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_039": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_040": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_041": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_042": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_043": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_044": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_045": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_046": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_047": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_048": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_049": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_050": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_051": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_052": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_053": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_054": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_055": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_056": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_057": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_058": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_059": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_060": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_061": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_062": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_063": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_064": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_065": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_066": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_067": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_068": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_069": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_070": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_071": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_072": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_073": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_074": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_075": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_076": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_077": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_078": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_079": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_080": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_081": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_082": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_083": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_084": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_085": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_086": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_087": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_088": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_089": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_090": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_091": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_092": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_093": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_094": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_095": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_096": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_097": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_098": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_099": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_100": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_101": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_102": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_01": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_02": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_03": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_04": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_05": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_06": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_07": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_08": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_09": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   }
+  },
+  "12348": {
+   "CTRL_00": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_001": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_002": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_003": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_004": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_005": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_006": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_007": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_008": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_009": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_010": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_011": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_012": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_013": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_014": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_015": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_016": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_017": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_018": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_019": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_020": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_021": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_022": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_023": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_024": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_025": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_026": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_027": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_028": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_029": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_030": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_031": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_032": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_033": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_034": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_035": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_036": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_037": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_038": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_039": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_040": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_041": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_042": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_043": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_044": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_045": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_046": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_047": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_048": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_049": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_050": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_051": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_052": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_053": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_054": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_055": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_056": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_057": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_058": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_059": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_060": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_061": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_062": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_063": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_064": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_065": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_066": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_067": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_068": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_069": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_070": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_071": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_072": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_073": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_074": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_075": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_076": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_077": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_078": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_079": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_080": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_081": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_082": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_083": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_084": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_085": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_086": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_087": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_088": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_089": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_090": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_091": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_092": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_093": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_094": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_095": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_096": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_097": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_098": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_099": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_100": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_101": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_102": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_01": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_02": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_03": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_04": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_05": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_06": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_07": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_08": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_09": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   }
+  },
+  "12349": {
+   "CTRL_00": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_001": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_002": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_003": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_004": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_005": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_006": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_007": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_008": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_009": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_010": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_011": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_012": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_013": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_014": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_015": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_016": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_017": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_018": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_019": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_020": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_021": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_022": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_023": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_024": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_025": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_026": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_027": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_028": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_029": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_030": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_031": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_032": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_033": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_034": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_035": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_036": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_037": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_038": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_039": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_040": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_041": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_042": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_043": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_044": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_045": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_046": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_047": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_048": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_049": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_050": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_051": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_052": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_053": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_054": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_055": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_056": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_057": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_058": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_059": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_060": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_061": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_062": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_063": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_064": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_065": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_066": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_067": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_068": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_069": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_070": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_071": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_072": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_073": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_074": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_075": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_076": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_077": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_078": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_079": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_080": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_081": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_082": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_083": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_084": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_085": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_086": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_087": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_088": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_089": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_090": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_091": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_092": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_093": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_094": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_095": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_096": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_097": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_098": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_099": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_100": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_101": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "MUT_102": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_01": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_02": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_03": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_04": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_05": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_06": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_07": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_08": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   },
+   "REF_09": {
+    "statement_coverage": 0.9805825242718447,
+    "branch_coverage": 1.0,
+    "statements": 103,
+    "branches": 20
+   }
+  }
+ }
+}

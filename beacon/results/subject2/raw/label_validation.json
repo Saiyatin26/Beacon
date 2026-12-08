@@ -1,0 +1,6626 @@
+{
+ "description": "Ground truth for the second subject, established BEFORE the comparison is run.\n\nDefinition: a candidate is DEFECTIVE iff some contract-valid input makes its full-state\nobservation (contract O1) differ from the reference's, or makes it raise.\n\nStep 1 (this script): every candidate is executed on a label pool that no compared\ngenerator uses -- 20,000 rule-boundary batches and 10,000 Hypothesis batches with a\nseparate seed (s2_generators.label_pool) -- under O1.  A candidate that diverges is\nDEFECTIVE; its first witness input and the differing observables are recorded.\nStep 2 (manual, ground_truth.json): every candidate that never diverges is inspected\nand classified as EQUIVALENT with a written argument, or as DEFECTIVE with a\nhand-constructed witness input that this script then verifies (--verify).\n",
+ "pool": {
+  "rule_boundary": 20000,
+  "hypothesis_seed_777777": 10000
+ },
+ "candidates": {
+  "CTRL_00": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_001": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_002": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_003": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "TRANSACTION_COUNT"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_004": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "TRANSACTION_COUNT"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_005": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "UnboundLocalError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_006": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_007": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_008": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_009": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_010": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_011": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_012": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_013": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_014": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_015": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_016": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_017": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_018": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "TRANSACTION_COUNT"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_019": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_020": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_021": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_022": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_023": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_024": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_025": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_026": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_027": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_028": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_COUNT",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_029": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_COUNT",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_030": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_031": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 4,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "1000.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": "2026-04-08"
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "1000.00",
+       "CYC_CREDIT": "50.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "400.01",
+       "ORIG_TS": "2026-04-07-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "399.99",
+       "ORIG_TS": "2026-04-07-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "0.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 5
+  },
+  "MUT_032": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_033": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_034": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_035": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 8,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "50.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": ""
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      },
+      {
+       "CARD_NUM": "4111000000000009",
+       "ACCT_ID": 100000009
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000009",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "0.00",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-0.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 9
+  },
+  "MUT_036": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 8,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "50.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": ""
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      },
+      {
+       "CARD_NUM": "4111000000000009",
+       "ACCT_ID": 100000009
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000009",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "0.00",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-0.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 9
+  },
+  "MUT_037": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_038": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_039": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_040": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_041": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_042": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_043": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_044": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_045": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_046": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_047": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_COUNT"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_048": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 8,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "50.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": ""
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      },
+      {
+       "CARD_NUM": "4111000000000009",
+       "ACCT_ID": 100000009
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000009",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "0.00",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-0.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 9
+  },
+  "MUT_049": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_TRANSACTIONS",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_050": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 5,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": "2015-04-27"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000002,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "-5.00"
+      },
+      {
+       "ACCT_ID": 100000002,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "300.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "300.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "75.50",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-500.00",
+       "ORIG_TS": "2015-04-27-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000002",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 6
+  },
+  "MUT_051": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_052": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_053": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_054": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_055": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_056": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_057": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_058": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_059": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_060": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_061": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_062": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_063": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_064": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_065": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_066": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_067": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_068": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_069": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "POSTED_TRANSACTIONS",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_070": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_071": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_072": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "POSTED_TRANSACTIONS",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_073": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS",
+     "RETURN_CODE"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_074": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_075": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_076": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 2,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "9999999999.99",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": ""
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "BAL": "-5.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "999999999.99",
+       "ORIG_TS": "",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "-100.00",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 3
+  },
+  "MUT_077": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "FAIL_CODES",
+     "POSTED_TRANSACTIONS",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_078": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_079": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_080": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_081": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_082": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "AttributeError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_083": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "FINAL_BAL_100000001"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_084": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "FINAL_BAL_100000001"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_085": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_086": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_087": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "AttributeError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_088": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "candidate_exception": "NameError"
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_089": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "CATEGORY_BALANCES"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_090": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "CATEGORY_BALANCES"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_091": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "CATEGORY_BALANCES"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_092": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_093": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_094": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_095": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "MUT_096": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_097": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_098": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_099": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 0,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "0.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "AMT": "24.99",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "POS",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 1
+  },
+  "MUT_100": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_101": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 1,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "600.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2026-04-10"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      }
+     ],
+     "TCATBALS": [
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      },
+      {
+       "ACCT_ID": 100000001,
+       "TYPE_CD": "01",
+       "CAT_CD": 2,
+       "BAL": "0.00"
+      }
+     ],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.01",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "-540.00",
+       "ORIG_TS": "2026-04-10-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 0,
+       "AMT": "999999999.99",
+       "ORIG_TS": "2026-04-11-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS",
+     "CATEGORY_BALANCES",
+     "FAIL_CODES",
+     "FINAL_BAL_100000001",
+     "POSTED_COUNT",
+     "POSTED_TRANSACTIONS",
+     "REJECT_COUNT",
+     "REJECT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 2
+  },
+  "MUT_102": {
+   "diverged": true,
+   "first_divergence": {
+    "index": 14,
+    "witness": {
+     "ACCOUNTS": [
+      {
+       "ACCT_ID": 100000001,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "-10.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "25.00",
+       "EXPIRATION_DATE": "2037-03-22"
+      },
+      {
+       "ACCT_ID": 100000002,
+       "CREDIT_LIMIT": "100.00",
+       "CURR_BAL": "1000.00",
+       "CYC_CREDIT": "50.00",
+       "CYC_DEBIT": "0.00",
+       "EXPIRATION_DATE": "9999-99-99"
+      },
+      {
+       "ACCT_ID": 100000003,
+       "CREDIT_LIMIT": "1000.00",
+       "CURR_BAL": "0.00",
+       "CYC_CREDIT": "0.00",
+       "CYC_DEBIT": "-40.00",
+       "EXPIRATION_DATE": "2037-03-22"
+      }
+     ],
+     "XREFS": [
+      {
+       "CARD_NUM": "4111000000000001",
+       "ACCT_ID": 100000001
+      },
+      {
+       "CARD_NUM": "4111000000000002",
+       "ACCT_ID": 100000002
+      },
+      {
+       "CARD_NUM": "4111000000000003",
+       "ACCT_ID": 100000003
+      }
+     ],
+     "TCATBALS": [],
+     "TRANSACTIONS": [
+      {
+       "TRAN_ID": "LBL0000000000000",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "124.99",
+       "ORIG_TS": "2037-03-21-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000001",
+       "CARD_NUM": "4111000000000001",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "125.00",
+       "ORIG_TS": "2037-03-22-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000002",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 1,
+       "AMT": "0.01",
+       "ORIG_TS": "2026-04-09",
+       "SOURCE": "",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000003",
+       "CARD_NUM": "4111000000000002",
+       "TYPE_CD": "01",
+       "CAT_CD": 0,
+       "AMT": "49.99",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "POS",
+       "DESC": "x"
+      },
+      {
+       "TRAN_ID": "LBL0000000000004",
+       "CARD_NUM": "9999999999999999",
+       "TYPE_CD": "02",
+       "CAT_CD": 1,
+       "AMT": "75.50",
+       "ORIG_TS": "2026-04-09-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": ""
+      },
+      {
+       "TRAN_ID": "LBL0000000000005",
+       "CARD_NUM": "4111000000000003",
+       "TYPE_CD": "02",
+       "CAT_CD": 2,
+       "AMT": "960.01",
+       "ORIG_TS": "2037-03-21-12.00.00.000000",
+       "SOURCE": "",
+       "DESC": "x"
+      }
+     ]
+    },
+    "differing_observables": [
+     "ACCOUNT_RECORDS"
+    ]
+   },
+   "inputs_until_divergence_or_pool_size": 15
+  },
+  "REF_01": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_02": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_03": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_04": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_05": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_06": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_07": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_08": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  },
+  "REF_09": {
+   "diverged": false,
+   "first_divergence": null,
+   "inputs_until_divergence_or_pool_size": 30000
+  }
+ },
+ "seconds": 776.785296895
+}

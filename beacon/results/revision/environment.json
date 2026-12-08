@@ -1,0 +1,25 @@
+{
+ "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+ "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "packages": {
+  "hypothesis": "6.170.33",
+  "atheris": "3.1.0",
+  "coverage": "7.18.0",
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2"
+ },
+ "seeds": [
+  12345,
+  12346,
+  12347,
+  12348,
+  12349
+ ],
+ "budget": 500,
+ "atheris_raw_budget": 100000,
+ "reference_source_sha256": "513f54283f39f304fb14789c5ed79c5f204212175cf1449fd5a0b4e518c469bc",
+ "utc": "2026-12-08T13:25:13Z"
+}

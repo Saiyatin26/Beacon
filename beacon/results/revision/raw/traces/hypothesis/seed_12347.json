@@ -1,0 +1,3361 @@
+{
+ "CTRL_00": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010260904000006121,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CREDIT_LIMIT": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CREDIT_LIMIT": [
+     "76.37",
+     "26.37"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009733485999959157,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACCT_BAL": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_BAL": [
+     "-12.02",
+     "-2.02"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010314784999991389,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CASH_CREDIT_LIMIT": 32
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "68.73"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009860115000037695,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CREDIT_LIMIT": 31
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CREDIT_LIMIT": [
+     "76.37",
+     "80.19"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009653509999907328,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CASH_CREDIT_LIMIT": 32
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "76.00"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.01143768299994008,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010061635000056413,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACCT_BAL": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_BAL": [
+     "-12.02",
+     "-12.03"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.011276288000090062,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CREDIT_LIMIT": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CREDIT_LIMIT": [
+     "76.37",
+     "576.37"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010935566999933144,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   112,
+   113,
+   114,
+   212,
+   213,
+   440,
+   449,
+   470,
+   471,
+   472
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CASH_CREDIT_LIMIT": 10
+  },
+  "first_divergence": {
+   "index": 112,
+   "input": {
+    "EIBCALEN": 1490,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "2359",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-7325.17",
+    "CASH_CREDIT_LIMIT": "-221.98",
+    "CURR_BAL": "-16.24",
+    "LAST_NAME": "e[DM\\OS{>\\dm<,0/",
+    "FIRST_NAME": "8",
+    "FICO_SCORE": "899",
+    "ADDR_ZIP": "2320925445",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CASH_CREDIT_LIMIT": [
+     "-221.98",
+     "-7325.17"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009629089000100066,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009936126999946282,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009710882000035781,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_CALC_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   218,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACCT_BAL": 21
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_BAL": [
+     "-12.02",
+     "0.00"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010180321000007098,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 13,
+   "ACTION": 5,
+   "ERROR": 5,
+   "ACCT_STATUS": 5,
+   "ACCT_BAL": 5,
+   "CREDIT_LIMIT": 5,
+   "CASH_CREDIT_LIMIT": 5,
+   "LAST_NAME": 5
+  },
+  "first_divergence": {
+   "index": 208,
+   "input": {
+    "EIBCALEN": 35,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "1141",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "j",
+    "CASH_CREDIT_LIMIT": "-980544.25",
+    "CURR_BAL": "1000.01",
+    "LAST_NAME": "COCRDSLC",
+    "FIRST_NAME": "!Nm`H(To d{e",
+    "FICO_SCORE": "V",
+    "ADDR_ZIP": "13021",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Credit Limit is not valid",
+     "Account Active Status must be Y or N"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.012315289999833112,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   292,
+   293,
+   294
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 3
+  },
+  "first_divergence": {
+   "index": 292,
+   "input": {
+    "EIBCALEN": 32767,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "432",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "7232082.64",
+    "CASH_CREDIT_LIMIT": "-5.71",
+    "CURR_BAL": "-170172969.97",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "437",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "Credit Limit exceeds maximum allowed $50,000"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010803428000144777,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   217,
+   218,
+   219,
+   220,
+   292,
+   293,
+   294,
+   295,
+   296,
+   440,
+   441,
+   449
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 12,
+   "ACTION": 6,
+   "ERROR": 6,
+   "ACCT_STATUS": 3,
+   "ACCT_BAL": 6,
+   "CREDIT_LIMIT": 6,
+   "CASH_CREDIT_LIMIT": 6,
+   "LAST_NAME": 6
+  },
+  "first_divergence": {
+   "index": 217,
+   "input": {
+    "EIBCALEN": 7332,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-36.13",
+    "CASH_CREDIT_LIMIT": "-36.13",
+    "CURR_BAL": "-36.13",
+    "LAST_NAME": "",
+    "FIRST_NAME": "*'Vg",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "J",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "Cash credit limit must be greater than zero"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.00983296499998687,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "LAST_NAME": 7
+  },
+  "first_divergence": {
+   "index": 112,
+   "input": {
+    "EIBCALEN": 1490,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "2359",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-7325.17",
+    "CASH_CREDIT_LIMIT": "-221.98",
+    "CURR_BAL": "-16.24",
+    "LAST_NAME": "e[DM\\OS{>\\dm<,0/",
+    "FIRST_NAME": "8",
+    "FICO_SCORE": "899",
+    "ADDR_ZIP": "2320925445",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "LAST_NAME": [
+     "e[DM\\OS{>\\dm<,0/",
+     "e[DM\\OS{>\\"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.01050510100003521,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   5,
+   7,
+   8,
+   9,
+   17,
+   24,
+   39,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   316,
+   317,
+   318,
+   319,
+   320,
+   354,
+   355,
+   356,
+   357,
+   358,
+   359,
+   360,
+   375,
+   376,
+   377,
+   378,
+   379,
+   380,
+   381,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416,
+   424,
+   425,
+   426,
+   427,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 39,
+   "ERROR": 39,
+   "MESSAGE": 80,
+   "ACCT_ID": 39,
+   "ACCT_STATUS": 39,
+   "ACCT_BAL": 39,
+   "CREDIT_LIMIT": 39,
+   "CASH_CREDIT_LIMIT": 39,
+   "LAST_NAME": 39
+  },
+  "first_divergence": {
+   "index": 1,
+   "input": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "ACTION": [
+     "S",
+     ""
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Details of selected account shown above",
+     "Account number must be a non zero 11 digit number"
+    ],
+    "ACCT_ID": [
+     "100000001",
+     ""
+    ],
+    "ACCT_STATUS": [
+     "Y",
+     ""
+    ],
+    "ACCT_BAL": [
+     "5000.00",
+     ""
+    ],
+    "CREDIT_LIMIT": [
+     "10000.00",
+     ""
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "5000.00",
+     ""
+    ],
+    "LAST_NAME": [
+     "Doe",
+     ""
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010615282000117077,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010992240999939895,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.011612692999960927,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   160,
+   161,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   440,
+   441,
+   449
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 11,
+   "ERROR": 11,
+   "MESSAGE": 25,
+   "ACCT_BAL": 11,
+   "CREDIT_LIMIT": 11,
+   "CASH_CREDIT_LIMIT": 11,
+   "LAST_NAME": 11,
+   "ACCT_STATUS": 3
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Credit limit must be at least $100"
+    ],
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.00993295099988245,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009845839000035994,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009520531000134724,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   217,
+   218,
+   292,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 14,
+   "ERROR": 14,
+   "MESSAGE": 16,
+   "ACCT_BAL": 14,
+   "CREDIT_LIMIT": 14,
+   "CASH_CREDIT_LIMIT": 14,
+   "LAST_NAME": 14,
+   "ACCT_STATUS": 1
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Current balance cannot be negative"
+    ],
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010945293000077072,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_BOUND_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010178075000112585,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   297,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 11,
+   "ERROR": 11,
+   "MESSAGE": 14,
+   "ACCT_BAL": 11,
+   "CREDIT_LIMIT": 11,
+   "CASH_CREDIT_LIMIT": 11,
+   "LAST_NAME": 11
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Cash credit limit cannot exceed 50% of total limit"
+    ],
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.01067306599998119,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   440,
+   441,
+   455
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 9,
+   "ACTION": 3,
+   "ERROR": 3,
+   "ACCT_BAL": 3,
+   "CREDIT_LIMIT": 3,
+   "CASH_CREDIT_LIMIT": 3,
+   "LAST_NAME": 3
+  },
+  "first_divergence": {
+   "index": 292,
+   "input": {
+    "EIBCALEN": 32767,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "432",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "7232082.64",
+    "CASH_CREDIT_LIMIT": "-5.71",
+    "CURR_BAL": "-170172969.97",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "437",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "First name is mandatory"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009537961999967592,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   292,
+   293,
+   294
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 3
+  },
+  "first_divergence": {
+   "index": 292,
+   "input": {
+    "EIBCALEN": 32767,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "432",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "7232082.64",
+    "CASH_CREDIT_LIMIT": "-5.71",
+    "CURR_BAL": "-170172969.97",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "437",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "High credit limit requires FICO >= 700"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.01245258099993407,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   212,
+   213,
+   219,
+   220
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 4,
+   "ERROR": 4,
+   "MESSAGE": 4,
+   "ACCT_STATUS": 4,
+   "ACCT_BAL": 4,
+   "CREDIT_LIMIT": 4,
+   "CASH_CREDIT_LIMIT": 4,
+   "LAST_NAME": 4
+  },
+  "first_divergence": {
+   "index": 212,
+   "input": {
+    "EIBCALEN": 35,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "1141",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "13021",
+    "CASH_CREDIT_LIMIT": "1000.01",
+    "CURR_BAL": "1000.01",
+    "LAST_NAME": "COCRDSLC",
+    "FIRST_NAME": "!Nm`H(To d{e",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "13021",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Cannot deactivate account with outstanding balance"
+    ],
+    "ACCT_STATUS": [
+     "N",
+     "Y"
+    ],
+    "ACCT_BAL": [
+     "1000.01",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "13021",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "1000.01",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "COCRDSLC",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009482062000188307,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.013994278999916787,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   217,
+   218,
+   219,
+   220,
+   449,
+   450,
+   451
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 7,
+   "ACTION": 6,
+   "ERROR": 6,
+   "ACCT_STATUS": 3,
+   "ACCT_BAL": 6,
+   "CREDIT_LIMIT": 6,
+   "CASH_CREDIT_LIMIT": 6,
+   "LAST_NAME": 6
+  },
+  "first_divergence": {
+   "index": 217,
+   "input": {
+    "EIBCALEN": 7332,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-36.13",
+    "CASH_CREDIT_LIMIT": "-36.13",
+    "CURR_BAL": "-36.13",
+    "LAST_NAME": "",
+    "FIRST_NAME": "*'Vg",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "J",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "Unsupported service area zip code"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.011658451000130299,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   212,
+   213,
+   217,
+   218,
+   219,
+   220,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 17,
+   "ERROR": 17,
+   "MESSAGE": 26,
+   "ACCT_BAL": 17,
+   "CREDIT_LIMIT": 17,
+   "CASH_CREDIT_LIMIT": 17,
+   "LAST_NAME": 17,
+   "ACCT_STATUS": 5
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Credit limit must be an increment of $1,000"
+    ],
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.00894232399991779,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   440,
+   441
+  ],
+  "candidate_error_indices": [
+   475,
+   476
+  ],
+  "field_difference_counts": {
+   "ACCT_STATUS": 7
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_STATUS": [
+     "Y",
+     "N"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010332699999935357,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   292,
+   293,
+   294
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 3
+  },
+  "first_divergence": {
+   "index": 292,
+   "input": {
+    "EIBCALEN": 32767,
+    "EIBAID": "PF5",
+    "ACTION": "S",
+    "ACCT_ID": "432",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "7232082.64",
+    "CASH_CREDIT_LIMIT": "-5.71",
+    "CURR_BAL": "-170172969.97",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "437",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "COSGN00C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "Credit limit cannot exceed tier-1 maximum of $25,000"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009658455999897342,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   30,
+   31,
+   217,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   440,
+   441
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 11,
+   "ACTION": 2,
+   "ERROR": 2,
+   "ACCT_BAL": 2,
+   "CREDIT_LIMIT": 2,
+   "CASH_CREDIT_LIMIT": 2,
+   "LAST_NAME": 2
+  },
+  "first_divergence": {
+   "index": 30,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "1.89",
+    "LAST_NAME": "",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Last name not provided",
+     "Last name must be at least 2 characters"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009313806000136537,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   217,
+   218,
+   219,
+   220,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   440,
+   441,
+   449
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 11,
+   "ERROR": 11,
+   "MESSAGE": 20,
+   "ACCT_BAL": 11,
+   "CREDIT_LIMIT": 11,
+   "CASH_CREDIT_LIMIT": 11,
+   "LAST_NAME": 11,
+   "ACCT_STATUS": 3
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "N",
+     "E"
+    ],
+    "ERROR": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Changes validated.Press F5 to save",
+     "Cash credit limit must be at least $100"
+    ],
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ],
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ],
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009948349999831407,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_RULE_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   361,
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   375,
+   376,
+   377,
+   378,
+   379,
+   380,
+   381,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 48
+  },
+  "first_divergence": {
+   "index": 47,
+   "input": {
+    "EIBCALEN": 2355,
+    "EIBAID": "PF12",
+    "ACTION": "",
+    "ACCT_ID": "48266",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "-135651356.81",
+    "CASH_CREDIT_LIMIT": "32.59",
+    "CURR_BAL": "-58.54",
+    "LAST_NAME": "w9\\Dc",
+    "FIRST_NAME": "#bqg+.\"",
+    "FICO_SCORE": "847",
+    "ADDR_ZIP": "798",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Did not find this account in account master file",
+     "Account locked by administration policy"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009367998000016087,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACCT_STATUS": 12
+  },
+  "first_divergence": {
+   "index": 112,
+   "input": {
+    "EIBCALEN": 1490,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "2359",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-7325.17",
+    "CASH_CREDIT_LIMIT": "-221.98",
+    "CURR_BAL": "-16.24",
+    "LAST_NAME": "e[DM\\OS{>\\dm<,0/",
+    "FIRST_NAME": "8",
+    "FICO_SCORE": "899",
+    "ADDR_ZIP": "2320925445",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_STATUS": [
+     "N",
+     "Y"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010351398000011613,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CREDIT_LIMIT": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CREDIT_LIMIT": [
+     "76.37",
+     "10000.00"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.011177642000120613,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "CASH_CREDIT_LIMIT": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "CASH_CREDIT_LIMIT": [
+     "76.37",
+     "5000.00"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010719982999944477,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "LAST_NAME": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "LAST_NAME": [
+     "Bpi$",
+     "Doe"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009468262999916988,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009286138999868854,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009475662999875567,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009718948999989152,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   212,
+   213,
+   218,
+   219,
+   220,
+   440,
+   441,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACCT_BAL": 33
+  },
+  "first_divergence": {
+   "index": 25,
+   "input": {
+    "EIBCALEN": 13423,
+    "EIBAID": "PF5",
+    "ACTION": "E",
+    "ACCT_ID": "",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "76.37",
+    "CASH_CREDIT_LIMIT": "76.37",
+    "CURR_BAL": "-12.02",
+    "LAST_NAME": "Bpi$",
+    "FIRST_NAME": "FROM_TRANID",
+    "FICO_SCORE": "189",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "v@",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACCT_BAL": [
+     "-12.02",
+     "5000.00"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009852929000089716,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.011696991999997408,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.020357923000119627,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.01133059099993261,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_UPDATE_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009453515000132029,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   2,
+   6,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   305,
+   306,
+   307,
+   308,
+   309,
+   346,
+   347,
+   348,
+   349,
+   350,
+   382,
+   383,
+   384,
+   385,
+   386,
+   387,
+   388,
+   403,
+   404,
+   405,
+   406,
+   407,
+   408,
+   409,
+   428,
+   429,
+   430,
+   431,
+   432,
+   433,
+   434,
+   442,
+   443,
+   444,
+   445,
+   446,
+   447,
+   448
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "XCTL_PROGRAM": 89
+  },
+  "first_divergence": {
+   "index": 2,
+   "input": {
+    "EIBCALEN": 504,
+    "EIBAID": "PF3",
+    "ACTION": "F",
+    "ACCT_ID": "RRv8vMlN?f",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-220.83",
+    "CASH_CREDIT_LIMIT": "171.82",
+    "CURR_BAL": "3127847.08",
+    "LAST_NAME": "",
+    "FIRST_NAME": "`p",
+    "FICO_SCORE": "937",
+    "ADDR_ZIP": "grdJ#2K",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "XCTL_PROGRAM": [
+     "COMEN01C",
+     "COSGN00C"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009830246999854353,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   491,
+   492,
+   493,
+   494,
+   495,
+   496,
+   497
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "XCTL_PROGRAM": 20
+  },
+  "first_divergence": {
+   "index": 18,
+   "input": {
+    "EIBCALEN": 98,
+    "EIBAID": "PF12",
+    "ACTION": "N",
+    "ACCT_ID": "0",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "224.78",
+    "CASH_CREDIT_LIMIT": "datasets",
+    "CURR_BAL": "-28497.65",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "H0t",
+    "FICO_SCORE": "999",
+    "ADDR_ZIP": "0476",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "XCTL_PROGRAM": [
+     "COCRDLIC",
+     "COMEN01C"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009496968999883393,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 14
+  },
+  "first_divergence": {
+   "index": 112,
+   "input": {
+    "EIBCALEN": 1490,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "2359",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-7325.17",
+    "CASH_CREDIT_LIMIT": "-221.98",
+    "CURR_BAL": "-16.24",
+    "LAST_NAME": "e[DM\\OS{>\\dm<,0/",
+    "FIRST_NAME": "8",
+    "FICO_SCORE": "899",
+    "ADDR_ZIP": "2320925445",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "C",
+     "N"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.00936325200018473,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   5,
+   7,
+   8,
+   9,
+   17,
+   24,
+   39,
+   46,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   316,
+   317,
+   318,
+   319,
+   320,
+   354,
+   355,
+   356,
+   357,
+   358,
+   359,
+   360,
+   424,
+   425,
+   426,
+   427
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 39
+  },
+  "first_divergence": {
+   "index": 1,
+   "input": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "ACTION": [
+     "S",
+     ""
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009969223999860333,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   0,
+   3,
+   4,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   69,
+   70,
+   71,
+   72,
+   73,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   287,
+   288,
+   289,
+   290,
+   291,
+   310,
+   311,
+   351,
+   352,
+   353,
+   456,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463,
+   464,
+   465,
+   466,
+   467,
+   468,
+   469
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "RETURN_TO_PREV": 46
+  },
+  "first_divergence": {
+   "index": 0,
+   "input": {
+    "EIBCALEN": 0,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "RETURN_TO_PREV": [
+     "Y",
+     "N"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009457604000090214,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   30,
+   31,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   208,
+   209,
+   210,
+   211,
+   214,
+   215,
+   216,
+   217,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   312,
+   313,
+   314,
+   315,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   395,
+   435,
+   436,
+   437,
+   438,
+   439
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 66
+  },
+  "first_divergence": {
+   "index": 10,
+   "input": {
+    "EIBCALEN": 192,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "\"hmHGFr:|N:+fjV",
+    "CASH_CREDIT_LIMIT": "11501.55",
+    "CURR_BAL": "20.51",
+    "LAST_NAME": "3d2}7`DO;Hw",
+    "FIRST_NAME": "GE",
+    "FICO_SCORE": "635",
+    "ADDR_ZIP": "[Q=08",
+    "FROM_PROGRAM": "COCRDLIC",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "E",
+     "S"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010356580999996368,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 20,
+   "ERROR": 14,
+   "SUCCESS": 20,
+   "MESSAGE": 20,
+   "ACCT_BAL": 20,
+   "CASH_CREDIT_LIMIT": 13,
+   "LAST_NAME": 20,
+   "XCTL_PROGRAM": 6,
+   "RETURN_TO_PREV": 6,
+   "ACCT_ID": 6,
+   "ACCT_STATUS": 6,
+   "CREDIT_LIMIT": 8
+  },
+  "first_divergence": {
+   "index": 10,
+   "input": {
+    "EIBCALEN": 192,
+    "EIBAID": "ENTER",
+    "ACTION": "N",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "\"hmHGFr:|N:+fjV",
+    "CASH_CREDIT_LIMIT": "11501.55",
+    "CURR_BAL": "20.51",
+    "LAST_NAME": "3d2}7`DO;Hw",
+    "FIRST_NAME": "GE",
+    "FICO_SCORE": "635",
+    "ADDR_ZIP": "[Q=08",
+    "FROM_PROGRAM": "COCRDLIC",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ACTION": [
+     "E",
+     "C"
+    ],
+    "ERROR": [
+     "Y",
+     "N"
+    ],
+    "SUCCESS": [
+     "N",
+     "Y"
+    ],
+    "MESSAGE": [
+     "Credit Limit is not valid",
+     "Changes committed to database"
+    ],
+    "ACCT_BAL": [
+     "5000.00",
+     "20.51"
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "5000.00",
+     "11501.55"
+    ],
+    "LAST_NAME": [
+     "Doe",
+     "3d2}7`DO;Hw"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.010068265999962023,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   361,
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   375,
+   376,
+   377,
+   378,
+   379,
+   380,
+   381,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ERROR": 48
+  },
+  "first_divergence": {
+   "index": 47,
+   "input": {
+    "EIBCALEN": 2355,
+    "EIBAID": "PF12",
+    "ACTION": "",
+    "ACCT_ID": "48266",
+    "ACTIVE_STATUS": "Y",
+    "CREDIT_LIMIT": "-135651356.81",
+    "CASH_CREDIT_LIMIT": "32.59",
+    "CURR_BAL": "-58.54",
+    "LAST_NAME": "w9\\Dc",
+    "FIRST_NAME": "#bqg+.\"",
+    "FICO_SCORE": "847",
+    "ADDR_ZIP": "798",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "ERROR": [
+     "Y",
+     "N"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.01029105299994626,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010113165999882767,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "MESSAGE": 14
+  },
+  "first_divergence": {
+   "index": 112,
+   "input": {
+    "EIBCALEN": 1490,
+    "EIBAID": "PF5",
+    "ACTION": "N",
+    "ACCT_ID": "2359",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "-7325.17",
+    "CASH_CREDIT_LIMIT": "-221.98",
+    "CURR_BAL": "-16.24",
+    "LAST_NAME": "e[DM\\OS{>\\dm<,0/",
+    "FIRST_NAME": "8",
+    "FICO_SCORE": "899",
+    "ADDR_ZIP": "2320925445",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "MESSAGE": [
+     "Changes committed to database",
+     ""
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009438822999982222,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   491,
+   492,
+   493,
+   494,
+   495,
+   496,
+   497
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "XCTL_PROGRAM": 20
+  },
+  "first_divergence": {
+   "index": 18,
+   "input": {
+    "EIBCALEN": 98,
+    "EIBAID": "PF12",
+    "ACTION": "N",
+    "ACCT_ID": "0",
+    "ACTIVE_STATUS": "N",
+    "CREDIT_LIMIT": "224.78",
+    "CASH_CREDIT_LIMIT": "datasets",
+    "CURR_BAL": "-28497.65",
+    "LAST_NAME": "0",
+    "FIRST_NAME": "H0t",
+    "FICO_SCORE": "999",
+    "ADDR_ZIP": "0476",
+    "FROM_PROGRAM": "COMEN01C",
+    "FROM_TRANID": "CM00"
+   },
+   "differing_fields": {
+    "XCTL_PROGRAM": [
+     "COCRDLIC",
+     "COSGN00C"
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009895988999915062,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "DEF_TX_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [
+   1,
+   5,
+   7,
+   24,
+   39,
+   46,
+   271
+  ],
+  "candidate_error_indices": [],
+  "field_difference_counts": {
+   "ACTION": 6,
+   "MESSAGE": 6,
+   "XCTL_PROGRAM": 7,
+   "RETURN_TO_PREV": 6,
+   "ACCT_ID": 6,
+   "ACCT_STATUS": 6,
+   "ACCT_BAL": 6,
+   "CREDIT_LIMIT": 6,
+   "CASH_CREDIT_LIMIT": 6,
+   "LAST_NAME": 6
+  },
+  "first_divergence": {
+   "index": 1,
+   "input": {
+    "EIBCALEN": 1,
+    "EIBAID": "ENTER",
+    "ACTION": "",
+    "ACCT_ID": "100000001",
+    "ACTIVE_STATUS": "",
+    "CREDIT_LIMIT": "",
+    "CASH_CREDIT_LIMIT": "",
+    "CURR_BAL": "",
+    "LAST_NAME": "",
+    "FIRST_NAME": "",
+    "FICO_SCORE": "",
+    "ADDR_ZIP": "",
+    "FROM_PROGRAM": "",
+    "FROM_TRANID": ""
+   },
+   "differing_fields": {
+    "ACTION": [
+     "S",
+     ""
+    ],
+    "MESSAGE": [
+     "Details of selected account shown above",
+     ""
+    ],
+    "XCTL_PROGRAM": [
+     "",
+     "COSGN00C"
+    ],
+    "RETURN_TO_PREV": [
+     "N",
+     "Y"
+    ],
+    "ACCT_ID": [
+     "100000001",
+     ""
+    ],
+    "ACCT_STATUS": [
+     "Y",
+     ""
+    ],
+    "ACCT_BAL": [
+     "5000.00",
+     ""
+    ],
+    "CREDIT_LIMIT": [
+     "10000.00",
+     ""
+    ],
+    "CASH_CREDIT_LIMIT": [
+     "5000.00",
+     ""
+    ],
+    "LAST_NAME": [
+     "Doe",
+     ""
+    ]
+   }
+  },
+  "paired_execution_seconds": 0.009657000000061089,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_01": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.011070858000039152,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_02": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010559749000094598,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_03": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.011351809999951001,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_04": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.01067522900007134,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_05": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010117919000094844,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_06": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010140346000071077,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_07": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.013544087000127547,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_08": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009733292999953846,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_09": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009358786000120745,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_10": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.00987109299990152,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_11": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.010142773000097804,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_12": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.013193455999953585,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_13": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009483945000056337,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_14": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009272046999967642,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ },
+ "EQUIV_15": {
+  "n_inputs": 500,
+  "mismatch_indices": [],
+  "candidate_error_indices": [],
+  "field_difference_counts": {},
+  "first_divergence": null,
+  "paired_execution_seconds": 0.009315303999983371,
+  "executions": 1000,
+  "input_set_digest": "b911d694d297f9a6f042b8c406d3afb5d3e851972abf3d2d4dee16e25979d235"
+ }
+}

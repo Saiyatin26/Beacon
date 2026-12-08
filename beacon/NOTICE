@@ -1,0 +1,15 @@
+BEACON experimental artifacts
+Copyright 2026 Chitluri Sai Yatin, Deepika J., Motamarry Navaneeth
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material:
+
+* The COACTUPC benchmark subject is derived from AWS CardDemo
+  (https://github.com/aws-samples/aws-mainframe-modernization-carddemo),
+  Apache License 2.0.
+* The Python reference reimplementation in data/staged_sources/modern/
+  (coactupc.py, carddemo_data.py) follows the reimplementation published in
+  masquerade-cobol (https://github.com/billybillymc/masquerade-cobol,
+  commit 685c484), MIT License, Copyright (c) the masquerade-cobol authors.
+  Its MIT permission notice is reproduced in third_party_licenses/.

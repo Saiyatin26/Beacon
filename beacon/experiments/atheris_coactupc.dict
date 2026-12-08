@@ -1,0 +1,16 @@
+# libFuzzer dictionary for the tuned Atheris variant (B3-T).
+# Tokens are taken from the COACTUPC input schema and the values that the B2
+# Hypothesis strategy also uses explicitly (src/baselines/hypothesis_strategy.py);
+# no token is derived from a seeded defect.
+"100000001"
+"0"
+"Y"
+"N"
+"COMEN01C"
+"COCRDLIC"
+"COSGN00C"
+"CM00"
+"0.00"
+"."
+"-"
+"99999999999"
