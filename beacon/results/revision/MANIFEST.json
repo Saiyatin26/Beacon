@@ -1554,6 +1554,8 @@
  "experiments/subject2/candidates/REF_07.py": "306de3509ab736624522c92075f5e67f63896c207af3448f22eca61f6349857a",
  "experiments/subject2/candidates/REF_08.py": "b1e347bbcbb2ae893f7507c1d907cae44a562a2dcc71486e70521661b43fe112",
  "experiments/subject2/candidates/REF_09.py": "751a4275a9571a616197be5e9eb234c8b4b8b3d51d948a505d0f6ea33726246a",
+ "results/llm_rules/followup_augmented_rules.json": "89134711aa945b62146aa34ed8d3574e00210e553e25596b509d987f1521e0de",
+ "results/llm_rules/followup_augmented_summary.json": "9f8424dd207fb6da36ecb6889e64f2b1d4ea77e877176684224865897994fe6f",
  "results/llm_rules/rules_evaluated.json": "0ba084ce8f09b58a83306a7c4a0932c76b6506ef66f4c4facfd0724a46368fc6",
  "results/llm_rules/summary.json": "1f9d29029a720e063b2383c320a6023e796bb953068646a4273c62b41e107285",
  "experiments/llm_rules/raw/errors.log": "270f5f105daff1864a575f96851ccec0ba946944d54ffab88de00e77b807d4ca",

@@ -1,0 +1,42 @@
+{
+ "method": "unconstrained-field augmentation (post hoc)",
+ "domains": {
+  "EIBCALEN": [
+   0,
+   32767
+  ],
+  "EIBAID": [
+   "ENTER",
+   "PF3",
+   "PF5",
+   "PF12"
+  ],
+  "ACTION": [
+   "",
+   "S",
+   "E",
+   "N",
+   "C",
+   "L",
+   "F"
+  ]
+ },
+ "executable_rules": 93,
+ "before": {
+  "accepted": 20,
+  "accepted_true": 12,
+  "accepted_false": 8
+ },
+ "after": {
+  "accepted": 12,
+  "accepted_true": 12,
+  "accepted_false": 0
+ },
+ "newly_rejected_true": 0,
+ "newly_accepted": 0,
+ "augmented_inputs_per_rule": {
+  "min": 0,
+  "max": 2301,
+  "mean": 545.4
+ }
+}

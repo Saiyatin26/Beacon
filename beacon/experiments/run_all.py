@@ -84,6 +84,7 @@ if not no_atheris:
 # E4 (RQ6): deterministic re-evaluation of the stored Gemini responses (no API key needed).
 # New responses can be requested with experiments/llm_rules/run_llm_rules.py (needs GEMINI_API_KEY).
 step("llm_rules/evaluate_llm_rules.py")
+step("llm_rules/augment_followup.py")
 
 manifest = {}
 S2 = C.BEACON_DIR / "experiments" / "subject2"

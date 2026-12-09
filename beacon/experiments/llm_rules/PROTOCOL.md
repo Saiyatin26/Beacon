@@ -94,3 +94,12 @@ No significance tests (5 runs per model are descriptive).
 3. Absent input fields take the defaults that `reference_runner` applies (e.g. FROM_PROGRAM =
    COMEN01C), and values are compared after stripping whitespace, as the reference does
    (EIBAID upper-cased).
+6. POST-HOC follow-up (designed and run after the main results; exploratory, reported as such):
+   unconstrained-field augmentation, `augment_followup.py`. For every executable rule, the
+   validation inputs that satisfy its conditions are copied, and in each copy one bounded input
+   field that the rule does not constrain is set to each value of its domain as declared in the
+   observation contract given to the model: EIBCALEN boundaries {0, 32767}, EIBAID
+   {ENTER, PF3, PF5, PF12}, ACTION {'', S, E, N, C, L, F}. The rule is re-graduated with
+   Equation 1 unchanged on the original plus augmented satisfying inputs. The method is applied
+   identically to every rule and uses no ground-truth information. The primary results above
+   are unchanged; the follow-up is reported separately.

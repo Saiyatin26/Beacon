@@ -1,0 +1,2606 @@
+[
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 0,
+   "violations": 0,
+   "b": 0.0,
+   "e": 0.0,
+   "d": 0.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 0,
+   "violations": 0,
+   "b": 0.0,
+   "e": 0.0,
+   "d": 0.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 0
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 19,
+   "violations": 19,
+   "b": 0.0,
+   "e": 0.38,
+   "d": 0.7256,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 48,
+   "violations": 48,
+   "b": 0.0,
+   "e": 0.96,
+   "d": 0.649,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 48
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 51,
+   "violations": 36,
+   "b": 0.2941,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0765,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 141,
+   "violations": 68,
+   "b": 0.5177,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.2106,
+   "graduated": false
+  },
+  "augmented_inputs": 141
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 86,
+   "violations": 21,
+   "b": 0.7558,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3535,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 198,
+   "violations": 106,
+   "b": 0.4646,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.1788,
+   "graduated": false
+  },
+  "augmented_inputs": 198
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 15,
+   "violations": 13,
+   "b": 0.1333,
+   "e": 0.3,
+   "d": 0.8887,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 74,
+   "violations": 52,
+   "b": 0.2973,
+   "e": 1.0,
+   "d": 0.9893,
+   "c": 0.0762,
+   "graduated": false
+  },
+  "augmented_inputs": 74
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 67,
+   "violations": 67,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 393,
+   "violations": 393,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 393
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 316,
+   "violations": 316,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1732,
+   "violations": 1732,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1732
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 35,
+   "violations": 35,
+   "b": 0.0,
+   "e": 0.7,
+   "d": 0.9122,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 201,
+   "violations": 201,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 201
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 11,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 107,
+   "violations": 107,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 562,
+   "violations": 562,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 562
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 1,
+  "index": 12,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 132,
+   "violations": 132,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 208,
+   "violations": 208,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 208
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 2,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 94,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.9,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 390,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.9,
+   "graduated": true
+  },
+  "augmented_inputs": 390
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 21,
+   "violations": 21,
+   "b": 0.0,
+   "e": 0.42,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 180,
+   "violations": 180,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 180
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 112,
+   "violations": 112,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 960,
+   "violations": 960,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 960
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 239,
+   "violations": 124,
+   "b": 0.4812,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.1887,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 2170,
+   "violations": 1502,
+   "b": 0.3078,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0847,
+   "graduated": false
+  },
+  "augmented_inputs": 2170
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 36,
+   "violations": 34,
+   "b": 0.0556,
+   "e": 0.72,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 300,
+   "violations": 241,
+   "b": 0.1967,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.018,
+   "graduated": false
+  },
+  "augmented_inputs": 300
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 97,
+   "violations": 97,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 860,
+   "violations": 860,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 860
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 135,
+   "violations": 121,
+   "b": 0.1037,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1260,
+   "violations": 1128,
+   "b": 0.1048,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1260
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 101,
+   "violations": 101,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 900,
+   "violations": 900,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 900
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 217,
+   "violations": 217,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1900,
+   "violations": 1900,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1900
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 11,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 2,
+  "index": 12,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 222,
+   "violations": 202,
+   "b": 0.0901,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1404,
+   "violations": 1260,
+   "b": 0.1026,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1404
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 2,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 0.4667,
+   "c": 0.8933,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 140,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.9,
+   "graduated": true
+  },
+  "augmented_inputs": 140
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 8,
+   "violations": 8,
+   "b": 0.0,
+   "e": 0.16,
+   "d": 0.4719,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 63,
+   "violations": 63,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 63
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 39,
+   "violations": 19,
+   "b": 0.5128,
+   "e": 0.78,
+   "d": 1.0,
+   "c": 0.1637,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 279,
+   "violations": 169,
+   "b": 0.3943,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.1366,
+   "graduated": false
+  },
+  "augmented_inputs": 279
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 119,
+   "violations": 47,
+   "b": 0.605,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.263,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 959,
+   "violations": 574,
+   "b": 0.4015,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.1409,
+   "graduated": false
+  },
+  "augmented_inputs": 959
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 19,
+   "violations": 19,
+   "b": 0.0,
+   "e": 0.38,
+   "d": 0.9667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 110,
+   "violations": 107,
+   "b": 0.0273,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 110
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 394,
+   "violations": 385,
+   "b": 0.0228,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 2301,
+   "violations": 2211,
+   "b": 0.0391,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 2301
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 394,
+   "violations": 385,
+   "b": 0.0228,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 2301,
+   "violations": 2211,
+   "b": 0.0391,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 2301
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 339,
+   "violations": 339,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1876,
+   "violations": 1876,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1876
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 29,
+   "violations": 29,
+   "b": 0.0,
+   "e": 0.58,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 200,
+   "violations": 200,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 200
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 11,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 86,
+   "violations": 86,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 641,
+   "violations": 641,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 641
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 3,
+  "index": 12,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 53,
+   "violations": 53,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 0.1,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 12,
+   "violations": 12,
+   "b": 0.0,
+   "e": 0.24,
+   "d": 0.4,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 12
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 6,
+   "b": 0.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 30,
+   "violations": 30,
+   "b": 0.0,
+   "e": 0.6,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 30
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 19,
+   "violations": 6,
+   "b": 0.6842,
+   "e": 0.38,
+   "d": 0.7256,
+   "c": 0.1316,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 72,
+   "violations": 44,
+   "b": 0.3889,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.1333,
+   "graduated": false
+  },
+  "augmented_inputs": 72
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 209,
+   "violations": 209,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 423,
+   "violations": 423,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 423
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 114,
+   "violations": 13,
+   "b": 0.886,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.4316,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 654,
+   "violations": 229,
+   "b": 0.6498,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.2899,
+   "graduated": false
+  },
+  "augmented_inputs": 654
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 3,
+   "violations": 3,
+   "b": 0.0,
+   "e": 0.06,
+   "d": 0.5667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 11,
+   "violations": 10,
+   "b": 0.0909,
+   "e": 0.22,
+   "d": 0.8667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 11
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 4,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 12,
+   "violations": 0,
+   "b": 1.0,
+   "e": 0.24,
+   "d": 0.6769,
+   "c": 0.7834,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 72,
+   "violations": 24,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 0.965,
+   "c": 0.293,
+   "graduated": false
+  },
+  "augmented_inputs": 72
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 6,
+   "b": 0.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 15,
+   "violations": 15,
+   "b": 0.0,
+   "e": 0.3,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 15
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 12,
+   "violations": 12,
+   "b": 0.0,
+   "e": 0.24,
+   "d": 0.6654,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 18,
+   "violations": 18,
+   "b": 0.0,
+   "e": 0.36,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 18
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 120,
+   "violations": 120,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 357,
+   "violations": 357,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 357
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 209,
+   "violations": 189,
+   "b": 0.0957,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 423,
+   "violations": 387,
+   "b": 0.0851,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 423
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 0,
+   "violations": 0,
+   "b": 0.0,
+   "e": 0.0,
+   "d": 0.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 0,
+   "violations": 0,
+   "b": 0.0,
+   "e": 0.0,
+   "d": 0.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 0
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 4,
+   "violations": 4,
+   "b": 0.0,
+   "e": 0.08,
+   "d": 0.6333,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 9,
+   "violations": 6,
+   "b": 0.3333,
+   "e": 0.18,
+   "d": 0.8,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 9
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 138,
+   "violations": 133,
+   "b": 0.0362,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 402,
+   "violations": 392,
+   "b": 0.0249,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 402
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "run": 5,
+  "index": 12,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 131,
+   "violations": 131,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 387,
+   "violations": 387,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 387
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 94,
+   "violations": 94,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 390,
+   "violations": 390,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 390
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 6,
+   "b": 0.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 30,
+   "violations": 30,
+   "b": 0.0,
+   "e": 0.6,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 30
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 19,
+   "violations": 19,
+   "b": 0.0,
+   "e": 0.38,
+   "d": 0.7256,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 72,
+   "violations": 72,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 72
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 114,
+   "violations": 114,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 654,
+   "violations": 654,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 654
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 91,
+   "violations": 91,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 475,
+   "violations": 475,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 475
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 159,
+   "violations": 159,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 307,
+   "violations": 307,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 307
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 1,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 2,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 2,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 94,
+   "violations": 94,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 390,
+   "violations": 390,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 0.5,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 390
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 2,
+  "index": 9,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 46,
+   "violations": 0,
+   "b": 1.0,
+   "e": 0.92,
+   "d": 1.0,
+   "c": 0.984,
+   "graduated": true
+  },
+  "augmented_inputs": 46
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 2,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 146,
+   "violations": 126,
+   "b": 0.137,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 90,
+   "violations": 74,
+   "b": 0.1778,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0067,
+   "graduated": false
+  },
+  "augmented_inputs": 90
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 6,
+   "b": 0.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 30,
+   "violations": 30,
+   "b": 0.0,
+   "e": 0.6,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 30
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 13,
+   "violations": 13,
+   "b": 0.0,
+   "e": 0.26,
+   "d": 0.6699,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 42,
+   "violations": 42,
+   "b": 0.0,
+   "e": 0.84,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 42
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 53,
+   "violations": 53,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 312,
+   "violations": 312,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 312
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 91,
+   "violations": 91,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 475,
+   "violations": 475,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 475
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 28,
+   "violations": 28,
+   "b": 0.0,
+   "e": 0.56,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 168,
+   "violations": 168,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 168
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 43,
+   "violations": 43,
+   "b": 0.0,
+   "e": 0.86,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 252,
+   "violations": 252,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 252
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 257,
+   "violations": 242,
+   "b": 0.0584,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 1400,
+   "violations": 1317,
+   "b": 0.0593,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 1400
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 159,
+   "violations": 159,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 307,
+   "violations": 307,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 307
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 3,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 8,
+   "violations": 8,
+   "b": 0.0,
+   "e": 0.16,
+   "d": 0.4719,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 42,
+   "violations": 42,
+   "b": 0.0,
+   "e": 0.84,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 42
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 97,
+   "violations": 97,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 989,
+   "violations": 989,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 989
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 4,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 114,
+   "violations": 13,
+   "b": 0.886,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.4316,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 654,
+   "violations": 229,
+   "b": 0.6498,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.2899,
+   "graduated": false
+  },
+  "augmented_inputs": 654
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 91,
+   "violations": 91,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 475,
+   "violations": 475,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 475
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 23,
+   "violations": 23,
+   "b": 0.0,
+   "e": 0.46,
+   "d": 0.6055,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 138,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 28,
+   "violations": 28,
+   "b": 0.0,
+   "e": 0.56,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 168,
+   "violations": 168,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 168
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 8,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 43,
+   "violations": 43,
+   "b": 0.0,
+   "e": 0.86,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 252,
+   "violations": 252,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 252
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 9,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 158,
+   "violations": 138,
+   "b": 0.1266,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 282,
+   "violations": 246,
+   "b": 0.1277,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 282
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 4,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 1,
+  "label": "TRUE",
+  "false_kind": null,
+  "accepted_before": true,
+  "accepted_after": true,
+  "v2_before": {
+   "n": 220,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 1464,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "augmented_inputs": 1464
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 2,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 0,
+   "b": 1.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.6573,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 30,
+   "violations": 10,
+   "b": 0.6667,
+   "e": 0.6,
+   "d": 1.0,
+   "c": 0.22,
+   "graduated": false
+  },
+  "augmented_inputs": 30
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 3,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 6,
+   "violations": 6,
+   "b": 0.0,
+   "e": 0.12,
+   "d": 0.1667,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 15,
+   "violations": 15,
+   "b": 0.0,
+   "e": 0.3,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 15
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 5,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 159,
+   "violations": 159,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 307,
+   "violations": 307,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 307
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 6,
+  "label": "FALSE",
+  "false_kind": "REFERENCE_GAP",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 65,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 192,
+   "violations": 192,
+   "b": 0.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 192
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 7,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": false,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 121,
+   "violations": 116,
+   "b": 0.0413,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "v2_after": {
+   "n": 360,
+   "violations": 350,
+   "b": 0.0278,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.0,
+   "graduated": false
+  },
+  "augmented_inputs": 360
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "run": 5,
+  "index": 10,
+  "label": "FALSE",
+  "false_kind": "WRONG",
+  "accepted_before": true,
+  "accepted_after": false,
+  "v2_before": {
+   "n": 65,
+   "violations": 0,
+   "b": 1.0,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 1.0,
+   "graduated": true
+  },
+  "v2_after": {
+   "n": 138,
+   "violations": 46,
+   "b": 0.6667,
+   "e": 1.0,
+   "d": 1.0,
+   "c": 0.3,
+   "graduated": false
+  },
+  "augmented_inputs": 138
+ }
+]
