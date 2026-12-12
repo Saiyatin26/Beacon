@@ -1,5 +1,7 @@
 # BEACON Experimental Reproduction Package
 
+> Table and figure numbers in this file are those of an earlier version of the manuscript. The map to the current numbering is in [README_REVISION.md](README_REVISION.md).
+
 This package contains the complete, automated experimental harness reproducing all empirical findings requested for the BEACON research paper (Reviewer Comments 1–5).
 
 ## Directory Structure

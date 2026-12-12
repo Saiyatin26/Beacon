@@ -120,6 +120,18 @@ every generated file.
 | Manuscript item | File |
 |---|---|
 | Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
+| Table 6: benchmark and defect profile | `results/01_benchmark/table13_benchmark_profile.json` |
+| Table 7: confusion matrix | `results/01_benchmark/table15_confusion.json` |
+| Table 8: method comparison | `results/02_baselines/table16_method_comparison.json` |
+| Supplementary Table S-F.1: case-level results | `results/01_benchmark/table14_case_results.json` |
+| Supplementary Table S-H.3: results by defect category | `results/01_benchmark/table17_by_category.json` |
+| Supplementary Table S-H.8: evidence sufficiency | `results/03_sufficiency/table18_sufficiency_by_coverage.json` |
+| Supplementary Table S-H.4: verdict transitions | `results/03_sufficiency/table19_verdict_transitions.json` |
+| Supplementary Table S-H.9: component ablation | `results/04_ablation/table20_ablation.json` |
+| Supplementary Table S11: benchmark-level weight sensitivity | `results/04_ablation/table21_weight_sensitivity.json` |
+| Supplementary Table S-H.5: integrity tampering | `results/04_ablation/table22_integrity_tampering.json` |
+| Supplementary Table S-H.6: runtime and memory scaling | `results/05_scaling/table23_scaling.json` |
+| Supplementary Table S12: runtime by stage | `results/05_scaling/table24_stage_breakdown.json` |
 | Table 9: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
 | Table 10: output-only vs BEACON on identical suites (with McNemar) | `results/revision/summary/table11_rows.tex` |
 | Supplementary Table S-H.11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |

@@ -1,3 +1,5 @@
+> **Early pilot, not part of the reported results.** This 30-case study was replaced by the 76-case benchmark in the manuscript. Start with [README_REVISION.md](README_REVISION.md).
+
 # BEACON Seeded-Defect Evaluation Reproduction Guide (Table XVII)
 
 This document provides complete instructions to independently replicate and verify the empirical findings presented in **Table XVII** of the BEACON research paper.
