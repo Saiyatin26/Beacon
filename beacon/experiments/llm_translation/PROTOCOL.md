@@ -9,7 +9,8 @@ and run on real indexed files (`experiments/cobol_reference`). Only the abend se
 replaced by a stand-in.
 
 Candidates: one translation per model call, fixed prompt (`prompt.py`), temperature 1.0, every
-response kept in `raw/`. Five runs for each free-tier Gemini model that answers the prompt. The code is
+response kept in `raw/`. Five runs for each of the two models of the rule study (E4): gemini-3.5-flash and
+gemini-3.5-flash-lite. The code is
 used as returned; no repair and no second attempt. A response without runnable code is recorded as
 "not runnable" and is not replaced. The third-party Python port (masquerade-cobol) is an extra candidate.
 
