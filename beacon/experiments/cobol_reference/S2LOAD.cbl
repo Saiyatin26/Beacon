@@ -1,0 +1,133 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. S2LOAD.
+      * Builds the CBTRN02C data sets from flat text. Signed amounts are
+      * read with a leading separate sign and MOVEd to the copybook
+      * pictures, so the run-time system produces the stored encoding.
+       ENVIRONMENT DIVISION.
+       INPUT-OUTPUT SECTION.
+       FILE-CONTROL.
+           SELECT INP ASSIGN TO INPFLAT ORGANIZATION LINE SEQUENTIAL.
+           SELECT DALYTRAN-FILE ASSIGN TO DALYTRAN
+                  ORGANIZATION IS SEQUENTIAL.
+           SELECT XREF-FILE ASSIGN TO XREFFILE
+                  ORGANIZATION IS INDEXED ACCESS MODE IS RANDOM
+                  RECORD KEY IS FD-XREF-CARD-NUM FILE STATUS IS FS.
+           SELECT ACCOUNT-FILE ASSIGN TO ACCTFILE
+                  ORGANIZATION IS INDEXED ACCESS MODE IS RANDOM
+                  RECORD KEY IS FD-ACCT-ID FILE STATUS IS FS.
+           SELECT TCATBAL-FILE ASSIGN TO TCATBALF
+                  ORGANIZATION IS INDEXED ACCESS MODE IS RANDOM
+                  RECORD KEY IS FD-TRAN-CAT-KEY FILE STATUS IS FS.
+       DATA DIVISION.
+       FILE SECTION.
+       FD  INP.
+       01  INP-REC.
+           05 I-KIND PIC X.
+           05 I-BODY PIC X(299).
+       01  INP-A REDEFINES INP-REC.
+           05 FILLER PIC X.
+           05 A-ID PIC 9(11).
+           05 A-BAL PIC S9(10)V99 SIGN LEADING SEPARATE.
+           05 A-LIM PIC S9(10)V99 SIGN LEADING SEPARATE.
+           05 A-CRE PIC S9(10)V99 SIGN LEADING SEPARATE.
+           05 A-DEB PIC S9(10)V99 SIGN LEADING SEPARATE.
+           05 A-EXP PIC X(10).
+       01  INP-X REDEFINES INP-REC.
+           05 FILLER PIC X.
+           05 X-ACCT PIC 9(11).
+           05 X-CARD PIC X(16).
+       01  INP-C REDEFINES INP-REC.
+           05 FILLER PIC X.
+           05 C-ACCT PIC 9(11).
+           05 C-CD PIC 9(04).
+           05 C-BAL PIC S9(09)V99 SIGN LEADING SEPARATE.
+           05 C-TYPE PIC X(02).
+       01  INP-T REDEFINES INP-REC.
+           05 FILLER PIC X.
+           05 T-CAT PIC 9(04).
+           05 T-AMT PIC S9(09)V99 SIGN LEADING SEPARATE.
+           05 T-ID PIC X(16).
+           05 T-TYPE PIC X(02).
+           05 T-SRC PIC X(10).
+           05 T-DESC PIC X(100).
+           05 T-CARD PIC X(16).
+           05 T-TS PIC X(26).
+       FD  DALYTRAN-FILE.
+       01  FD-TRAN-RECORD PIC X(350).
+       FD  XREF-FILE.
+       01  FD-XREFFILE-REC.
+           05 FD-XREF-CARD-NUM PIC X(16).
+           05 FILLER PIC X(34).
+       FD  ACCOUNT-FILE.
+       01  FD-ACCTFILE-REC.
+           05 FD-ACCT-ID PIC 9(11).
+           05 FILLER PIC X(289).
+       FD  TCATBAL-FILE.
+       01  FD-TRAN-CAT-BAL-RECORD.
+           05 FD-TRAN-CAT-KEY PIC X(17).
+           05 FILLER PIC X(33).
+       WORKING-STORAGE SECTION.
+       COPY CVTRA06Y.
+       COPY CVACT03Y.
+       COPY CVACT01Y.
+       COPY CVTRA01Y.
+       01  FS PIC XX.
+       01  EOF-SW PIC X VALUE 'N'.
+       PROCEDURE DIVISION.
+           OPEN INPUT INP OUTPUT DALYTRAN-FILE XREF-FILE
+                ACCOUNT-FILE TCATBAL-FILE
+           PERFORM UNTIL EOF-SW = 'Y'
+              MOVE SPACES TO INP-REC
+              READ INP AT END MOVE 'Y' TO EOF-SW
+              NOT AT END PERFORM LOAD-ONE
+              END-READ
+           END-PERFORM
+           CLOSE INP DALYTRAN-FILE XREF-FILE ACCOUNT-FILE TCATBAL-FILE
+           MOVE 0 TO RETURN-CODE
+           STOP RUN.
+       LOAD-ONE.
+           EVALUATE I-KIND
+           WHEN 'A'
+              INITIALIZE ACCOUNT-RECORD
+              MOVE A-ID TO ACCT-ID
+              MOVE 'Y' TO ACCT-ACTIVE-STATUS
+              MOVE A-BAL TO ACCT-CURR-BAL
+              MOVE A-LIM TO ACCT-CREDIT-LIMIT
+              MOVE A-CRE TO ACCT-CURR-CYC-CREDIT
+              MOVE A-DEB TO ACCT-CURR-CYC-DEBIT
+              MOVE A-EXP TO ACCT-EXPIRAION-DATE
+              WRITE FD-ACCTFILE-REC FROM ACCOUNT-RECORD
+              PERFORM CHK
+           WHEN 'X'
+              INITIALIZE CARD-XREF-RECORD
+              MOVE X-CARD TO XREF-CARD-NUM
+              MOVE 1 TO XREF-CUST-ID
+              MOVE X-ACCT TO XREF-ACCT-ID
+              WRITE FD-XREFFILE-REC FROM CARD-XREF-RECORD
+              PERFORM CHK
+           WHEN 'C'
+              INITIALIZE TRAN-CAT-BAL-RECORD
+              MOVE C-ACCT TO TRANCAT-ACCT-ID
+              MOVE C-TYPE TO TRANCAT-TYPE-CD
+              MOVE C-CD TO TRANCAT-CD
+              MOVE C-BAL TO TRAN-CAT-BAL
+              WRITE FD-TRAN-CAT-BAL-RECORD FROM TRAN-CAT-BAL-RECORD
+              PERFORM CHK
+           WHEN 'T'
+              INITIALIZE DALYTRAN-RECORD
+              MOVE T-ID TO DALYTRAN-ID
+              MOVE T-TYPE TO DALYTRAN-TYPE-CD
+              MOVE T-CAT TO DALYTRAN-CAT-CD
+              MOVE T-SRC TO DALYTRAN-SOURCE
+              MOVE T-DESC TO DALYTRAN-DESC
+              MOVE T-AMT TO DALYTRAN-AMT
+              MOVE T-CARD TO DALYTRAN-CARD-NUM
+              MOVE T-TS TO DALYTRAN-ORIG-TS
+              WRITE FD-TRAN-RECORD FROM DALYTRAN-RECORD
+           END-EVALUATE.
+       CHK.
+           IF FS NOT = '00'
+              DISPLAY 'LOAD ERROR ' FS ' ' INP-REC(1:40)
+              MOVE 99 TO RETURN-CODE
+              STOP RUN
+           END-IF.
