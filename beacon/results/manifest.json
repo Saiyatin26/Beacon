@@ -1,7 +1,7 @@
 {
   "project": "BEACON Research Evaluation",
   "generated_at": "2026-10-28T08:15:11Z",
-  "total_artifacts": 31,
+  "total_artifacts": 32,
   "artifacts": [
     {
       "path": "results/00_audit.md",
@@ -218,6 +218,13 @@
       "size_bytes": 3003,
       "sha256": "0bd6007b6d3487bd242bf73d208e70ed8bddb22421552c053e16040bcee9da19",
       "generating_command": "python experiments/run_experiment_5_scaling.py",
+      "status": "verified"
+    },
+    {
+      "path": "results/design_analysis.json",
+      "size_bytes": 2929,
+      "sha256": "f738ac50efc47d579a73f1119338e8379622b30f10aa899df3d87fcd2915fcfa",
+      "generating_command": "python experiments/design_analysis.py",
       "status": "verified"
     }
   ]

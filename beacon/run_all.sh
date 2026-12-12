@@ -22,10 +22,14 @@ python experiments/run_experiment_4_ablation.py
 echo "=== Step 6: Experiment 5 (Runtime & Memory Scaling Microbenchmark) ==="
 python experiments/run_experiment_5_scaling.py
 
-echo "=== Step 7: Manifest Generation & Verification ==="
-python experiments/generate_manifest_and_summary.py
+echo "=== Step 7: Mechanism Experiments EXP-01..EXP-08 and Design Analysis (RQ1, RQ2) ==="
+python scripts/run_inventive_step_experiments.py
+python experiments/design_analysis.py
 
-echo "=== ALL BEACON EXPERIMENTS COMPLETED SUCCESSFULLY ==="
+echo "=== Step 8: Manifest Generation & Verification ==="
+python experiments/generate_manifest_and_summary.py
 
 echo "=== Revision experiment (independent differential-testing baselines; Atheris needs Linux/WSL2) ==="
 python experiments/run_all.py
+
+echo "=== ALL BEACON EXPERIMENTS COMPLETED SUCCESSFULLY ==="

@@ -9,3 +9,9 @@ scipy==1.18.1
 numpy==2.5.5
 matplotlib==3.11.2
 psutil==7.2.2
+# Imported by the BEACON scorer. Versions added later; the analysis scripts were checked with them.
+pydantic==2.14.4
+pydantic_core==2.50.5
+fastapi==0.168.0
+httpx==0.29.0
+python-dotenv==1.2.4

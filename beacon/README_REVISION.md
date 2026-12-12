@@ -82,6 +82,10 @@ That command omits the B3 rows.
 
 ## Reproduce everything
 
+`bash run_all.sh` runs every experiment in order: the first-round experiments, the mechanism
+experiments and design analysis, and then `experiments/run_all.py`. The commands below run only the
+independent-generator study, the second subject and RQ6.
+
 ```bash
 cd beacon
 python experiments/run_all.py                      # serial: Atheris alone takes about 70 min
@@ -120,6 +124,11 @@ every generated file.
 | Manuscript item | File |
 |---|---|
 | Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
+| Supplementary Table S6: mechanism experiments EXP-01 to EXP-08 | `benchmarks/evidence_scoring_experiments.json` (`scripts/run_inventive_step_experiments.py`) |
+| Supplementary Tables S7, S8, S9, S-D.1 and S-H.2, and the numbers behind Figures S6 to S13 | `results/design_analysis.json` (`experiments/design_analysis.py`) |
+| Supplementary Figure S13 | `experiments/make_figure_s13.py` |
+| Supplementary Figure S14 | `results/03_sufficiency/curves.json` |
+| Supplementary Figure S15 | `results/05_scaling/table23_scaling.json`, `table24_stage_breakdown.json` |
 | Table 6: benchmark and defect profile | `results/01_benchmark/table13_benchmark_profile.json` |
 | Table 7: confusion matrix | `results/01_benchmark/table15_confusion.json` |
 | Table 8: method comparison | `results/02_baselines/table16_method_comparison.json` |
@@ -304,3 +313,12 @@ the primary results were not affected.
 
 * Apache-2.0 (`LICENSE`).
 * Third-party material and the MIT notice of masquerade-cobol are listed in `NOTICE` and `third_party_licenses/`.
+
+## Note on two archived equivalent controls
+
+The source files of the controls `EQUIV_03` and `EQUIV_06` differ from the versions recorded in the
+archived first-round files (`results/review_sheet.csv`, `results/ground_truth.json`,
+`results/01_benchmark/table14_case_results.json`): the operator, description and SHA-256 recorded there
+describe earlier versions. The archived files are kept unchanged. Rerunning the benchmark preparation
+and experiments 1 and 2 on the current files gives the same scores and verdicts for all 76 cases; only
+timestamps, run times, the wording of the verdict reason and this metadata change.

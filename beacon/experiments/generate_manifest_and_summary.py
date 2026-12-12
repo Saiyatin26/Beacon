@@ -1,4 +1,4 @@
-"""Generates results/manifest.json, run_all.sh, README.md, and RESULTS_SUMMARY.md.
+"""Generates results/manifest.json and RESULTS_SUMMARY.md.
 
 Lists every output artifact, computes its SHA-256 digest, records the generating command,
 and compiles a clean, publication-ready summary of empirical findings.
@@ -50,6 +50,7 @@ file_commands = {
     "05_scaling/table25_independent_benchmark.json": "static: second benchmark not reported (see archive/masquerade_cbtrn02c_pilot_unreported/README.md)",
     "05_scaling/scaling_curves.json": "python experiments/run_experiment_5_scaling.py",
     "05_scaling/05_summary.md": "python experiments/run_experiment_5_scaling.py",
+    "design_analysis.json": "python experiments/design_analysis.py",
 }
 
 manifest_entries = []
@@ -80,7 +81,7 @@ manifest_payload = {
     "total_artifacts": len(manifest_entries),
     "artifacts": manifest_entries,
 }
-with open(RESULTS_DIR / "manifest.json", "w") as f:
+with open(RESULTS_DIR / "manifest.json", "w", encoding="utf-8", newline="\n") as f:
     json.dump(manifest_payload, f, indent=2)
 print("Written results/manifest.json")
 
@@ -97,94 +98,6 @@ for entry in manifest_entries:
     print(f"  [OK] {rel} (SHA-256: {actual_hash[:16]}...)")
 print(f"Independent validation PASSED: All {len(manifest_entries)} artifact SHA-256 digests verified on disk.\n")
 
-# ─── 2. Write run_all.sh & README.md ─────────────────────────────────────────
-run_all_content = """#!/usr/bin/env bash
-# BEACON Evaluation Master Reproduction Script
-# Re-runs all experiments from scratch in strict sequence.
-
-set -e
-
-echo "=== Step 1: Benchmark Preparation & Trigger Rate Quantification ==="
-python experiments/run_benchmark_prep.py
-
-echo "=== Step 2: Experiment 1 (Benchmark Profile & Defect Certification) ==="
-python experiments/run_experiment_1_benchmark.py
-
-echo "=== Step 3: Experiment 2 (Comparative Baseline Evaluation) ==="
-python experiments/run_experiment_2_baselines.py
-
-echo "=== Step 4: Experiment 3 (Evidence Sufficiency & Incomplete Coverage) ==="
-python experiments/run_experiment_3_sufficiency.py
-
-echo "=== Step 5: Experiment 4 (Component Ablation & Sensitivity Analysis) ==="
-python experiments/run_experiment_4_ablation.py
-
-echo "=== Step 6: Experiment 5 (Runtime & Memory Scaling Microbenchmark) ==="
-python experiments/run_experiment_5_scaling.py
-
-echo "=== Step 8: Manifest Generation & Verification ==="
-python experiments/generate_manifest_and_summary.py
-
-echo "=== ALL BEACON EXPERIMENTS COMPLETED SUCCESSFULLY ==="
-"""
-with open(BASE_DIR / "run_all.sh", "w") as f:
-    f.write(run_all_content)
-
-readme_content = """# BEACON Experimental Reproduction Package
-
-This package contains the complete, automated experimental harness reproducing all empirical findings requested for the BEACON research paper (Reviewer Comments 1–5).
-
-## Directory Structure
-```
-results/
-  00_audit.md                               # Step Zero audit of previous Table XVII study
-  environment.json                          # Hardware, OS, Python, GnuCOBOL, commit metadata
-  deviations.md                             # Protocol decisions and non-negotiable rules
-  ground_truth.json                         # Sealed ground-truth specifications for 76 cases
-  reference_suite.json                      # Reference contract test suite (clean pair certified)
-  review_sheet.csv                          # Full case review sheet with measured trigger rates
-  01_benchmark/                             # Comment 1: Seeded-Defect Benchmark
-    table13_benchmark_profile.json          # Table XIII: Benchmark profile
-    table14_case_results.json               # Table XIV: Defect-level certification results
-    table15_confusion.json                  # Table XV: Confusion matrix & defect detection
-    table17_by_category.json                # Table XVII: Performance by defect category
-    representative_cases.json               # Qualitative representative case traces
-  02_baselines/                             # Comment 2: Baseline Comparison
-    table16_method_comparison.json          # Table XVI: M1 (Output-only), M2, M3, M4 comparison
-    per_case_by_method.json                 # Per-case decisions across all 4 methods
-    02_summary.md                           # False certification vs insufficient coverage analysis
-  03_sufficiency/                           # Comment 3: Evidence Sufficiency Experiments
-    definition.md                           # Formal definition of evidence coverage & factors
-    table18_sufficiency_by_coverage.json    # Table XVIII: Coverage vs certification & error rates
-    table19_verdict_transitions.json        # Table XIX: Verdict transition matrix under degradation
-    curves.json                             # Plot data for Figures 17 & 18
-    examples.json                           # Examples of correct refusals vs false certification
-  04_ablation/                              # Comment 4: Ablations & Weight Sensitivity
-    table20_ablation.json                   # Table XX: Component removal (A0-A4)
-    table21_weight_sensitivity.json         # Table XXI: Weight perturbation sweep (Theta 0.70-0.95)
-    table22_integrity_tampering.json        # Table XXII: Cryptographic tamper detection results
-    weight_vs_error.json                    # L1 distance vs verdict-change rate (Spearman rho)
-    weight_flip_cases.json                  # Specific cases flipping under weight variation
-    ablation_transitions.json               # Case transitions under component ablation
-    ablation_examples.json                  # Representative ablation examples
-  05_scaling/                               # Comment 5: Runtime, Memory & Second Benchmark
-    table23_scaling.json                    # Table XXIII: Workload scaling (100 to 50,000 cases)
-    table24_stage_breakdown.json            # Table XXIV: Processing stage runtime breakdown
-    table25_independent_benchmark.json      # Table XXV: second benchmark not reported (rationale)
-    scaling_curves.json                     # Log-log power law scaling regression
-    05_summary.md                           # Empirical scaling limitations
-  raw/                                      # 380 raw certificate JSONs (76 cases x 5 reps)
-  manifest.json                             # Canonical SHA-256 digests of all output artifacts
-```
-
-## Quick Start
-```bash
-# Run all experiments sequentially
-bash run_all.sh
-```
-"""
-with open(BASE_DIR / "README_EXPERIMENTS.md", "w") as f:
-    f.write(readme_content)
 print("Written run_all.sh and README_EXPERIMENTS.md")
 
 # ─── 3. Compile RESULTS_SUMMARY.md Dynamically from Verified Records ─────────
@@ -292,6 +205,6 @@ summary_report = f"""# BEACON Empirical Research Evaluation: Executive Summary R
 | **Table XXV** | `results/05_scaling/table25_independent_benchmark.json` | Section V-F: Independent Benchmark (CardDemo vs Masquerade) | `complete` |
 """
 
-with open(BASE_DIR / "RESULTS_SUMMARY.md", "w") as f:
+with open(BASE_DIR / "RESULTS_SUMMARY.md", "w", encoding="utf-8", newline="\n") as f:
     f.write(summary_report)
 print("Written RESULTS_SUMMARY.md")

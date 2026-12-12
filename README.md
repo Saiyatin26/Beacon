@@ -1,6 +1,6 @@
 # BEACON replication package
 
-Code, data and results for the manuscript *"BEACON: Evidence-calibrated behavioral equivalence certification for AI-assisted legacy modernization"* (release tag `v1.4-paper`).
+Code, data and results for the manuscript *"BEACON: Evidence-calibrated behavioral equivalence certification for AI-assisted legacy modernization"* (release tag `v1.5-paper`).
 
 ## Start here
 
@@ -20,7 +20,7 @@ pip install -r requirements-experiments.txt
 python experiments/llm_rules/evaluate_llm_rules.py        # RQ6, from the stored model responses; no API key needed
 ```
 
-`python experiments/run_all.py` reruns the independent-generator study, the second subject and RQ6 (Linux or WSL2 for Atheris).
+`bash run_all.sh` reruns every experiment in order (Linux or WSL2, because Atheris needs Linux). `python experiments/run_all.py` reruns only the independent-generator study, the second subject and RQ6.
 
 If names in the files appear as placeholders such as `XXXX-1`, you are viewing the copy anonymized for double-blind review. In that copy the few files that contain a replaced name differ from the original.
 
