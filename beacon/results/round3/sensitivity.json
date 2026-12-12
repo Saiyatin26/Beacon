@@ -1,0 +1,205 @@
+{
+ "description": "Round 3: sensitivity of the missed-defect rates to dependent defects, distinct LLM rules, and costs.\nNo executions. Needs budget_raw.json and policies.json. Writes results/round3/sensitivity.json\n\nclusters  defects of one subject with identical divergence counts in every suite, budget, generator and\n          contract of the budget study are put in one group (same counts, not proven identical behaviour);\n          missed rate at n = 500 per defect and with every group weighted as one defect\ncost      break-even ratio c = cost(false certificate) / cost(withheld correct candidate) above which the\n          reliability and coverage gates of the engine pay off against output-only testing\n",
+ "clusters": {
+  "COACTUPC": {
+   "defects": 60,
+   "groups": 56,
+   "largest": 2,
+   "members": [
+    [
+     "DEF_CALC_01",
+     "DEF_CALC_08"
+    ],
+    [
+     "DEF_CALC_02",
+     "DEF_CALC_07"
+    ],
+    [
+     "DEF_TX_02",
+     "DEF_TX_11"
+    ],
+    [
+     "DEF_TX_03",
+     "DEF_TX_10"
+    ]
+   ],
+   "missed_at_500": {
+    "hypothesis|narrow": {
+     "per_defect": 0.2675,
+     "per_group": 0.2857142857142857
+    },
+    "hypothesis|extended": {
+     "per_defect": 0.09416666666666668,
+     "per_group": 0.09999999999999999
+    },
+    "hypothesis_extended|narrow": {
+     "per_defect": 0.2783333333333333,
+     "per_group": 0.2955357142857143
+    },
+    "hypothesis_extended|extended": {
+     "per_defect": 0.07083333333333333,
+     "per_group": 0.0732142857142857
+    },
+    "random|narrow": {
+     "per_defect": 0.25,
+     "per_group": 0.26785714285714285
+    },
+    "random|extended": {
+     "per_defect": 0.08333333333333333,
+     "per_group": 0.08928571428571429
+    }
+   }
+  },
+  "CBTRN02C": {
+   "defects": 93,
+   "groups": 43,
+   "largest": 10,
+   "members": [
+    [
+     "MUT_001",
+     "MUT_002",
+     "MUT_003",
+     "MUT_004",
+     "MUT_010",
+     "MUT_011",
+     "MUT_013",
+     "MUT_015",
+     "MUT_018",
+     "MUT_020"
+    ],
+    [
+     "MUT_005",
+     "MUT_019",
+     "MUT_062",
+     "MUT_063",
+     "MUT_071"
+    ],
+    [
+     "MUT_009",
+     "MUT_024",
+     "MUT_034"
+    ],
+    [
+     "MUT_012",
+     "MUT_017",
+     "MUT_028",
+     "MUT_029",
+     "MUT_030",
+     "MUT_032",
+     "MUT_047"
+    ],
+    [
+     "MUT_022",
+     "MUT_033"
+    ],
+    [
+     "MUT_023",
+     "MUT_037",
+     "MUT_038",
+     "MUT_042",
+     "MUT_044",
+     "MUT_052"
+    ],
+    [
+     "MUT_026",
+     "MUT_027",
+     "MUT_040",
+     "MUT_045",
+     "MUT_046",
+     "MUT_064",
+     "MUT_078",
+     "MUT_079",
+     "MUT_081"
+    ],
+    [
+     "MUT_036",
+     "MUT_048"
+    ],
+    [
+     "MUT_039",
+     "MUT_059",
+     "MUT_061"
+    ],
+    [
+     "MUT_056",
+     "MUT_066"
+    ],
+    [
+     "MUT_057",
+     "MUT_067",
+     "MUT_068",
+     "MUT_074"
+    ],
+    [
+     "MUT_075",
+     "MUT_076"
+    ],
+    [
+     "MUT_082",
+     "MUT_087"
+    ],
+    [
+     "MUT_083",
+     "MUT_084"
+    ],
+    [
+     "MUT_085",
+     "MUT_093",
+     "MUT_094"
+    ],
+    [
+     "MUT_090",
+     "MUT_091"
+    ],
+    [
+     "MUT_096",
+     "MUT_098"
+    ],
+    [
+     "MUT_097",
+     "MUT_100"
+    ]
+   ],
+   "missed_at_500": {
+    "hypothesis|narrow": {
+     "per_defect": 0.19193548387096776,
+     "per_group": 0.25813953488372093
+    },
+    "hypothesis|extended": {
+     "per_defect": 0.010752688172043012,
+     "per_group": 0.023255813953488372
+    },
+    "random|narrow": {
+     "per_defect": 0.1661290322580645,
+     "per_group": 0.2244186046511628
+    },
+    "random|extended": {
+     "per_defect": 0.021505376344086023,
+     "per_group": 0.046511627906976744
+    }
+   }
+  }
+ },
+ "cost": {
+  "COACTUPC|12 fields|atheris": {
+   "false_certificates_avoided": 38,
+   "correct_candidates_withheld": 17,
+   "break_even_cost_ratio": 0.4473684210526316
+  },
+  "COACTUPC|12 fields|atheris_tuned": {
+   "false_certificates_avoided": 5,
+   "correct_candidates_withheld": 7,
+   "break_even_cost_ratio": 1.4
+  },
+  "COACTUPC|extended|atheris_tuned": {
+   "false_certificates_avoided": 3,
+   "correct_candidates_withheld": 7,
+   "break_even_cost_ratio": 2.3333333333333335
+  },
+  "COACTUPC|extended|atheris": {
+   "false_certificates_avoided": 30,
+   "correct_candidates_withheld": 17,
+   "break_even_cost_ratio": 0.5666666666666667
+  }
+ }
+}
