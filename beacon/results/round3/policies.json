@@ -1,0 +1,741 @@
+{
+ "description": "Round 3: decision policies compared on the recorded evidence (no new executions).\n\nFor every recorded evaluation of the two subjects (primary, extended and tuned suites), the same\nevidence (inputs, mismatches, candidate exceptions, exercised rules) is judged by\n  OO       output-only: any mismatch or exception blocks certification\n  GF       gates first: the evaluator of rounds 1 and 2 (experiments/baselines.py), in which the\n           reliability and rule-coverage gates are tested before the mismatch gate\n  ENGINE   backend/certification CertificationEngine.certify, the tool's own decision code\n  SG       simple gates: OO plus non-empty input, reliability >= 0.90, rule coverage >= 0.80 and\n           digest checks, with no weighted score\nENGINE receives the recorded evidence as an EvaluationResult: a candidate exception is an input whose\noutcome differs and also an execution error, and the share of exercised rules is passed as coverage.\nPolicy: score threshold 0.90, coverage floor 0.80, reliability floor 0.90, as in the paper.\n\nWrites results/round3/policies.json.    Usage: python experiments/round3_policies.py\n",
+ "evaluations": 6780,
+ "agreement": {
+  "ENGINE=SG": 6780,
+  "ENGINE=OO or abstains": 6780
+ },
+ "gates_first_to_engine": {
+  "COACTUPC|atheris|INSUFFICIENT_COVERAGE->NOT_CERTIFIED|defective": 32,
+  "COACTUPC|atheris_tuned|INSUFFICIENT_COVERAGE->NOT_CERTIFIED|defective": 34,
+  "CBTRN02C|random|INSUFFICIENT_COVERAGE->NOT_CERTIFIED|defective": 170,
+  "CBTRN02C|hypothesis|INSUFFICIENT_COVERAGE->NOT_CERTIFIED|defective": 170,
+  "CBTRN02C|atheris|INSUFFICIENT_COVERAGE->NOT_CERTIFIED|defective": 162
+ },
+ "engine_quality_of_certified": {
+  "COACTUPC": {
+   "1.0000": 1098,
+   "0.9559": 87
+  },
+  "CBTRN02C": {
+   "1.0000": 835,
+   "0.9559": 2
+  }
+ },
+ "candidate_seed_counts": {
+  "COACTUPC|12 fields|random": {
+   "OO": {
+    "TN": 80,
+    "TP": 225,
+    "FC": 75
+   },
+   "GF": {
+    "TN": 80,
+    "TP": 225,
+    "FC": 75
+   },
+   "ENGINE": {
+    "TN": 80,
+    "TP": 225,
+    "FC": 75
+   },
+   "SG": {
+    "TN": 80,
+    "TP": 225,
+    "FC": 75
+   }
+  },
+  "COACTUPC|12 fields|hypothesis": {
+   "OO": {
+    "TN": 80,
+    "TP": 218,
+    "FC": 82
+   },
+   "GF": {
+    "TN": 80,
+    "TP": 218,
+    "FC": 82
+   },
+   "ENGINE": {
+    "TN": 80,
+    "TP": 218,
+    "FC": 82
+   },
+   "SG": {
+    "TN": 80,
+    "TP": 218,
+    "FC": 82
+   }
+  },
+  "COACTUPC|12 fields|atheris": {
+   "OO": {
+    "TN": 80,
+    "TP": 145,
+    "FC": 155
+   },
+   "GF": {
+    "TN": 63,
+    "TP": 133,
+    "FC": 117,
+    "IC-defective": 50,
+    "IC-equivalent": 17
+   },
+   "ENGINE": {
+    "TN": 63,
+    "TP": 145,
+    "FC": 117,
+    "IC-defective": 38,
+    "IC-equivalent": 17
+   },
+   "SG": {
+    "TN": 63,
+    "TP": 145,
+    "FC": 117,
+    "IC-defective": 38,
+    "IC-equivalent": 17
+   }
+  },
+  "COACTUPC|12 fields|atheris_tuned": {
+   "OO": {
+    "TN": 80,
+    "TP": 229,
+    "FC": 71
+   },
+   "GF": {
+    "TN": 73,
+    "TP": 213,
+    "FC": 66,
+    "IC-equivalent": 7,
+    "IC-defective": 21
+   },
+   "ENGINE": {
+    "TN": 73,
+    "TP": 229,
+    "FC": 66,
+    "IC-equivalent": 7,
+    "IC-defective": 5
+   },
+   "SG": {
+    "TN": 73,
+    "TP": 229,
+    "FC": 66,
+    "IC-equivalent": 7,
+    "IC-defective": 5
+   }
+  },
+  "COACTUPC|extended|atheris_tuned": {
+   "OO": {
+    "TN": 80,
+    "TP": 276,
+    "FC": 24
+   },
+   "GF": {
+    "TN": 73,
+    "TP": 258,
+    "FC": 21,
+    "IC-equivalent": 7,
+    "IC-defective": 21
+   },
+   "ENGINE": {
+    "TN": 73,
+    "TP": 276,
+    "FC": 21,
+    "IC-equivalent": 7,
+    "IC-defective": 3
+   },
+   "SG": {
+    "TN": 73,
+    "TP": 276,
+    "FC": 21,
+    "IC-equivalent": 7,
+    "IC-defective": 3
+   }
+  },
+  "COACTUPC|extended|random": {
+   "OO": {
+    "TN": 80,
+    "TP": 275,
+    "FC": 25
+   },
+   "GF": {
+    "TN": 80,
+    "TP": 275,
+    "FC": 25
+   },
+   "ENGINE": {
+    "TN": 80,
+    "TP": 275,
+    "FC": 25
+   },
+   "SG": {
+    "TN": 80,
+    "TP": 275,
+    "FC": 25
+   }
+  },
+  "COACTUPC|extended|hypothesis": {
+   "OO": {
+    "TN": 80,
+    "TP": 266,
+    "FC": 34
+   },
+   "GF": {
+    "TN": 80,
+    "TP": 266,
+    "FC": 34
+   },
+   "ENGINE": {
+    "TN": 80,
+    "TP": 266,
+    "FC": 34
+   },
+   "SG": {
+    "TN": 80,
+    "TP": 266,
+    "FC": 34
+   }
+  },
+  "COACTUPC|extended|atheris": {
+   "OO": {
+    "TN": 80,
+    "TP": 189,
+    "FC": 111
+   },
+   "GF": {
+    "TN": 63,
+    "TP": 169,
+    "FC": 81,
+    "IC-defective": 50,
+    "IC-equivalent": 17
+   },
+   "ENGINE": {
+    "TN": 63,
+    "TP": 189,
+    "FC": 81,
+    "IC-defective": 30,
+    "IC-equivalent": 17
+   },
+   "SG": {
+    "TN": 63,
+    "TP": 189,
+    "FC": 81,
+    "IC-defective": 30,
+    "IC-equivalent": 17
+   }
+  },
+  "COACTUPC|extended|hypothesis_extended": {
+   "OO": {
+    "TN": 80,
+    "TP": 288,
+    "FC": 12
+   },
+   "GF": {
+    "TN": 80,
+    "TP": 288,
+    "FC": 12
+   },
+   "ENGINE": {
+    "TN": 80,
+    "TP": 288,
+    "FC": 12
+   },
+   "SG": {
+    "TN": 80,
+    "TP": 288,
+    "FC": 12
+   }
+  },
+  "CBTRN02C|O0|random": {
+   "OO": {
+    "TN": 95,
+    "TP": 391,
+    "FC": 74
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 85,
+    "TP": 306,
+    "FC": 74
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 391,
+    "FC": 74
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 391,
+    "FC": 74
+   }
+  },
+  "CBTRN02C|O0|hypothesis": {
+   "OO": {
+    "TN": 95,
+    "TP": 383,
+    "FC": 82
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 85,
+    "TP": 298,
+    "FC": 82
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 383,
+    "FC": 82
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 383,
+    "FC": 82
+   }
+  },
+  "CBTRN02C|O0|atheris": {
+   "OO": {
+    "TN": 95,
+    "TP": 385,
+    "FC": 80
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 81,
+    "TP": 304,
+    "FC": 80
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 385,
+    "FC": 80
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 385,
+    "FC": 80
+   }
+  },
+  "CBTRN02C|O1|random": {
+   "OO": {
+    "TN": 95,
+    "TP": 455,
+    "FC": 10
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 85,
+    "TP": 370,
+    "FC": 10
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 455,
+    "FC": 10
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 455,
+    "FC": 10
+   }
+  },
+  "CBTRN02C|O1|hypothesis": {
+   "OO": {
+    "TN": 95,
+    "TP": 460,
+    "FC": 5
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 85,
+    "TP": 375,
+    "FC": 5
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 460,
+    "FC": 5
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 460,
+    "FC": 5
+   }
+  },
+  "CBTRN02C|O1|atheris": {
+   "OO": {
+    "TN": 95,
+    "TP": 449,
+    "FC": 16
+   },
+   "GF": {
+    "TN": 95,
+    "IC-defective": 81,
+    "TP": 368,
+    "FC": 16
+   },
+   "ENGINE": {
+    "TN": 95,
+    "TP": 449,
+    "FC": 16
+   },
+   "SG": {
+    "TN": 95,
+    "TP": 449,
+    "FC": 16
+   }
+  }
+ },
+ "candidate_majority_counts": {
+  "COACTUPC|12 fields|random": {
+   "OO": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   }
+  },
+  "COACTUPC|12 fields|hypothesis": {
+   "OO": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 45,
+    "FC": 15
+   }
+  },
+  "COACTUPC|12 fields|atheris": {
+   "OO": {
+    "TN": 16,
+    "TP": 29,
+    "FC": 31
+   },
+   "GF": {
+    "TN": 15,
+    "TP": 27,
+    "no majority": 8,
+    "FC": 24,
+    "IC-defective": 1,
+    "IC-equivalent": 1
+   },
+   "ENGINE": {
+    "TN": 15,
+    "TP": 29,
+    "FC": 24,
+    "no majority": 6,
+    "IC-defective": 1,
+    "IC-equivalent": 1
+   },
+   "SG": {
+    "TN": 15,
+    "TP": 29,
+    "FC": 24,
+    "no majority": 6,
+    "IC-defective": 1,
+    "IC-equivalent": 1
+   }
+  },
+  "COACTUPC|12 fields|atheris_tuned": {
+   "OO": {
+    "TN": 16,
+    "TP": 46,
+    "FC": 14
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 46,
+    "FC": 14
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 46,
+    "FC": 14
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 46,
+    "FC": 14
+   }
+  },
+  "COACTUPC|extended|atheris_tuned": {
+   "OO": {
+    "TN": 16,
+    "TP": 56,
+    "FC": 4
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 56,
+    "FC": 4
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 56,
+    "FC": 4
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 56,
+    "FC": 4
+   }
+  },
+  "COACTUPC|extended|random": {
+   "OO": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   }
+  },
+  "COACTUPC|extended|hypothesis": {
+   "OO": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 55,
+    "FC": 5
+   }
+  },
+  "COACTUPC|extended|atheris": {
+   "OO": {
+    "TN": 16,
+    "TP": 39,
+    "FC": 21
+   },
+   "GF": {
+    "TN": 15,
+    "TP": 36,
+    "no majority": 8,
+    "FC": 15,
+    "IC-defective": 1,
+    "IC-equivalent": 1
+   },
+   "ENGINE": {
+    "TN": 15,
+    "TP": 39,
+    "FC": 15,
+    "no majority": 6,
+    "IC-equivalent": 1
+   },
+   "SG": {
+    "TN": 15,
+    "TP": 39,
+    "FC": 15,
+    "no majority": 6,
+    "IC-equivalent": 1
+   }
+  },
+  "COACTUPC|extended|hypothesis_extended": {
+   "OO": {
+    "TN": 16,
+    "TP": 59,
+    "FC": 1
+   },
+   "GF": {
+    "TN": 16,
+    "TP": 59,
+    "FC": 1
+   },
+   "ENGINE": {
+    "TN": 16,
+    "TP": 59,
+    "FC": 1
+   },
+   "SG": {
+    "TN": 16,
+    "TP": 59,
+    "FC": 1
+   }
+  },
+  "CBTRN02C|O0|random": {
+   "OO": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 60,
+    "FC": 16
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   }
+  },
+  "CBTRN02C|O0|hypothesis": {
+   "OO": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 60,
+    "FC": 16
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   }
+  },
+  "CBTRN02C|O0|atheris": {
+   "OO": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 60,
+    "FC": 16
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 77,
+    "FC": 16
+   }
+  },
+  "CBTRN02C|O1|random": {
+   "OO": {
+    "TN": 19,
+    "TP": 91,
+    "FC": 2
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 74,
+    "FC": 2
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 91,
+    "FC": 2
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 91,
+    "FC": 2
+   }
+  },
+  "CBTRN02C|O1|hypothesis": {
+   "OO": {
+    "TN": 19,
+    "TP": 92,
+    "FC": 1
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 75,
+    "FC": 1
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 92,
+    "FC": 1
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 92,
+    "FC": 1
+   }
+  },
+  "CBTRN02C|O1|atheris": {
+   "OO": {
+    "TN": 19,
+    "TP": 90,
+    "FC": 3
+   },
+   "GF": {
+    "TN": 19,
+    "IC-defective": 17,
+    "TP": 73,
+    "FC": 3
+   },
+   "ENGINE": {
+    "TN": 19,
+    "TP": 90,
+    "FC": 3
+   },
+   "SG": {
+    "TN": 19,
+    "TP": 90,
+    "FC": 3
+   }
+  }
+ }
+}

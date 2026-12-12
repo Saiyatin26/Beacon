@@ -1,0 +1,162 @@
+{
+ "description": "Round 3: observation coverage = written state fields that the contract compares / written state fields.\n\nThe written fields are measured on the REFERENCE only (no candidate, no defect label): a field of the\npersisted state counts as written if its value changes, or its record is created, in at least one input\nof the recorded suites. A field counts as observed if the contract compares its value, directly or through\nthe copy that the program returns (a generous reading: a returned copy does not prove the write).\nA gate \"observation coverage >= 0.80\" is then applied to the decisions of round3_policies.py. This gate was\nproposed after the results were known, so its effect here is an illustration and not a validation.\nWrites results/round3/observation.json.    Usage: python experiments/round3_observation.py\n",
+ "floor": 0.8,
+ "subjects": {
+  "COACTUPC": {
+   "written": [
+    "ACCOUNT.acct_active_status",
+    "ACCOUNT.acct_cash_credit_limit",
+    "ACCOUNT.acct_credit_limit",
+    "ACCOUNT.acct_curr_bal",
+    "ACCOUNT.acct_expiration_date",
+    "ACCOUNT.acct_group_id",
+    "ACCOUNT.acct_open_date",
+    "ACCOUNT.acct_reissue_date",
+    "CUSTOMER.cust_addr_country_cd",
+    "CUSTOMER.cust_addr_line_1",
+    "CUSTOMER.cust_addr_line_2",
+    "CUSTOMER.cust_addr_line_3",
+    "CUSTOMER.cust_addr_state_cd",
+    "CUSTOMER.cust_addr_zip",
+    "CUSTOMER.cust_dob_yyyy_mm_dd",
+    "CUSTOMER.cust_eft_account_id",
+    "CUSTOMER.cust_fico_credit_score",
+    "CUSTOMER.cust_first_name",
+    "CUSTOMER.cust_govt_issued_id",
+    "CUSTOMER.cust_last_name",
+    "CUSTOMER.cust_middle_name",
+    "CUSTOMER.cust_phone_num_1",
+    "CUSTOMER.cust_phone_num_2",
+    "CUSTOMER.cust_pri_card_holder_ind"
+   ],
+   "narrow": [
+    "ACCOUNT.acct_active_status",
+    "ACCOUNT.acct_cash_credit_limit",
+    "ACCOUNT.acct_credit_limit",
+    "ACCOUNT.acct_curr_bal",
+    "CUSTOMER.cust_last_name"
+   ],
+   "extended": [
+    "ACCOUNT.acct_active_status",
+    "ACCOUNT.acct_cash_credit_limit",
+    "ACCOUNT.acct_credit_limit",
+    "ACCOUNT.acct_curr_bal",
+    "ACCOUNT.acct_expiration_date",
+    "ACCOUNT.acct_group_id",
+    "ACCOUNT.acct_open_date",
+    "ACCOUNT.acct_reissue_date",
+    "CUSTOMER.cust_addr_country_cd",
+    "CUSTOMER.cust_addr_line_1",
+    "CUSTOMER.cust_addr_line_2",
+    "CUSTOMER.cust_addr_line_3",
+    "CUSTOMER.cust_addr_state_cd",
+    "CUSTOMER.cust_addr_zip",
+    "CUSTOMER.cust_dob_yyyy_mm_dd",
+    "CUSTOMER.cust_eft_account_id",
+    "CUSTOMER.cust_fico_credit_score",
+    "CUSTOMER.cust_first_name",
+    "CUSTOMER.cust_govt_issued_id",
+    "CUSTOMER.cust_last_name",
+    "CUSTOMER.cust_middle_name",
+    "CUSTOMER.cust_phone_num_1",
+    "CUSTOMER.cust_phone_num_2",
+    "CUSTOMER.cust_pri_card_holder_ind"
+   ],
+   "observation_coverage": {
+    "narrow": 0.20833333333333334,
+    "extended": 1.0
+   },
+   "narrow_contract_with_gate": {
+    "random": {
+     "certified_defective": 75,
+     "certified_equivalent": 80,
+     "withheld_by_gate": 155
+    },
+    "hypothesis": {
+     "certified_defective": 82,
+     "certified_equivalent": 80,
+     "withheld_by_gate": 162
+    },
+    "atheris": {
+     "certified_defective": 117,
+     "certified_equivalent": 63,
+     "withheld_by_gate": 180
+    },
+    "atheris_tuned": {
+     "certified_defective": 66,
+     "certified_equivalent": 73,
+     "withheld_by_gate": 139
+    }
+   }
+  },
+  "CBTRN02C": {
+   "written": [
+    "ACCOUNT.acct_curr_bal",
+    "ACCOUNT.acct_curr_cyc_credit",
+    "ACCOUNT.acct_curr_cyc_debit",
+    "DALYREJS.description",
+    "DALYREJS.reason",
+    "DALYREJS.tran_id",
+    "TCATBAL.tran_cat_bal",
+    "TCATBAL.trancat_acct_id",
+    "TCATBAL.trancat_cd",
+    "TCATBAL.trancat_type_cd",
+    "TRANSACT.tran_amt",
+    "TRANSACT.tran_card_num",
+    "TRANSACT.tran_cat_cd",
+    "TRANSACT.tran_desc",
+    "TRANSACT.tran_id",
+    "TRANSACT.tran_orig_ts",
+    "TRANSACT.tran_source",
+    "TRANSACT.tran_type_cd"
+   ],
+   "narrow": [
+    "ACCOUNT.acct_curr_bal",
+    "DALYREJS.reason",
+    "DALYREJS.tran_id",
+    "TRANSACT.tran_id"
+   ],
+   "extended": [
+    "ACCOUNT.acct_curr_bal",
+    "ACCOUNT.acct_curr_cyc_credit",
+    "ACCOUNT.acct_curr_cyc_debit",
+    "DALYREJS.description",
+    "DALYREJS.reason",
+    "DALYREJS.tran_id",
+    "TCATBAL.tran_cat_bal",
+    "TCATBAL.trancat_acct_id",
+    "TCATBAL.trancat_cd",
+    "TCATBAL.trancat_type_cd",
+    "TRANSACT.tran_amt",
+    "TRANSACT.tran_card_num",
+    "TRANSACT.tran_cat_cd",
+    "TRANSACT.tran_desc",
+    "TRANSACT.tran_id",
+    "TRANSACT.tran_orig_ts",
+    "TRANSACT.tran_source",
+    "TRANSACT.tran_type_cd"
+   ],
+   "observation_coverage": {
+    "narrow": 0.2222222222222222,
+    "extended": 1.0
+   },
+   "narrow_contract_with_gate": {
+    "random": {
+     "certified_defective": 74,
+     "certified_equivalent": 95,
+     "withheld_by_gate": 169
+    },
+    "hypothesis": {
+     "certified_defective": 82,
+     "certified_equivalent": 95,
+     "withheld_by_gate": 177
+    },
+    "atheris": {
+     "certified_defective": 80,
+     "certified_equivalent": 95,
+     "withheld_by_gate": 175
+    }
+   }
+  }
+ }
+}

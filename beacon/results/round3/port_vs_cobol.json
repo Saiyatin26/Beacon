@@ -1,0 +1,72 @@
+{
+ "description": "Compares the third-party Python port of CBTRN02C (the reference of the second subject) with the real\nCOBOL program on all recorded random and Hypothesis suites and on the label pool.\n\nPORT   the port as published\nFIX1   PORT with the reject-code precedence of the COBOL program (the expiry test also runs after an\n       over-limit result, so code 103 replaces code 102)\nFIX2   FIX1 plus the field sizes of the COBOL program (high-order digits beyond the PICTURE are lost)\nIf FIX2 agrees with COBOL on every input, the two causes explain every difference.\nWrites results/round3/port_vs_cobol.json.    Run on Linux after build.sh (see README of this folder).\n",
+ "counts": {
+  "random": {
+   "inputs": 2500,
+   "not representable": 0,
+   "abend": 0,
+   "PORT O1 differs": 277,
+   "PORT O0 differs": 277,
+   "FIX1 O1 differs": 0,
+   "FIX1 O0 differs": 0,
+   "FIX2 O1 differs": 0,
+   "FIX2 O0 differs": 0
+  },
+  "hypothesis": {
+   "inputs": 2500,
+   "not representable": 0,
+   "abend": 0,
+   "PORT O1 differs": 457,
+   "PORT O0 differs": 455,
+   "FIX1 O1 differs": 27,
+   "FIX1 O0 differs": 25,
+   "FIX2 O1 differs": 0,
+   "FIX2 O0 differs": 0
+  },
+  "label pool": {
+   "inputs": 8000,
+   "not representable": 0,
+   "abend": 0,
+   "PORT O1 differs": 2068,
+   "PORT O0 differs": 1910,
+   "FIX1 O1 differs": 393,
+   "FIX1 O0 differs": 219,
+   "FIX2 O1 differs": 0,
+   "FIX2 O0 differs": 0
+  }
+ },
+ "detection": {
+  "random": {
+   "defects_detected_all_inputs": [
+    91,
+    91,
+    91,
+    91,
+    91
+   ],
+   "defects_detected_where_port_equals_cobol": [
+    90,
+    90,
+    90,
+    90,
+    90
+   ]
+  },
+  "hypothesis": {
+   "defects_detected_all_inputs": [
+    92,
+    92,
+    92,
+    92,
+    92
+   ],
+   "defects_detected_where_port_equals_cobol": [
+    91,
+    91,
+    91,
+    91,
+    91
+   ]
+  }
+ }
+}
