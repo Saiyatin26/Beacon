@@ -31,3 +31,8 @@ Analysis: descriptive. Number of defective translations, how many each evaluator
 O0 and O1, and the causes of the differences, read from the source code.
 
 ## Deviations
+1. The label pool (4,000 boundary and 4,000 Hypothesis inputs) differed slightly between two processes,
+   because Hypothesis also draws constants from the loaded modules. It was therefore frozen in
+   `datasets/test_inputs_subject2/round3_pool.json.gz` and all comparisons were rerun. No label changed.
+2. Text returned by a candidate is padded to its PICTURE width, and reject descriptions are compared
+   without trailing blanks, because the interface leaves this open (decided before the first evaluation).

@@ -1,0 +1,325 @@
+{
+ "description": "Verdicts for the translations: output-only testing, the BEACON engine and simple gates.\nReads results/llm_translation/raw.json, writes results/llm_translation/summary.json (no executions).",
+ "rule_coverage": {
+  "random|12345": 1.0,
+  "random|12346": 1.0,
+  "random|12347": 1.0,
+  "random|12348": 1.0,
+  "random|12349": 1.0,
+  "hypothesis|12345": 1.0,
+  "hypothesis|12346": 1.0,
+  "hypothesis|12347": 1.0,
+  "hypothesis|12348": 1.0,
+  "hypothesis|12349": 1.0
+ },
+ "candidates": {
+  "gemini-3.5-flash-lite_run1": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash-lite_run2": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash-lite_run3": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash-lite_run4": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash-lite_run5": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash_run1": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash_run2": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash_run3": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash_run4": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "gemini-3.5-flash_run5": {
+   "label": "DEFECTIVE",
+   "only_field_size": true,
+   "pool_differences": {
+    "narrow": 218,
+    "extended": 392
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 5,
+    "engine": 5,
+    "simple_gates": 5
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  },
+  "third_party_port": {
+   "label": "DEFECTIVE",
+   "only_field_size": false,
+   "pool_differences": {
+    "narrow": 1929,
+    "extended": 2087
+   },
+   "random|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "random|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|narrow|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   },
+   "hypothesis|extended|certified_of_5_seeds": {
+    "output_only": 0,
+    "engine": 0,
+    "simple_gates": 0
+   }
+  }
+ }
+}

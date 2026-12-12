@@ -11,6 +11,7 @@ Writes results/round3/port_vs_cobol.json.    Run on Linux after build.sh (see RE
 from __future__ import annotations
 
 import collections
+import gzip
 import json
 import sys
 import types
@@ -51,7 +52,11 @@ def suites():
     for g in ("random", "hypothesis"):
         for s in H.SEEDS:
             yield g, s, json.loads((H.INPUTS_DIR / g / f"seed_{s}.json").read_text(encoding="utf-8"))["inputs"]
-    yield "label pool", 777777, label_pool(4000, 4000)
+    # Hypothesis also draws constants from the modules that are loaded, so the pool is frozen in a file
+    f = H.INPUTS_DIR / "round3_pool.json.gz"
+    if not f.exists():
+        f.write_bytes(gzip.compress(json.dumps(label_pool(4000, 4000), separators=(",", ":")).encode(), mtime=0))
+    yield "label pool", 777777, json.loads(gzip.decompress(f.read_bytes()))
 
 
 def main() -> None:

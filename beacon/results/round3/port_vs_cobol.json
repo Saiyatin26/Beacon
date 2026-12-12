@@ -27,10 +27,10 @@
    "inputs": 8000,
    "not representable": 0,
    "abend": 0,
-   "PORT O1 differs": 2068,
-   "PORT O0 differs": 1910,
-   "FIX1 O1 differs": 393,
-   "FIX1 O0 differs": 219,
+   "PORT O1 differs": 2087,
+   "PORT O0 differs": 1929,
+   "FIX1 O1 differs": 392,
+   "FIX1 O0 differs": 218,
    "FIX2 O1 differs": 0,
    "FIX2 O0 differs": 0
   }

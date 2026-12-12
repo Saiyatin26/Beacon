@@ -1,0 +1,46 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "run": 4,
+ "temperature": 1.0,
+ "prompt_sha256": "790b91e931afa9d265f0be9cfb3f270e4aaa57dfcd38b4bd51d108e9cd4a7d79",
+ "requested_utc": "2026-12-12T15:34:42.652593+00:00",
+ "latency_seconds": 4.6,
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "```python\nfrom datetime import datetime\nfrom decimal import Decimal\n\ndef run_batch(accounts, xrefs, tcatbals, transactions):\n    # Index accounts by ACCT_ID for quick random access\n    # accounts schema: ACCT_ID int, ACTIVE_STATUS str, CURR_BAL, CREDIT_LIMIT, CYC_CREDIT, CYC_DEBIT Decimal, EXPIRATION_DATE str\n    # Plus other fields needed for ACCOUNT-RECORD structure representation if updated/rewritten\n    # We maintain accounts as a dict for processing, then convert back to list.\n    acc_map = {}\n    for acc in accounts:\n        # We need to preserve all original fields from the input dict\n        acc_map[acc[\"ACCT_ID\"]] = dict(acc)\n\n    # Index xrefs by CARD_NUM\n    xref_map = {}\n    for xr in xrefs:\n        xref_map[xr[\"CARD_NUM\"]] = xr\n\n    # Index tcatbals by (ACCT_ID, TYPE_CD, CAT_CD)\n    tcat_map = {}\n    for tb in tcatbals:\n        key = (tb[\"ACCT_ID\"], tb[\"TYPE_CD\"], tb[\"CAT_CD\"])\n        tcat_map[key] = dict(tb)\n\n    posted = []\n    rejects = []\n    transaction_count = 0\n    reject_count = 0\n\n    # Helper for current timestamp matching COBOL FUNCTION CURRENT-DATE\n    def get_db2_timestamp():\n        now = datetime.now()\n        # Format: EEEE-MM-DD-UU.MM.SS.HH0000 -> YYYY-MM-DD-HH.MM.SS.mm0000\n        return f\"{now.year:04d}-{now.month:02d}-{now.day:02d}-{now.hour:02d}.{now.minute:02d}.{now.second:02d}.{now.microsecond // 10000:02d}0000\"\n\n    for tx in transactions:\n        transaction_count += 1\n        fail_reason = 0\n        fail_desc = \" \" * 76\n\n        card_num = tx.get(\"CARD_NUM\", \"\")\n        # 1500-A-LOOKUP-XREF\n        xref = xref_map.get(card_num)\n        if not xref:\n            fail_reason = 100\n            fail_desc = \"INVALID CARD NUMBER FOUND\".ljust(76)\n        else:\n            acct_id = xref[\"ACCT_ID\"]\n            acc = acc_map.get(acct_id)\n            if not acc:\n                fail_reason = 101\n                fail_desc = \"ACCOUNT RECORD NOT FOUND\".ljust(76)\n            else:\n                # 1500-B-LOOKUP-ACCT\n                curr_cyc_credit = acc.get(\"CYC_CREDIT\", Decimal(\"0.00\"))\n                curr_cyc_debit = acc.get(\"CYC_DEBIT\", Decimal(\"0.00\"))\n                amt = tx.get(\"AMT\", Decimal(\"0.00\"))\n                \n                ws_temp_bal = curr_cyc_credit - curr_cyc_debit + amt\n                credit_limit = acc.get(\"CREDIT_LIMIT\", Decimal(\"0.00\"))\n\n                if credit_limit >= ws_temp_bal:\n                    pass\n                else:\n                    fail_reason = 102\n                    fail_desc = \"OVERLIMIT TRANSACTION\".ljust(76)\n\n                exp_date = acc.get(\"EXPIRATION_DATE\", \"\")\n                orig_ts = tx.get(\"ORIG_TS\", \"\")\n                orig_date_part = orig_ts[:10] if len(orig_ts) >= 10 else \"\"\n\n                if exp_date >= orig_date_part:\n                    pass\n                else:\n                    fail_reason = 103\n                    fail_desc = \"TRANSACTION RECEIVED AFTER ACCT EXPIRATION\".ljust(76)\n\n        if fail_reason == 0:\n            # Post transaction\n            proc_ts = get_db2_timestamp()\n            posted_record = {\n                \"TRAN_ID\": tx.get(\"TRAN_ID\"),\n                \"TYPE_CD\": tx.get(\"TYPE_CD\"),\n                \"CAT_CD\": tx.get(\"CAT_CD\"),\n                \"SOURCE\": tx.get(\"SOURCE\"),\n                \"DESC\": tx.get(\"DESC\"),\n                \"AMT\": tx.get(\"AMT\"),\n                \"MERCHANT_ID\": tx.get(\"MERCHANT_ID\", 0),\n                \"MERCHANT_NAME\": tx.get(\"MERCHANT_NAME\", \"\"),\n                \"MERCHANT_CITY\": tx.get(\"MERCHANT_CITY\", \"\"),\n                \"MERCHANT_ZIP\": tx.get(\"MERCHANT_ZIP\", \"\"),\n                \"CARD_NUM\": tx.get(\"CARD_NUM\"),\n                \"ORIG_TS\": tx.get(\"ORIG_TS\"),\n                \"PROC_TS\": proc_ts,\n            }\n            posted.append(posted_record)\n\n            # 2700-UPDATE-TCATBAL\n            tcat_key = (acct_id, tx.get(\"TYPE_CD\"), tx.get(\"CAT_CD\"))\n            tcat_rec = tcat_map.get(tcat_key)\n            if not tcat_rec:\n                # Create\n                tcat_rec = {\n                    \"ACCT_ID\": acct_id,\n                    \"TYPE_CD\": tx.get(\"TYPE_CD\"),\n                    \"CAT_CD\": tx.get(\"CAT_CD\"),\n                    \"BAL\": amt\n                }\n                tcat_map[tcat_key] = tcat_rec\n            else:\n                # Update\n                tcat_rec[\"BAL\"] = tcat_rec.get(\"BAL\", Decimal(\"0.00\")) + amt\n\n            # 2800-UPDATE-ACCOUNT-REC\n            acc[\"CURR_BAL\"] = acc.get(\"CURR_BAL\", Decimal(\"0.00\")) + amt\n            if amt >= 0:\n                acc[\"CYC_CREDIT\"] = acc.get(\"CYC_CREDIT\", Decimal(\"0.00\")) + amt\n            else:\n                acc[\"CYC_DEBIT\"] = acc.get(\"CYC_DEBIT\", Decimal(\"0.00\")) + amt\n        else:\n            reject_count += 1\n            reject_record = {\n                \"TRAN_ID\": tx.get(\"TRAN_ID\"),\n                \"REASON\": fail_reason,\n                \"DESCRIPTION\": fail_desc.strip()\n            }\n            rejects.append(reject_record)\n\n    return_code = 4 if reject_count > 0 else 0\n\n    # Reconstruct final lists\n    final_accounts = list(acc_map.values())\n    final_tcatbals = list(tcat_map.values())\n\n    return {\n        \"accounts\": final_accounts,\n        \"tcatbals\": final_tcatbals,\n        \"posted\": posted,\n        \"rejects\": rejects,\n        \"transaction_count\": transaction_count,\n        \"reject_count\": reject_count,\n        \"return_code\": return_code\n    }\n```",
+       "thoughtSignature": "EqQBCqEBAVjVB3tdF4IQ7tbubXHiNz4TOdAcLpVoNzzuPK2TuW85vubWYwZW7/JW0rEKqUqv8u51nC8W4bxnNzGciLZq0J7ou1PsGFPZzUU3RKiIbYTW52LqJHQYWsGmpdpXj9bhhPnIEqHybeTd8BjUGeJpvxnYjOoDvFJzhK5WYslvCVaO9V9be3Qvj71EFZyA59ScKDxj8pLeFVg6sY8gD8sNqUA="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 11074,
+   "candidatesTokenCount": 1690,
+   "totalTokenCount": 12764,
+   "cachedContentTokenCount": 8168,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 11074
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8168
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "jmkda7iLMcnvz7sPtquL8Qg"
+ }
+}
