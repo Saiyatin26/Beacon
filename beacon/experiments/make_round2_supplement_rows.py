@@ -1,4 +1,4 @@
-"""Writes the LaTeX rows of Supplementary Tables H.1 (tuned Atheris, B3-T) and H.2
+"""Writes the LaTeX rows of Supplementary Tables S-G.1 (tuned Atheris, B3-T) and S-G.2
 (second subject CBTRN02C), per seed, from the round-2 summary files.
 
     python experiments/make_round2_supplement_rows.py

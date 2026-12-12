@@ -1,4 +1,4 @@
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 1 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -199,7 +199,7 @@
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUTLDWY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUTLDWY.CPY"
 
 
 
@@ -289,7 +289,7 @@
 
 
 
-#line 200 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 200 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  05 WS-DATACHANGED-FLAG PIC X(1).
@@ -722,7 +722,7 @@
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CVCRD01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CVCRD01Y.CPY"
  01 CC-WORK-AREAS.
  05 CC-WORK-AREA.
  10 CCARD-AID PIC X(5).
@@ -769,14 +769,14 @@
 
 
 
-#line 631 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 631 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSLKPCDY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSLKPCDY.CPY"
 
 
 
@@ -2095,7 +2095,7 @@
 
 
 
-#line 636 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 636 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -2155,7 +2155,7 @@
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/COTTL01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/COTTL01Y.CPY"
 
 
 
@@ -2183,12 +2183,12 @@
 
 
 
-#line 694 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 694 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy-bms/COACTUP.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy-bms/COACTUP.CPY"
 
 
 
@@ -2857,12 +2857,12 @@
  02 FKEY12H PICTURE X.
  02 FKEY12V PICTURE X.
  02 FKEY12O PIC X(10).
-#line 697 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 697 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSDAT01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSDAT01Y.CPY"
 
 
 
@@ -2921,12 +2921,12 @@
 
 
 
-#line 700 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 700 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSMSG01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSMSG01Y.CPY"
 
 
 
@@ -2951,12 +2951,12 @@
 
 
 
-#line 703 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 703 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSMSG02Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSMSG02Y.CPY"
 
 
 
@@ -2992,12 +2992,12 @@
 
 
 
-#line 706 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 706 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUSR01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUSR01Y.CPY"
 
 
 
@@ -3024,14 +3024,14 @@
 
 
 
-#line 709 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 709 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CVACT01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CVACT01Y.CPY"
 
 
 
@@ -3052,12 +3052,12 @@
 
 
 
-#line 714 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 714 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CVACT03Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CVACT03Y.CPY"
 
 
 
@@ -3069,12 +3069,12 @@
 
 
 
-#line 717 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 717 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CVCUS01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CVCUS01Y.CPY"
 
 
 
@@ -3101,13 +3101,13 @@
 
 
 
-#line 720 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 720 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
 
  
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/COCOM01Y.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/COCOM01Y.CPY"
 
 
 
@@ -3155,7 +3155,7 @@
 
 
 
-#line 724 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 724 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  01 WS-THIS-PROGCOMMAREA.
@@ -5743,7 +5743,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5774,7 +5774,7 @@
 
 
 
-#line 3310 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3310 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5782,7 +5782,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5813,7 +5813,7 @@
 
 
 
-#line 3316 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3316 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5821,7 +5821,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5852,7 +5852,7 @@
 
 
 
-#line 3322 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3322 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5860,7 +5860,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5891,7 +5891,7 @@
 
 
 
-#line 3328 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3328 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5899,7 +5899,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5930,7 +5930,7 @@
 
 
 
-#line 3334 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3334 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5938,7 +5938,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -5969,7 +5969,7 @@
 
 
 
-#line 3340 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3340 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -5977,7 +5977,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6008,7 +6008,7 @@
 
 
 
-#line 3346 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3346 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6016,7 +6016,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6047,7 +6047,7 @@
 
 
 
-#line 3352 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3352 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6055,7 +6055,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6086,7 +6086,7 @@
 
 
 
-#line 3358 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3358 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6094,7 +6094,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6125,7 +6125,7 @@
 
 
 
-#line 3364 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3364 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6133,7 +6133,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6164,7 +6164,7 @@
 
 
 
-#line 3370 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3370 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6172,7 +6172,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6203,7 +6203,7 @@
 
 
 
-#line 3376 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3376 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6211,7 +6211,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6242,7 +6242,7 @@
 
 
 
-#line 3382 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3382 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6250,7 +6250,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6281,7 +6281,7 @@
 
 
 
-#line 3388 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3388 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6289,7 +6289,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6320,7 +6320,7 @@
 
 
 
-#line 3394 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3394 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6328,7 +6328,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6359,7 +6359,7 @@
 
 
 
-#line 3400 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3400 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6367,7 +6367,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6398,7 +6398,7 @@
 
 
 
-#line 3406 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3406 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6406,7 +6406,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6437,7 +6437,7 @@
 
 
 
-#line 3412 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3412 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6445,7 +6445,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6476,7 +6476,7 @@
 
 
 
-#line 3418 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3418 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6484,7 +6484,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6515,7 +6515,7 @@
 
 
 
-#line 3424 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3424 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6523,7 +6523,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6554,7 +6554,7 @@
 
 
 
-#line 3430 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3430 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6562,7 +6562,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6593,7 +6593,7 @@
 
 
 
-#line 3436 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3436 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6601,7 +6601,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6632,7 +6632,7 @@
 
 
 
-#line 3442 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3442 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6640,7 +6640,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6671,7 +6671,7 @@
 
 
 
-#line 3448 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3448 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6679,7 +6679,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6710,7 +6710,7 @@
 
 
 
-#line 3454 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3454 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6718,7 +6718,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6749,7 +6749,7 @@
 
 
 
-#line 3460 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3460 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6757,7 +6757,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6788,7 +6788,7 @@
 
 
 
-#line 3466 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3466 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6796,7 +6796,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6827,7 +6827,7 @@
 
 
 
-#line 3472 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3472 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6835,7 +6835,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6866,7 +6866,7 @@
 
 
 
-#line 3478 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3478 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6874,7 +6874,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6905,7 +6905,7 @@
 
 
 
-#line 3484 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3484 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6913,7 +6913,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6944,7 +6944,7 @@
 
 
 
-#line 3490 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3490 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6952,7 +6952,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -6983,7 +6983,7 @@
 
 
 
-#line 3496 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3496 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -6991,7 +6991,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7022,14 +7022,14 @@
 
 
 
-#line 3502 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3502 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7060,7 +7060,7 @@
 
 
 
-#line 3507 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3507 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -7068,7 +7068,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7099,7 +7099,7 @@
 
 
 
-#line 3513 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3513 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -7107,7 +7107,7 @@
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7138,14 +7138,14 @@
 
 
 
-#line 3519 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3519 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7176,14 +7176,14 @@
 
 
 
-#line 3524 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3524 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7214,14 +7214,14 @@
 
 
 
-#line 3529 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3529 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
  
 
 
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSETATY.CPY"
 
 
 
@@ -7252,7 +7252,7 @@
 
 
 
-#line 3534 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 3534 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
  .
  3300-SETUP-SCREEN-ATTRS-EXIT.
@@ -8014,7 +8014,7 @@
 
  
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSTRPFY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSSTRPFY.CPY"
 
 
 
@@ -8100,7 +8100,7 @@
 
 
 
-#line 4294 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 4294 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 
@@ -8128,7 +8128,7 @@
 
  
 
-#line 1 "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUTLDPY.CPY"
+#line 1 "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy/CSUTLDPY.CPY"
 
 
 
@@ -8504,7 +8504,7 @@
 
 
 
-#line 4320 "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
+#line 4320 "/path/to/Beacon/Beacon/beacon/scratch_coactupc_runner.cbl"
 
 
 

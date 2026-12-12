@@ -193,7 +193,7 @@ if __name__ == "__main__":
     # Label validation: large-volume runs on controls and DEF_TX_09 under O1.
     import json
     from generate_extended_suites import label_pool_path
-    big_hyp = json.loads(label_pool_path().read_text(encoding="utf-8"))["inputs"]  # frozen 20,000-input pool
+    big_hyp = C.read_json(label_pool_path())["inputs"]  # frozen 20,000-input pool
     rng = random.Random(424242)
     big_rand = [generate_random_valid_input(rng) for _ in range(10_000)]
     validation = {}

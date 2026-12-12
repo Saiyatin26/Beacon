@@ -122,17 +122,17 @@ every generated file.
 | Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
 | Table 9: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
 | Table 10: output-only vs BEACON on identical suites (with McNemar) | `results/revision/summary/table11_rows.tex` |
-| Supplementary Table I.11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
-| Supplementary Table G.1: per-seed results | `results/revision/summary/tableS_per_seed_rows.tex` |
+| Supplementary Table S-H.11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
+| Supplementary Table S-E.1: per-seed results | `results/revision/summary/tableS_per_seed_rows.tex` |
 | BEACON insufficient-coverage reasons (all G5 on Atheris suites) | `revision_summary.json` → `beacon_insufficient_coverage_reasons` |
 | All numbers quoted in the text | `results/revision/summary/revision_summary.json` |
-| Figure 3 and Supplementary Figure I.2 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
+| Figure 3 and Supplementary Figure S-H.2 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
 | Table 11: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
 | Table 12: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
-| Supplementary Table I.7: setup of the two subjects | `experiments/subject2/candidates/manifest.json`, `candidates/controls_manifest.json`, `experiments/subject2/ground_truth.json` |
+| Supplementary Table S-H.7: setup of the two subjects | `experiments/subject2/candidates/manifest.json`, `candidates/controls_manifest.json`, `experiments/subject2/ground_truth.json` |
 | Table 13: CBTRN02C results | `results/subject2/summary/subject2_summary.json` |
-| Table 14 and Supplementary Table H.3: LLM rule extraction (RQ6) | `results/llm_rules/summary.json` (per rule: `rules_evaluated.json`) |
-| Supplementary Tables H.1 and H.2: per-seed B3-T and CBTRN02C | `results/revision/summary/tableS_tuned_rows.tex`, `results/subject2/summary/tableS_subject2_rows.tex` |
+| Table 14 and Supplementary Table S-G.3: LLM rule extraction (RQ6) | `results/llm_rules/summary.json` (per rule: `rules_evaluated.json`) |
+| Supplementary Tables S-G.1 and S-G.2: per-seed B3-T and CBTRN02C | `results/revision/summary/tableS_tuned_rows.tex`, `results/subject2/summary/tableS_subject2_rows.tex` |
 
 The file names `table10_rows.tex` and `table11_rows.tex` follow the numbering in the
 revision plan. In the compiled manuscript these tables are Tables 9 and 10.

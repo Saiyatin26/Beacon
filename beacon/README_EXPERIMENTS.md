@@ -1,6 +1,6 @@
 # BEACON Experimental Reproduction Package
 
-This package contains the complete, automated experimental harness reproducing all empirical findings requested for the BEACON research paper (Reviewer Comments 1–5).
+This package contains the complete, automated experimental harness reproducing all empirical findings requested for the BEACON research paper (Reviewer Comments 1â€“5).
 
 ## Directory Structure
 ```

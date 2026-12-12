@@ -1,6 +1,8 @@
 # BEACON — Behavioral Equivalence Certification Framework
 
-Database Management Systems Project — Team: Sai, Yatin, Navaneeth
+Replication package for the manuscript "BEACON: Evidence-calibrated behavioral equivalence certification for AI-assisted legacy modernization".
+
+**To reproduce the paper's results, start with [README_REVISION.md](README_REVISION.md)**: environment, commands, expected outputs, and a map from each table and figure to its result file. `README_EXPERIMENTS.md` covers the first-round experiments.
 
 BEACON is a verification layer for assessing whether modernized code preserves legacy behavior. It
 supports established oracle-driven workflows and a Full BEACON EDABC workflow that extracts

@@ -294,7 +294,7 @@ with open(SCALING_DIR / "scaling_curves.json", "w") as f:
 print("Written results/05_scaling/scaling_curves.json")
 
 # --- 4. Document Second Benchmark in table25_independent_benchmark.json ---
-masquerade_path = Path("c:/Users/Navaneeth Motamarry/masquerade-cobol")
+masquerade_path = Path("/path/to/masquerade-cobol")
 masquerade_exists = masquerade_path.exists()
 masquerade_commit = ""
 if masquerade_exists:

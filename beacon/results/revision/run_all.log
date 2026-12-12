@@ -1045,7 +1045,7 @@ DEF_TX_09 {'random': 0.0, 'hypothesis': 0.0, 'atheris': 0.0} no observable diffe
 --- analyze_revision.py finished in 3.2s
 
 === make_revision_figures.py  ===
-figures written to /home/yatin/beacon_run/figures/revision
+figures written to /home/user/beacon_run/figures/revision
 --- make_revision_figures.py finished in 2.9s
 
 Manifest: 435 files hashed -> results/revision/MANIFEST.json

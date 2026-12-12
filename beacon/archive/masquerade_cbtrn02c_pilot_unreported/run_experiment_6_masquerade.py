@@ -19,7 +19,7 @@ import time
 from typing import Any, Callable
 
 sys.path.insert(0, ".")
-MASQUERADE_PATH = Path("c:/Users/Navaneeth Motamarry/masquerade-cobol/pipeline")
+MASQUERADE_PATH = Path("/path/to/masquerade-cobol/pipeline")
 if str(MASQUERADE_PATH) not in sys.path:
     sys.path.insert(0, str(MASQUERADE_PATH))
 

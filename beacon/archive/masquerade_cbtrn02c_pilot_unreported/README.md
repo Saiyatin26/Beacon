@@ -1,6 +1,6 @@
 # Unreported exploratory pilot: Masquerade CBTRN02C
 
-This folder preserves, unchanged, an exploratory pilot that applied BEACON to the
+This folder preserves (with machine-specific home paths replaced by `/path/to`) an exploratory pilot that applied BEACON to the
 CardDemo batch program CBTRN02C using the Python reimplementation in
 masquerade-cobol (https://github.com/billybillymc/masquerade-cobol, commit 685c484).
 

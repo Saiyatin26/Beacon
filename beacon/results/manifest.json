@@ -1,250 +1,222 @@
 {
   "project": "BEACON Research Evaluation",
   "generated_at": "2026-10-28T08:15:11Z",
-  "total_artifacts": 35,
+  "total_artifacts": 31,
   "artifacts": [
     {
       "path": "results/00_audit.md",
-      "size_bytes": 7473,
-      "sha256": "aeadb36062f9c853ef68c4c1b328751a3f0310e12f72ec0bbba79aa9015033ee",
+      "size_bytes": 7362,
+      "sha256": "d8b168283f0b8e542c11f0e06aadbb6fb1055d0c6e6f957f0eaaffbd1341b71b",
       "generating_command": "Internal Audit of Table XVII (Step Zero)",
       "status": "verified"
     },
     {
       "path": "results/environment.json",
-      "size_bytes": 1098,
-      "sha256": "1078627de0a621408835bf1efffb77bd7eb155589de89b73b52248f10a9fec89",
+      "size_bytes": 1047,
+      "sha256": "dcfd381f8719c70aacc51d49ac8bd9820d668b35fe98017c9f1ba9a80cefc3e7",
       "generating_command": "python -c '...environment collection...'",
       "status": "verified"
     },
     {
       "path": "results/deviations.md",
-      "size_bytes": 2278,
-      "sha256": "a80cdf24341e6230fc620b10565c4d5bb2e9e89b2e89fc854d7047bc62764075",
+      "size_bytes": 2245,
+      "sha256": "affa9b523da109d380b05429fa69261a83ce531407af1346970b2fad212eec99",
       "generating_command": "Protocol Specification & Deviations Log",
       "status": "verified"
     },
     {
       "path": "results/ground_truth.json",
-      "size_bytes": 64976,
-      "sha256": "cb40550923c4575be449cff82ef20fe07dd7337300ba9af2b03c9f623d908410",
+      "size_bytes": 63745,
+      "sha256": "c8f6de9295a4e564d68dc559cf0c54d16f683c03af3c7e0b48ddb81cdbaba94c",
       "generating_command": "python experiments/run_benchmark_prep.py",
       "status": "verified"
     },
     {
       "path": "results/reference_suite.json",
-      "size_bytes": 7324,
-      "sha256": "6e5c5cecf7f98ef2fe896ba66fdc571d158019dacf608a389d46b7f603920b3a",
+      "size_bytes": 7060,
+      "sha256": "e5949a5f27a42f7396ce5c01001e1ba8ee3855e22380ed362c5d9d57c0f27e21",
       "generating_command": "python experiments/run_benchmark_prep.py",
       "status": "verified"
     },
     {
       "path": "results/review_sheet.csv",
-      "size_bytes": 23010,
-      "sha256": "aaba18361a70e4a0c25b2f4e7af75d2339cd4134b075f1264e6212b442225c90",
+      "size_bytes": 22933,
+      "sha256": "61f959502f650e35554000d0cae01cedc945095dc7ed0c35b443a15e1dc01d91",
       "generating_command": "python experiments/run_benchmark_prep.py",
       "status": "verified"
     },
     {
       "path": "results/01_benchmark/table13_benchmark_profile.json",
-      "size_bytes": 3199,
-      "sha256": "abda6e905aa6535c7395f426eac8afc857294b64742cdd8197d8b117dea31d1c",
+      "size_bytes": 3106,
+      "sha256": "68007bc14f5fef951cf08c92c8f78a7fb3e64a3885694a0e4f8c2d649998f631",
       "generating_command": "python experiments/run_benchmark_prep.py",
       "status": "verified"
     },
     {
       "path": "results/01_benchmark/table14_case_results.json",
-      "size_bytes": 179322,
-      "sha256": "ac4cf369f05ef8a032ba9c8cd950c4397b346283e94c0470855e7c50a0705589",
+      "size_bytes": 173983,
+      "sha256": "7c14c71f8a3a93b81fffffb105df59a19a372ca074d74065b71c3b1dc1d41c9c",
       "generating_command": "python experiments/run_experiment_1_benchmark.py",
       "status": "verified"
     },
     {
       "path": "results/01_benchmark/table15_confusion.json",
-      "size_bytes": 2840,
-      "sha256": "ab3353eb9e21f026c39c77975ec80ee0b0e8040f8e1dffa351bfda6ce0a3ac90",
+      "size_bytes": 2732,
+      "sha256": "df915a7c8e2c3173d9b357a6cccc06a876849d8c706e183685e65125606ae4d5",
       "generating_command": "python experiments/run_experiment_1_benchmark.py",
       "status": "verified"
     },
     {
       "path": "results/01_benchmark/table17_by_category.json",
-      "size_bytes": 3435,
-      "sha256": "b9cba324599f8c6be7387484287d4268ca710482e176ee98cf4ef47fe8b6e65f",
+      "size_bytes": 3314,
+      "sha256": "f5b7ae8258b56069a9fc236358d0f366175098f7d27c56c5139fa85b2abeb563",
       "generating_command": "python experiments/run_experiment_1_benchmark.py",
       "status": "verified"
     },
     {
       "path": "results/01_benchmark/representative_cases.json",
-      "size_bytes": 17525,
-      "sha256": "9639245024cffb9418750b501e9e4409011f6bd96af936eaab8d52713e02c90a",
+      "size_bytes": 16989,
+      "sha256": "9628798ba258e801dd078fe37570feceb731a3970a93cfb9bd20bc66be4a3a25",
       "generating_command": "python experiments/run_experiment_1_benchmark.py",
       "status": "verified"
     },
     {
       "path": "results/02_baselines/table16_method_comparison.json",
-      "size_bytes": 23811,
-      "sha256": "716a52beaf7ade9b256d0313912b2a8c2e492900156b0e6188a5c581271af054",
+      "size_bytes": 23035,
+      "sha256": "b62bbd85a28d7f83e58f06dba94483b9c7ab23b70aa7bdc5d5e5ce992f2fc7b4",
       "generating_command": "python experiments/run_experiment_2_baselines.py",
       "status": "verified"
     },
     {
       "path": "results/02_baselines/per_case_by_method.json",
-      "size_bytes": 65926,
-      "sha256": "9c6c4ed0640658ba30f3d7c83685ccf3a4e13086430fd3fbcfcc4b27fc072e0c",
+      "size_bytes": 63949,
+      "sha256": "dc2630a49989672a2a4fda3a44064727ae3de50232f9cc98ebe66497284a135b",
       "generating_command": "python experiments/run_experiment_2_baselines.py",
       "status": "verified"
     },
     {
       "path": "results/02_baselines/02_summary.md",
-      "size_bytes": 2834,
-      "sha256": "bfb1a70003f5dbb532af5fc93d0eb14fdd52d8be90a3850cbfb613ff9a2646c8",
+      "size_bytes": 2797,
+      "sha256": "91367068bf60ad02a8cd918cb871729b4255304654e915615c32a8313cafc7a6",
       "generating_command": "python experiments/run_experiment_2_baselines.py",
       "status": "verified"
     },
     {
       "path": "results/03_sufficiency/definition.md",
-      "size_bytes": 3854,
-      "sha256": "4d4d966f33d125ecae27cba6a9981c0335abc8dd52b3b874f62c912b676a729e",
+      "size_bytes": 3794,
+      "sha256": "259f5094bd236809923b01c9fac447cc8c572e30d9d7fe7190afa036ac7f4997",
       "generating_command": "Formal Mathematical Definitions (Section 4)",
       "status": "verified"
     },
     {
       "path": "results/03_sufficiency/table18_sufficiency_by_coverage.json",
-      "size_bytes": 43271,
-      "sha256": "ac22fddb3b9cec7390f5aca1d6563274fe35504ed5f2a9facaa73c19693750cc",
+      "size_bytes": 41683,
+      "sha256": "f6eb8d45f099cb8043d7079ab14148bfc41719487f4aa939a94b469dbd3170ae",
       "generating_command": "python experiments/run_experiment_3_sufficiency.py",
       "status": "verified"
     },
     {
       "path": "results/03_sufficiency/table19_verdict_transitions.json",
-      "size_bytes": 1540,
-      "sha256": "758e3fd0c7c30942d734e935cd5a26c9d6e41c7ddf78eef5bcf65b8058a53866",
+      "size_bytes": 1483,
+      "sha256": "647f057ad0b8fc92a3a148b514e9618a6078cc24adef49245b2bf08b6d18ff64",
       "generating_command": "python experiments/run_experiment_3_sufficiency.py",
       "status": "verified"
     },
     {
       "path": "results/03_sufficiency/curves.json",
-      "size_bytes": 5246,
-      "sha256": "46912171c76a1196dc9111c5307a089bda68ae2e990bc9039c0d0181667349c9",
+      "size_bytes": 4951,
+      "sha256": "6042e2af5acb15b126d48c161e0fc7411e8b355d9d7de44543df0109272aa5e2",
       "generating_command": "python experiments/run_experiment_3_sufficiency.py",
       "status": "verified"
     },
     {
       "path": "results/03_sufficiency/examples.json",
-      "size_bytes": 7488,
-      "sha256": "50b685f9eb33c1dce6d692c1814e5165b1dbd5518db005805f889b68540f7799",
+      "size_bytes": 7276,
+      "sha256": "4da5c91d5115a1a75d77a8d3cd5d2a776d4a101554bc60af9d717d90ae13a1ac",
       "generating_command": "python experiments/run_experiment_3_sufficiency.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/table20_ablation.json",
-      "size_bytes": 4756,
-      "sha256": "ee7116c1a762c3f0d07ad6c8c24e78420486fb7503ef330452a4027eba7af384",
+      "size_bytes": 4592,
+      "sha256": "a0b03c69ea1b83a8bc4f06a8fd9b8696df492c3c9259abd1d3e143d38b734487",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/table21_weight_sensitivity.json",
-      "size_bytes": 43597,
-      "sha256": "354b04d633ecc1825711e6a14f3b6d4c113ae5df415321be6c5b512dc782b282",
+      "size_bytes": 42124,
+      "sha256": "087e5af27b11ac82624fdead94eece7cfe493220c4bdec7f062cdf080c9c8419",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/table22_integrity_tampering.json",
-      "size_bytes": 4000,
-      "sha256": "177af53bfe7f60eda0e0f8c285a7811ac5474972649e76bd3773331aaa18e15a",
+      "size_bytes": 3910,
+      "sha256": "db51b4ebe4f0544939e7d3acb263092d9e0d8a2b3c1696403d4fa932f93718f1",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/weight_vs_error.json",
-      "size_bytes": 43278,
-      "sha256": "6e81c8eca14fa4e6a02026c96579f7efb17c26b6623852fe66682a6090867040",
+      "size_bytes": 41815,
+      "sha256": "ca0e961c5bfa49eaef054c05c1f52064eb3ff94beb931ae15601fb173f229859",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/weight_flip_cases.json",
-      "size_bytes": 48,
-      "sha256": "25c6d87afc93e9ad66ed2333b69f6d7ec528f974afddc462e5b33bf9a7bf1064",
+      "size_bytes": 45,
+      "sha256": "24527f88cef2da1b2bca68b0192167a10063e05109645de9ddb9da30a946d286",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/ablation_transitions.json",
-      "size_bytes": 52,
-      "sha256": "3cb93ba4a154b816cf873cfdeb4da4c5191d7cccbe4cd2bf05612b6bea284cce",
+      "size_bytes": 49,
+      "sha256": "76e3ac0ee1442bc03a82ba56a9a64d3aa3dc668850af7c8297f1d6f39ea591ac",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/04_ablation/ablation_examples.json",
-      "size_bytes": 42,
-      "sha256": "103524ef6432794f1a1fbcba7d21d1c18e9e602ffaa72c86f9dfee3e83239393",
+      "size_bytes": 39,
+      "sha256": "85f93c6893f575dcb4cf2d474208970eff3a96c422bb4d459266a5fb87d0503f",
       "generating_command": "python experiments/run_experiment_4_ablation.py",
       "status": "verified"
     },
     {
       "path": "results/05_scaling/table23_scaling.json",
-      "size_bytes": 2248,
-      "sha256": "60d11dba927596e684c09bf8bcdb54c34c98736fd5c0a0b62e93aee556bfbae4",
+      "size_bytes": 2184,
+      "sha256": "badc946f21b42dcb5f43e823eb6729d1bb52cb958434b30281f2ec601b8ff666",
       "generating_command": "python experiments/run_experiment_5_scaling.py",
       "status": "verified"
     },
     {
       "path": "results/05_scaling/table24_stage_breakdown.json",
-      "size_bytes": 3243,
-      "sha256": "d4bd7f6ab5b9dc154ca44245187826b61cc999351041822e5b27cb7514f0a249",
+      "size_bytes": 3145,
+      "sha256": "a453c9c9c4c0b0ecea14085940e291da16d5de630502ae43f364f738547de40a",
       "generating_command": "python experiments/run_experiment_5_scaling.py",
       "status": "verified"
     },
     {
       "path": "results/05_scaling/table25_independent_benchmark.json",
-      "size_bytes": 3490,
-      "sha256": "8aeefe0b19e547bf08da9c79088d9db65e847f282a0f9805e25a36f363c92efe",
+      "size_bytes": 2189,
+      "sha256": "bfd4060a0a363d3c9b10141a2f887b0096dd95eb6279070a703f8b8cba7e688b",
       "generating_command": "python experiments/run_experiment_6_masquerade.py",
-      "status": "verified"
-    },
-    {
-      "path": "results/05_scaling/table25_comparison.md",
-      "size_bytes": 3821,
-      "sha256": "a0e388f59482381ee9a90a9ac8ab853ac60e2528d5cff8f75824a5aed4a85032",
-      "generating_command": "python experiments/run_experiment_6_masquerade.py",
-      "status": "verified"
-    },
-    {
-      "path": "results/05_scaling/table25_case_results.json",
-      "size_bytes": 12675,
-      "sha256": "64af91ab40a5a30a787066c912d129bc3112bac92939b1c532ae19c2ef2294c5",
-      "generating_command": "python experiments/run_experiment_6_masquerade.py",
-      "status": "verified"
-    },
-    {
-      "path": "results/05_scaling/masquerade_ground_truth.json",
-      "size_bytes": 9412,
-      "sha256": "5ce55e7546425c7705ae53af594a9f5987dacd49d5191400184a59fb9cad6155",
-      "generating_command": "python experiments/build_masquerade_mutants.py",
-      "status": "verified"
-    },
-    {
-      "path": "results/05_scaling/masquerade_mutants_manifest.json",
-      "size_bytes": 10133,
-      "sha256": "a6d7b067ad1ef478ed4bfbaf5ed9bc4099e9b52874aed2d47b754c992858638a",
-      "generating_command": "python experiments/build_masquerade_mutants.py",
       "status": "verified"
     },
     {
       "path": "results/05_scaling/scaling_curves.json",
-      "size_bytes": 1593,
-      "sha256": "f1dd32fc5016d998e847226c5c651a9a309b1917831eb60c0578219213b81c12",
+      "size_bytes": 1526,
+      "sha256": "47ae5c87f58aa2a6682600428e99dceba7b09008cb05dd457ffa524c4c421e09",
       "generating_command": "python experiments/run_experiment_5_scaling.py",
       "status": "verified"
     },
     {
       "path": "results/05_scaling/05_summary.md",
-      "size_bytes": 2830,
-      "sha256": "69fddb2e47a0bbd028b7256cb85708a7a27779e7920ae9950d2011f16b2ca37d",
+      "size_bytes": 3003,
+      "sha256": "0bd6007b6d3487bd242bf73d208e70ed8bddb22421552c053e16040bcee9da19",
       "generating_command": "python experiments/run_experiment_5_scaling.py",
       "status": "verified"
     }

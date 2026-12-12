@@ -17,7 +17,7 @@ import pytest
 import sys
 
 sys.path.insert(0, ".")
-MASQUERADE_PATH = Path("c:/Users/Navaneeth Motamarry/masquerade-cobol/pipeline")
+MASQUERADE_PATH = Path("/path/to/masquerade-cobol/pipeline")
 if str(MASQUERADE_PATH) not in sys.path:
     sys.path.insert(0, str(MASQUERADE_PATH))
 
@@ -26,9 +26,9 @@ from experiments.masquerade_runner import run_cbtrn02c_reference, classify_cbtrn
 
 def test_wsl_gnucobol_compiles_cbtrn02c():
     """Confirms that legacy CBTRN02C.cbl compiles cleanly under WSL GnuCOBOL 3.1.2.0."""
-    cbl_path = "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cbl/CBTRN02C.cbl"
-    cpy_path = "/mnt/c/Users/Navaneeth Motamarry/masquerade-cobol/test-codebases/carddemo/app/cpy"
-    out_bin = "/mnt/c/Users/Navaneeth Motamarry/Beacon/Beacon/beacon/scratch/test_cbtrn02c_bin"
+    cbl_path = "/path/to/masquerade-cobol/test-codebases/carddemo/app/cbl/CBTRN02C.cbl"
+    cpy_path = "/path/to/masquerade-cobol/test-codebases/carddemo/app/cpy"
+    out_bin = "/path/to/Beacon/Beacon/beacon/scratch/test_cbtrn02c_bin"
 
     cmd = f'cobc -x -std=ibm -I "{cpy_path}" -o "{out_bin}" "{cbl_path}"'
     res = subprocess.run(

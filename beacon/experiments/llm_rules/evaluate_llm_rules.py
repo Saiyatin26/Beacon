@@ -7,6 +7,7 @@ Usage: python evaluate_llm_rules.py
 from __future__ import annotations
 
 import glob
+import gzip
 import itertools
 import json
 import re
@@ -54,7 +55,8 @@ def effective(inp: dict) -> dict:
 
 # ------------------------------------------------------------------ loading
 def load_suite(path: Path) -> list[dict]:
-    return json.loads(path.read_text(encoding="utf-8"))["inputs"]
+    data = path.read_bytes()
+    return json.loads(gzip.decompress(data) if path.suffix == ".gz" else data)["inputs"]
 
 
 def dedupe(inputs: list[dict]) -> list[dict]:
@@ -72,7 +74,7 @@ def validation_inputs() -> list[dict]:
 
 
 def truth_pool() -> list[dict]:
-    pool = load_suite(DS / "hypothesis_extended" / "label_pool_seed_424242.json")
+    pool = load_suite(DS / "hypothesis_extended" / "label_pool_seed_424242.json.gz")
     for s in (12346, 12347, 12348, 12349):
         pool += load_suite(DS / "random" / f"seed_{s}.json")
         pool += load_suite(DS / "hypothesis" / f"seed_{s}.json")

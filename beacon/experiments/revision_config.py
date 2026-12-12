@@ -31,7 +31,17 @@ def load_suite(strategy: str, seed: int, case_id: str | None = None) -> dict:
     return json.loads(suite_path(strategy, seed, case_id).read_text(encoding="utf-8"))
 
 
+def read_json(path: Path):
+    """Reads a .json file or a gzip-compressed .json.gz file."""
+    import gzip
+    import json
+    data = path.read_bytes()
+    return json.loads(gzip.decompress(data) if path.suffix == ".gz" else data)
+
+
 def write_json(path: Path, obj) -> None:
+    import gzip
     import json
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=1, sort_keys=False, default=str), encoding="utf-8")
+    data = json.dumps(obj, indent=1, sort_keys=False, default=str).encode("utf-8")
+    path.write_bytes(gzip.compress(data, mtime=0) if path.suffix == ".gz" else data)

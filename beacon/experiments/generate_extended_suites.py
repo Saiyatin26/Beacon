@@ -30,7 +30,7 @@ LABEL_POOL_SEED, LABEL_POOL_SIZE = 424242, 20_000
 
 
 def label_pool_path() -> Path:
-    return C.INPUTS_DIR / STRATEGY / f"label_pool_seed_{LABEL_POOL_SEED}.json"
+    return C.INPUTS_DIR / STRATEGY / f"label_pool_seed_{LABEL_POOL_SEED}.json.gz"
 
 
 def _one(seed: int) -> None:
