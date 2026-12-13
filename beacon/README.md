@@ -1,6 +1,6 @@
 # BEACON — Behavioral Equivalence Certification Framework
 
-Replication package for the manuscript "BEACON: What behavioral evidence can and cannot certify in AI-assisted legacy modernization".
+Replication package for the manuscript "BEACON: Evidence-calibrated behavioral equivalence certification for AI-assisted legacy modernization".
 
 **To reproduce the paper's results, start with [README_REVISION.md](README_REVISION.md)**: environment, commands, expected outputs, and a map from each table and figure to its result file. `README_EXPERIMENTS.md` covers the first-round experiments.
 

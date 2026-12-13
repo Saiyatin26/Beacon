@@ -1,6 +1,6 @@
 # BEACON replication package
 
-Code, data and results for the manuscript *"BEACON: What behavioral evidence can and cannot certify in AI-assisted legacy modernization"* (release tag `v2.0-paper`).
+Code, data and results for the manuscript *"BEACON: Evidence-calibrated behavioral equivalence certification for AI-assisted legacy modernization"* (release tag `v2.0-paper`).
 
 ## Start here
 
