@@ -123,15 +123,15 @@ every generated file.
 
 | Manuscript item | File |
 |---|---|
-| Table 4 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
+| Supplementary Table S-I.7 (budget and configuration) | `results/revision/environment.json`, `experiments/revision_config.py` |
 | Supplementary Table S6: mechanism experiments EXP-01 to EXP-08 | `benchmarks/evidence_scoring_experiments.json` (`scripts/run_inventive_step_experiments.py`) |
 | Supplementary Tables S7, S8, S9, S-D.1 and S-H.2, and the numbers behind Figures S6 to S13 | `results/design_analysis.json` (`experiments/design_analysis.py`) |
 | Supplementary Figure S13 | `experiments/make_figure_s13.py` |
 | Supplementary Figure S14 | `results/03_sufficiency/curves.json` |
 | Supplementary Figure S15 | `results/05_scaling/table23_scaling.json`, `table24_stage_breakdown.json` |
-| Table 6: benchmark and defect profile | `results/01_benchmark/table13_benchmark_profile.json` |
-| Table 7: confusion matrix | `results/01_benchmark/table15_confusion.json` |
-| Table 8: method comparison | `results/02_baselines/table16_method_comparison.json` |
+| Table 4: benchmark and defect profile | `results/01_benchmark/table13_benchmark_profile.json` |
+| Table 5: confusion matrix | `results/01_benchmark/table15_confusion.json` |
+| Supplementary Table S-I.6: method comparison | `results/02_baselines/table16_method_comparison.json` |
 | Supplementary Table S-F.1: case-level results | `results/01_benchmark/table14_case_results.json` |
 | Supplementary Table S-H.3: results by defect category | `results/01_benchmark/table17_by_category.json` |
 | Supplementary Table S-H.8: evidence sufficiency | `results/03_sufficiency/table18_sufficiency_by_coverage.json` |
@@ -141,24 +141,36 @@ every generated file.
 | Supplementary Table S-H.5: integrity tampering | `results/04_ablation/table22_integrity_tampering.json` |
 | Supplementary Table S-H.6: runtime and memory scaling | `results/05_scaling/table23_scaling.json` |
 | Supplementary Table S12: runtime by stage | `results/05_scaling/table24_stage_breakdown.json` |
-| Table 9: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
-| Table 10: output-only vs BEACON on identical suites (with McNemar) | `results/revision/summary/table11_rows.tex` |
+| Table 6: generator outcomes (recall, false certification, controls, coverage, distinct inputs, cost) | `results/revision/summary/table10_rows.tex` |
+| Table 7: output-only vs BEACON on identical suites (engine verdicts) | `results/round3/policies.json` (stand-alone evaluator: `results/revision/summary/table11_rows.tex`) |
 | Supplementary Table S-H.11: attribution of the 15 originally false-certified defects | `results/revision/summary/table_attribution_rows.tex` |
 | Supplementary Table S-E.1: per-seed results | `results/revision/summary/tableS_per_seed_rows.tex` |
 | BEACON insufficient-coverage reasons (all G5 on Atheris suites) | `revision_summary.json` → `beacon_insufficient_coverage_reasons` |
 | All numbers quoted in the text | `results/revision/summary/revision_summary.json` |
-| Figure 3 and Supplementary Figure S-H.2 | `figures/revision/fig_revision_rates.pdf`, `fig_revision_detection_map.pdf` (copied to `paper/`) |
-| Table 11: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
-| Table 12: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
+| Supplementary Figure S-H.2 | `figures/revision/fig_revision_detection_map.pdf` |
+| Table 8: both evaluators under the extended observation contract | `results/revision/summary/round2_summary.json` → `E1_extended_observation` |
+| Supplementary Table S-I.8: original vs tuned Atheris | `round2_summary.json` → `E3_atheris_tuned`, `E3_suite_metrics`; `results/revision/raw/atheris_tuned/evaluations.json` |
 | Supplementary Table S-H.7: setup of the two subjects | `experiments/subject2/candidates/manifest.json`, `candidates/controls_manifest.json`, `experiments/subject2/ground_truth.json` |
-| Table 13: CBTRN02C results | `results/subject2/summary/subject2_summary.json` |
-| Table 14 and Supplementary Table S-G.3: LLM rule extraction (RQ6) | `results/llm_rules/summary.json` (per rule: `rules_evaluated.json`) |
+| Table 9: CBTRN02C results | `results/subject2/summary/subject2_summary.json`; BEACON columns: `results/round3/policies.json` |
+| Table 10 and Supplementary Table S-G.3: LLM rule extraction (RQ6) | `results/llm_rules/summary.json` (per rule: `rules_evaluated.json`) |
 | Supplementary Tables S-G.1 and S-G.2: per-seed B3-T and CBTRN02C | `results/revision/summary/tableS_tuned_rows.tex`, `results/subject2/summary/tableS_subject2_rows.tex` |
 
+| Figure 3: budget study | `results/round3/budget_summary.json` (`experiments/round3_figure.py`) |
+| Supplementary Table S-I.1: decision policies (output-only, gates first, engine, simple gates) | `results/round3/policies.json` |
+| Supplementary Tables S-I.2 and S-I.3: budget study and dependent defects | `results/round3/budget_summary.json`, `sensitivity.json` |
+| Observation coverage (Section 7.5) | `results/round3/observation.json` |
+| Supplementary Table S-I.4: published port vs COBOL | `results/round3/port_vs_cobol.json` |
+| Table 11 and Supplementary Table S-I.5: LLM translations vs COBOL (RQ7) | `results/llm_translation/summary.json`, `raw.json` |
+
 The file names `table10_rows.tex` and `table11_rows.tex` follow the numbering in the
-revision plan. In the compiled manuscript these tables are Tables 9 and 10.
+revision plan, not the manuscript.
 
 ## Main results (candidate-level majority over five seeds)
+
+The BEACON columns in this section come from the stand-alone evaluator of rounds 1 and 2,
+which tests the gates before the mismatch gate. The manuscript reports the certification
+engine's verdicts (round 3 below): Atheris 29 / 24 / 15 / 2 here, 77 / 16 / 0 in every
+CBTRN02C row under O0, and the O1 detections equal output-only testing.
 
 | Generator | Output-only: detected / FC / controls | BEACON: detected / FC / controls / IC |
 |---|---|---|
@@ -273,6 +285,29 @@ re-validated every rule after varying each bounded input field the rule does not
 over its declared domain: all 8 FALSE acceptances were rejected (every counterexample had
 EIBCALEN = 0) and all 12 TRUE acceptances were kept. CBTRN02C was not used, because its nested batch inputs cannot be
 expressed in the flat rule contract.
+
+## Round 3: evidence measures and real translations (RQ2, RQ7)
+
+`bash experiments/round3_run_all.sh` (Linux or WSL2 with GnuCOBOL 3.1.2) runs, in order:
+
+| Step | Script | Output |
+|---|---|---|
+| Replay of all 6,780 evaluations under output-only, gates-first, engine and simple-gate policies | `round3_policies.py` | `results/round3/policies.json` |
+| Observation coverage of the contracts | `round3_observation.py` | `results/round3/observation.json` |
+| Budget study: seeds 20001-20020, nested prefixes of 2,000 inputs | `round3_budget.py`, `round3_budget_analyze.py` | `results/round3/budget_raw.json`, `budget_summary.json` |
+| Dependent defects, break-even cost ratios | `round3_sensitivity.py` | `results/round3/sensitivity.json` |
+| Figure 3 | `round3_figure.py` | `results/round3/fig_budget.pdf` |
+| Compile the unmodified CBTRN02C | `cobol_reference/build.sh` | binaries in `$COBOL_BIN` |
+| Published port vs COBOL, with the two repairs | `cobol_reference/port_vs_cobol.py` | `results/round3/port_vs_cobol.json` |
+| Extract, run and judge the ten stored LLM translations | `llm_translation/extract.py`, `evaluate.py`, `verdicts.py` | `results/llm_translation/raw.json`, `summary.json` |
+| Manifest | `round3_manifest.py` | `results/round3/MANIFEST.json` |
+
+`llm_translation/PROTOCOL.md` was frozen before the first request and lists the two deviations.
+New translations can be requested with `llm_translation/run_translation.py` (needs
+`GEMINI_API_KEY`); they will differ from the stored ones. Hypothesis output depends on the
+modules loaded in the process, so the separate pool is frozen to
+`datasets/test_inputs_subject2/round3_pool.json.gz`; a repeated budget run of seed 20001 gave
+identical counts.
 
 ## Reproducibility of the Hypothesis suites
 

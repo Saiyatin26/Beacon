@@ -12,6 +12,8 @@ def entries():
         yield rel, digest
     for a in json.loads((ROOT / "results/manifest.json").read_text(encoding="utf-8"))["artifacts"]:
         yield a["path"], a["sha256"]
+    for rel, digest in json.loads((ROOT / "results/round3/MANIFEST.json").read_text(encoding="utf-8")).items():
+        yield rel, digest
 
 
 total, bad = 0, []

@@ -32,4 +32,7 @@ python experiments/generate_manifest_and_summary.py
 echo "=== Revision experiment (independent differential-testing baselines; Atheris needs Linux/WSL2) ==="
 python experiments/run_all.py
 
+echo "=== Round 3 (RQ2, RQ7): engine replay, budget study, COBOL reference, LLM translations; needs GnuCOBOL ==="
+bash experiments/round3_run_all.sh
+
 echo "=== ALL BEACON EXPERIMENTS COMPLETED SUCCESSFULLY ==="
